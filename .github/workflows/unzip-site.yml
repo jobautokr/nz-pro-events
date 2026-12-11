@@ -13,14 +13,14 @@ jobs:
           rm -rf /tmp/site-extract
           mkdir -p /tmp/site-extract
           unzip -q nz-pro-events-site-seo.zip -d /tmp/site-extract
-          find /tmp/site-extract -maxdepth 3 -print | sort | head -n 200
+          find /tmp/site-extract -maxdepth 2 -print | sort
           SRC=""
           if [ -f /tmp/site-extract/site/index.html ]; then
             SRC=/tmp/site-extract/site
           elif [ -f /tmp/site-extract/index.html ]; then
             SRC=/tmp/site-extract
           else
-            FOUND=$(find /tmp/site-extract -type f -name sitemap.xml -printf '%h\n' | sort | head -n 1 || true)
+            FOUND=$(find /tmp/site-extract -type f -name sitemap.xml -printf '%h\n' | sort | awk 'NR==1' || true)
             if [ -n "$FOUND" ] && [ -f "$FOUND/index.html" ]; then
               SRC="$FOUND"
             fi
