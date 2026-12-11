@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://www.nzproevents.co.nz/sitemap.xml
