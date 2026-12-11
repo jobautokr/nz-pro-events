@@ -518,6 +518,7 @@
 
   footer{margin-top:44px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:14px}
   footer p{margin:0 0 8px;max-width:72ch}
+  .visitcount b{color:var(--ink);font-variant-numeric:tabular-nums}
   .hidden{display:none !important}
 </style>
 </head>
@@ -636,6 +637,7 @@
   <footer>
     <p><b>Sources:</b> 814 listings collected 12 December 2026 from 169 organisations, including the NZ Law Society, Property Council NZ, regional chambers of commerce, medical colleges, universities and student associations. Full details are on each organiser's page.</p>
     <p>Details can change — always confirm the time, price and eligibility on the organiser's page before you register. Tip: use your browser's “Add to Home Screen” to keep this calendar one tap away.</p>
+    <p class="visitcount" id="visitcount" hidden>Visitors: <b id="visittotal">–</b> total · <b id="visittoday">–</b> today</p>
   </footer>
 </div>
 
@@ -2524,6 +2526,44 @@ if(state.org){
   var deepTitle=document.getElementById("orgtitle");
   if(deepTitle) deepTitle.focus({preventScroll:true});
 }else if(!choiceMade) openPicker();
+</script>
+<script>
+/* ---------- visitor counter ----------
+   Records one visit per browser session (refreshing the same tab does
+   not count again) in a total counter plus a per-day counter keyed by
+   the New Zealand date, then shows both in the footer. If the counter
+   service is unreachable the line simply stays hidden. */
+(function(){
+  "use strict";
+  var KEY = "nz-pro-events-visits-x7k2p9";
+  var today;
+  try{
+    today = new Intl.DateTimeFormat("en-CA",{
+      timeZone:"Pacific/Auckland", year:"numeric", month:"2-digit", day:"2-digit"
+    }).format(new Date());
+  }catch(err){
+    today = new Date().toISOString().slice(0,10);
+  }
+  var counted = false;
+  try{ counted = sessionStorage.getItem("nzpe-counted") === "1"; }catch(err){ counted = false; }
+  var verb = counted ? "get" : "hit";
+  function fetchCount(key){
+    return fetch("https://countapi.mileshilliard.com/api/v1/" + verb + "/" + key, {cache:"no-store"})
+      .then(function(r){ if(!r.ok) throw new Error("counter"); return r.json(); })
+      .then(function(d){ return typeof d.value === "number" ? d.value : null; })
+      .catch(function(){ return null; });
+  }
+  Promise.all([fetchCount(KEY), fetchCount(KEY + "-" + today)]).then(function(vals){
+    if(!counted){
+      try{ sessionStorage.setItem("nzpe-counted","1"); }catch(err){/* counting still recorded */ }
+    }
+    var total = vals[0], day = vals[1];
+    if(total === null && day === null) return;
+    if(total !== null) document.getElementById("visittotal").textContent = total.toLocaleString("en-NZ");
+    if(day !== null) document.getElementById("visittoday").textContent = day.toLocaleString("en-NZ");
+    document.getElementById("visitcount").hidden = false;
+  });
+})();
 </script>
 <!-- seo-links:start -->
 <section aria-label="Browse events by city and industry" style="max-width:820px;margin:0 auto;padding:24px 18px"><h2>Browse 2027 events by city and industry</h2><p><a href="/events/">All 814 events in 2027</a></p><ul><li><a href="/auckland-accounting-events/">Accounting events in Auckland</a> (13)</li><li><a href="/auckland-community-events/">Community events in Auckland</a> (14)</li><li><a href="/auckland-construction-events/">Construction events in Auckland</a> (5)</li><li><a href="/auckland-design-events/">Design events in Auckland</a> (3)</li><li><a href="/auckland-engineering-events/">Engineering events in Auckland</a> (12)</li><li><a href="/auckland-environment-events/">Environment events in Auckland</a> (5)</li><li><a href="/auckland-finance-events/">Finance events in Auckland</a> (9)</li><li><a href="/auckland-governance-events/">Governance events in Auckland</a> (6)</li><li><a href="/auckland-hr-events/">HR events in Auckland</a> (3)</li><li><a href="/auckland-industry-events/">Industry events in Auckland</a> (8)</li><li><a href="/auckland-infrastructure-events/">Infrastructure events in Auckland</a> (3)</li><li><a href="/auckland-law-events/">Law events in Auckland</a> (26)</li><li><a href="/auckland-marketing-events/">Marketing events in Auckland</a> (8)</li><li><a href="/auckland-medical-events/">Medical events in Auckland</a> (15)</li><li><a href="/auckland-property-events/">Property events in Auckland</a> (30)</li><li><a href="/auckland-regional-business-events/">Regional Business events in Auckland</a> (3)</li><li><a href="/auckland-students-events/">Students events in Auckland</a> (17)</li><li><a href="/auckland-tech-events/">Tech events in Auckland</a> (7)</li><li><a href="/auckland-young-professionals-events/">Young Professionals events in Auckland</a> (19)</li><li><a href="/wellington-community-events/">Community events in Wellington</a> (3)</li><li><a href="/wellington-energy-events/">Energy events in Wellington</a> (4)</li><li><a href="/wellington-finance-events/">Finance events in Wellington</a> (3)</li><li><a href="/wellington-governance-events/">Governance events in Wellington</a> (5)</li><li><a href="/wellington-hr-events/">HR events in Wellington</a> (5)</li><li><a href="/wellington-infrastructure-events/">Infrastructure events in Wellington</a> (3)</li><li><a href="/wellington-law-events/">Law events in Wellington</a> (9)</li><li><a href="/wellington-media-events/">Media events in Wellington</a> (3)</li><li><a href="/wellington-medical-events/">Medical events in Wellington</a> (17)</li><li><a href="/wellington-property-events/">Property events in Wellington</a> (3)</li><li><a href="/wellington-students-events/">Students events in Wellington</a> (4)</li><li><a href="/wellington-tech-events/">Tech events in Wellington</a> (10)</li><li><a href="/wellington-young-professionals-events/">Young Professionals events in Wellington</a> (5)</li><li><a href="/christchurch-engineering-events/">Engineering events in Christchurch</a> (3)</li><li><a href="/christchurch-finance-events/">Finance events in Christchurch</a> (3)</li><li><a href="/christchurch-governance-events/">Governance events in Christchurch</a> (3)</li><li><a href="/christchurch-hr-events/">HR events in Christchurch</a> (3)</li><li><a href="/christchurch-law-events/">Law events in Christchurch</a> (3)</li><li><a href="/christchurch-medical-events/">Medical events in Christchurch</a> (7)</li><li><a href="/christchurch-regional-business-events/">Regional Business events in Christchurch</a> (21)</li><li><a href="/christchurch-students-events/">Students events in Christchurch</a> (4)</li><li><a href="/christchurch-young-professionals-events/">Young Professionals events in Christchurch</a> (3)</li><li><a href="/dunedin-medical-events/">Medical events in Dunedin</a> (4)</li><li><a href="/dunedin-regional-business-events/">Regional Business events in Dunedin</a> (18)</li><li><a href="/dunedin-students-events/">Students events in Dunedin</a> (14)</li><li><a href="/hamilton-students-events/">Students events in Hamilton</a> (3)</li><li><a href="/tauranga-medical-events/">Medical events in Tauranga</a> (3)</li><li><a href="/invercargill-regional-business-events/">Regional Business events in Invercargill</a> (37)</li><li><a href="/new-plymouth-regional-business-events/">Regional Business events in New Plymouth</a> (22)</li><li><a href="/rotorua-property-events/">Property events in Rotorua</a> (11)</li><li><a href="/palmerston-north-medical-events/">Medical events in Palmerston North</a> (3)</li></ul></section>
