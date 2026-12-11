@@ -1,0 +1,42 @@
+name: Unzip site
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  unzip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extract site to repository root
+        run: |
+          set -euo pipefail
+          rm -rf /tmp/site-extract
+          mkdir -p /tmp/site-extract
+          unzip -q nz-pro-events-site-seo.zip -d /tmp/site-extract
+          find /tmp/site-extract -maxdepth 3 -print | sort | head -n 200
+          SRC=""
+          if [ -f /tmp/site-extract/site/index.html ]; then
+            SRC=/tmp/site-extract/site
+          elif [ -f /tmp/site-extract/index.html ]; then
+            SRC=/tmp/site-extract
+          else
+            FOUND=$(find /tmp/site-extract -type f -name sitemap.xml -printf '%h\n' | sort | head -n 1 || true)
+            if [ -n "$FOUND" ] && [ -f "$FOUND/index.html" ]; then
+              SRC="$FOUND"
+            fi
+          fi
+          if [ -z "$SRC" ]; then
+            echo "Could not find site root in zip"
+            exit 1
+          fi
+          echo "Site source: $SRC"
+          test -f "$SRC/sitemap.xml"
+          ls -la "$SRC"
+          rsync -a --exclude='.git' --exclude='.github' --exclude='__MACOSX' --exclude='.DS_Store' "$SRC"/ ./
+          rm -f nz-pro-events-site-seo.zip
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git status --short
+          git commit -m "Add site files (SEO update)"
+          git push
