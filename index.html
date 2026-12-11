@@ -20,19 +20,19 @@
 <style>
   :root{
     --bg:#e7edfb; --surface:#ffffff; --surface2:#d9e3f6; --ink:#101828; --muted:#3d4a63;
-    --line:#b7c5e0; --accent:#4338ca; --accent-ink:#ffffff; --free:#047857; --free-bg:#d1fae5;
-    --grad:linear-gradient(120deg,#2563eb,#7c3aed);
-    --header-grad:linear-gradient(125deg,#1d4ed8 0%,#6d28d9 58%,#be185d 115%);
-    --signup-bg:linear-gradient(125deg,#dbeafe,#ede9fe 55%,#fce7f3);
+    --line:#b7c5e0; --accent:#555a8c; --accent-ink:#ffffff; --free:#047857; --free-bg:#d1fae5;
+    --grad:linear-gradient(120deg,#3d5a80,#6b6a9e);
+    --header-grad:linear-gradient(125deg,#2f4b7c 0%,#565a7d 58%,#7a5c6e 115%);
+    --signup-bg:linear-gradient(125deg,#e3e9f4,#e6e4ee 55%,#efe6ea);
     --shadow:0 12px 32px rgba(37,52,120,.14); --radius:18px;
   }
   @media (prefers-color-scheme: dark){
     :root{
       --bg:#0a0f1f; --surface:#16203a; --surface2:#223154; --ink:#f4f7ff; --muted:#c3d0e8;
-      --line:#3a4d78; --accent:#a5b4fc; --accent-ink:#ffffff; --free:#34d399; --free-bg:#0d3529;
-      --grad:linear-gradient(120deg,#2563eb,#7c3aed);
-      --header-grad:linear-gradient(125deg,#1e40af 0%,#5b21b6 58%,#9d174d 115%);
-      --signup-bg:linear-gradient(125deg,#172554,#2e1065 55%,#500724);
+      --line:#3a4d78; --accent:#b3b6d9; --accent-ink:#ffffff; --free:#34d399; --free-bg:#0d3529;
+      --grad:linear-gradient(120deg,#35507a,#5d5c85);
+      --header-grad:linear-gradient(125deg,#263d63 0%,#454a6b 58%,#5f4757 115%);
+      --signup-bg:linear-gradient(125deg,#1a2745,#232338 55%,#2e2230);
       --shadow:0 12px 32px rgba(0,0,0,.5);
     }
   }
@@ -55,9 +55,9 @@
     background:var(--header-grad);box-shadow:var(--shadow);
   }
   @media (max-width:560px){header{padding:24px 20px 22px;border-radius:22px}}
-  .kicker{font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#fde68a;margin:0 0 8px}
+  .kicker{font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#f2d492;margin:0 0 8px}
   h1{font-family:"Archivo",sans-serif;font-size:clamp(32px,6vw,50px);line-height:1.04;font-weight:800;letter-spacing:-.02em;margin:0 0 12px}
-  h1 .hl{white-space:nowrap;color:#fde68a}
+  h1 .hl{white-space:nowrap;color:#f2d492}
   .sub{color:rgba(255,255,255,.92);max-width:62ch;margin:0;font-size:17px;font-weight:500}
   .stats{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
   .stat{background:rgba(255,255,255,.16);border:1.5px solid rgba(255,255,255,.4);border-radius:999px;padding:8px 15px;font-size:15px;font-weight:600;color:#fff}
@@ -142,7 +142,7 @@
   .pickbtn.all{grid-column:1/-1;background:var(--header-grad);border-color:transparent;color:#fff;min-height:76px}
   .pickbtn.all .pmeta{color:#fff;opacity:.88}
   .pickbtn.all.sel{background:var(--header-grad)}
-  .pickbtn.all .pcheck{background:#fff;color:#4338ca}
+  .pickbtn.all .pcheck{background:#fff;color:#555a8c}
   .alldots{display:flex;gap:4px;margin-bottom:6px}
   .alldots i{width:11px;height:11px;border-radius:50%}
   @media (max-width:400px){
@@ -186,7 +186,7 @@
   .day.blank{visibility:hidden}
   .day.has{cursor:pointer;background:color-mix(in srgb,var(--surface2) 62%,var(--surface));border-color:var(--line)}
   .day.has:hover{background:var(--surface2)}
-  .day.sel{border-color:#6d28d9;box-shadow:inset 0 0 0 1.5px #6d28d9}
+  .day.sel{border-color:#6b6a9e;box-shadow:inset 0 0 0 1.5px #6b6a9e}
   .day.sel .num{background:var(--grad);color:#fff}
   .day.dim .num{color:var(--muted)}
   .dots{display:flex;gap:3px;flex-wrap:wrap;justify-content:center;max-width:44px}
@@ -358,9 +358,9 @@
     border-radius:999px;padding:9px 15px;white-space:nowrap;
   }
   .adslot.featured{background:var(--header-grad);color:#fff;box-shadow:var(--shadow);margin:4px 0 14px}
-  .adslot.featured .adcta{background:#fff;color:#4338ca}
+  .adslot.featured .adcta{background:#fff;color:#555a8c}
   .adslot.sponsor{
-    background:color-mix(in srgb,#7c3aed 8%,var(--surface));color:var(--ink);border:1.5px dashed color-mix(in srgb,#7c3aed 45%,var(--line));margin-top:34px;
+    background:color-mix(in srgb,#6b6a9e 8%,var(--surface));color:var(--ink);border:1.5px dashed color-mix(in srgb,#6b6a9e 45%,var(--line));margin-top:34px;
   }
   .adslot.sponsor .adtag{color:var(--muted)}
   .adslot.sponsor .adsub{color:var(--muted);opacity:1}
@@ -375,7 +375,7 @@
 
   /* ---------- email sign-up ---------- */
   .signup{
-    background:var(--signup-bg);border:1.5px solid color-mix(in srgb,#7c3aed 32%,var(--line));
+    background:var(--signup-bg);border:1.5px solid color-mix(in srgb,#6b6a9e 32%,var(--line));
     border-radius:var(--radius);box-shadow:var(--shadow);
     padding:20px;margin:14px 0 14px;display:grid;gap:16px;
   }
@@ -404,7 +404,7 @@
     font-size:15.5px;font-weight:600;line-height:1.4;
   }
   .newscheck input{
-    flex:none;width:22px;height:22px;margin:1px 0 0;accent-color:#6d28d9;cursor:pointer;
+    flex:none;width:22px;height:22px;margin:1px 0 0;accent-color:#5f5e8f;cursor:pointer;
   }
   .newscheck .newssub{display:block;color:var(--muted);font-weight:500;font-size:14px;margin-top:1px}
   .signupnote{margin:0;color:var(--muted);font-size:13.5px;font-weight:500}
@@ -574,10 +574,10 @@ var INDUSTRIES = {
   "의료": {label:"Health", color:"#DC2626"},
   "부동산": {label:"Property", color:"#B45309"},
   "students": {label:"Students", color:"#0284C7"},
-  "young-professionals": {label:"Young Professionals", color:"#7C3AED"},
-  "테크": {label:"Tech", color:"#4F46E5"},
+  "young-professionals": {label:"Young Professionals", color:"#6A5F9E"},
+  "테크": {label:"Tech", color:"#5560A3"},
   "엔지니어링": {label:"Engineering", color:"#0E7490"},
-  "HR": {label:"HR & People", color:"#9333EA"},
+  "HR": {label:"HR & People", color:"#7D5A8C"},
   "community": {label:"Community", color:"#DB2777"},
   "금융": {label:"Finance", color:"#059669"},
   "거버넌스": {label:"Governance", color:"#334155"},
@@ -590,12 +590,12 @@ var INDUSTRIES = {
   "농업": {label:"Agriculture", color:"#4D7C0F"},
   "에너지": {label:"Energy", color:"#B45309"},
   "운영": {label:"Operations & Procurement", color:"#0F766E"},
-  "미디어": {label:"Media", color:"#A21CAF"},
+  "미디어": {label:"Media", color:"#7E4A6E"},
   "mentoring": {label:"Mentoring", color:"#0D9488"},
-  "리더십": {label:"Leadership", color:"#6D28D9"},
-  "프로젝트": {label:"Projects & BA", color:"#4338CA"},
+  "리더십": {label:"Leadership", color:"#5E5480"},
+  "프로젝트": {label:"Projects & BA", color:"#4E5A8A"},
   "건축": {label:"Architecture", color:"#1E3A8A"},
-  "디자인": {label:"Design", color:"#C026D3"},
+  "디자인": {label:"Design", color:"#8E5A84"},
   "안전": {label:"Safety", color:"#B91C1C"},
   "데이터": {label:"Data", color:"#0369A1"},
   "보험": {label:"Insurance", color:"#065F46"}
