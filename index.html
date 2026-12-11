@@ -231,6 +231,39 @@
   .calrow{display:grid;grid-template-columns:1fr 1fr;gap:10px}
   .calrow .btn{min-height:50px;font-size:15px;padding:8px}
 
+  /* ---------- ad banner slots ---------- */
+  .adslot{
+    display:flex;align-items:center;gap:14px;text-decoration:none;border-radius:var(--radius);
+    padding:13px 16px;min-height:64px;
+  }
+  .adslot:focus-visible{outline:3px solid var(--muted);outline-offset:2px}
+  .adslot .adtag{
+    flex:none;font-size:10.5px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;
+    border:1px solid currentColor;border-radius:999px;padding:3px 8px;opacity:.75;
+  }
+  .adslot .adcopy{min-width:0;flex:1}
+  .adslot .adtitle{display:block;font-family:"Archivo",sans-serif;font-weight:800;font-size:17px;line-height:1.2;letter-spacing:-.01em}
+  .adslot .adsub{display:block;font-size:13.5px;line-height:1.35;margin-top:2px;opacity:.78}
+  .adslot .adcta{
+    flex:none;display:inline-flex;align-items:center;gap:6px;font-weight:700;font-size:14px;
+    border-radius:999px;padding:9px 15px;white-space:nowrap;
+  }
+  .adslot.featured{background:var(--accent);color:var(--accent-ink);margin:4px 0 14px}
+  .adslot.featured .adcta{background:var(--accent-ink);color:var(--accent)}
+  .adslot.sponsor{
+    background:var(--surface);color:var(--ink);border:1.5px dashed var(--line);margin-top:34px;
+  }
+  .adslot.sponsor .adtag{color:var(--muted)}
+  .adslot.sponsor .adsub{color:var(--muted);opacity:1}
+  .adslot.sponsor .adcta{border:1.5px solid var(--ink)}
+  .adslot:hover .adcta{text-decoration:underline;text-underline-offset:3px}
+  @media (max-width:560px){
+    .adslot{gap:10px;padding:12px 14px}
+    .adslot .adtitle{font-size:16px}
+    .adslot .adsub{display:none}
+    .adslot .adcta{padding:8px 12px;font-size:13.5px}
+  }
+
   footer{margin-top:44px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:14px}
   footer p{margin:0 0 8px;max-width:72ch}
   .hidden{display:none !important}
@@ -244,6 +277,17 @@
     <p class="sub">Networking, seminars, webinars and conferences from New Zealand professional bodies and business networks — colour-coded by industry. Tap an event to register on the organiser's site or add it to your calendar.</p>
     <div class="stats" id="stats"></div>
   </header>
+
+  <a class="adslot featured" href="mailto:loyd4484@gmail.com?subject=NZ%20Pro%20Events%20%E2%80%94%20Featured%20banner%20enquiry" aria-label="Advertise here: your event featured at the top of NZ Pro Events. Email to enquire.">
+    <span class="adtag">Ad</span>
+    <span class="adcopy">
+      <span class="adtitle">Your event here</span>
+      <span class="adsub">Feature your seminar, webinar or conference at the top of this calendar.</span>
+    </span>
+    <span class="adcta">Book this spot
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+    </span>
+  </a>
 
   <div class="toolbar">
     <div class="seg" role="group" aria-label="Month">
@@ -289,6 +333,17 @@
     </section>
     <section id="listview" class="hidden" aria-label="Event list"></section>
   </main>
+
+  <a class="adslot sponsor" href="mailto:loyd4484@gmail.com?subject=NZ%20Pro%20Events%20%E2%80%94%20Sponsorship%20enquiry" aria-label="Sponsor NZ Pro Events. Email to enquire about this banner space.">
+    <span class="adtag">Ad</span>
+    <span class="adcopy">
+      <span class="adtitle">Sponsor this calendar</span>
+      <span class="adsub">Reach New Zealand professionals planning their February and March.</span>
+    </span>
+    <span class="adcta">Enquire
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+    </span>
+  </a>
 
   <footer>
     <p><b>Sources:</b> CA ANZ, INFINZ, FSC, NZ Law Society, HRNZ, PRINZ, Marketing Association NZ, Engineering New Zealand, Institute of Directors NZ and Auckland Business Chamber. Listings collected 12 December 2026 for February–March 2027.</p>
