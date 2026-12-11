@@ -418,6 +418,123 @@
     .signupbtn{width:100%}
   }
 
+  /* ---------- organisation page ---------- */
+  .card{cursor:pointer}
+  .cardtitle{
+    border:0;background:none;padding:0;margin:0;text-align:left;width:100%;
+    font:inherit;font-weight:800;letter-spacing:inherit;color:inherit;
+  }
+  .cardtitle:hover{text-decoration:underline;text-underline-offset:3px}
+  .cardtitle:focus-visible,.orgbtn:focus-visible,.backbtn:focus-visible,
+  .orgmonthchip:focus-visible,.dirrow:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+  .orgbtn{
+    display:flex;align-items:center;gap:10px;min-width:0;max-width:100%;
+    border:0;background:none;padding:2px;margin:-2px;text-align:left;border-radius:10px;
+  }
+  .orgbtn .org{min-width:0}
+  .orgchev{flex:none;font-size:20px;font-weight:800;color:var(--muted);line-height:1}
+  .orgbtn:hover .org{text-decoration:underline;text-underline-offset:3px}
+  .orgbtn:hover .orgchev{color:var(--ink)}
+  .logoplate.xl{height:78px;max-width:272px;padding:8px 14px;border-radius:14px}
+  .logoplate.xl img{max-width:244px;max-height:60px}
+  .logoplate.xl .badge{height:78px;padding:0 20px;border-radius:14px;font-size:25px}
+  .logoplate.xl .badge.long{font-size:20px}
+  .backbtn{
+    display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:9px 18px;
+    border-radius:999px;border:1.5px solid var(--line);background:var(--surface);
+    font-weight:700;font-size:15px;margin:20px 0 14px;box-shadow:0 4px 14px rgba(37,52,120,.10);
+  }
+  .backbtn:hover{text-decoration:underline;text-underline-offset:3px}
+  .orghero{
+    background:var(--surface);border:1.5px solid color-mix(in srgb,var(--c) 42%,var(--line));
+    border-radius:26px;box-shadow:var(--shadow);padding:26px;
+  }
+  .orghero h2{
+    font-family:"Archivo",sans-serif;font-size:clamp(28px,5vw,42px);line-height:1.08;
+    font-weight:800;letter-spacing:-.02em;margin:18px 0 12px;overflow-wrap:anywhere;
+  }
+  .orghero h2:focus{outline:none}
+  .orginds{display:flex;flex-wrap:wrap;gap:8px}
+  .orgstats{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+  .orgstat{
+    background:color-mix(in srgb,var(--c) 11%,var(--surface));
+    border:1.5px solid color-mix(in srgb,var(--c) 34%,var(--line));
+    border-radius:999px;padding:8px 15px;font-size:15px;font-weight:600;
+  }
+  .orgstat b{font-family:"Archivo",sans-serif}
+  .orgstat span{color:var(--muted);font-weight:500}
+  .orgnote{margin:16px 0 0;color:var(--muted);font-size:15px;font-weight:500;max-width:62ch}
+  .orgcontrols{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:20px 0 4px}
+  .orgmonthchip{
+    display:inline-flex;align-items:center;gap:7px;min-height:40px;padding:8px 13px;border-radius:999px;
+    border:1.5px solid var(--line);background:var(--surface);font-weight:700;font-size:14.5px;
+  }
+  .orgmonthchip .n{font-size:13px;font-weight:700;color:var(--muted);background:var(--surface2);border-radius:999px;padding:1px 7px;line-height:1.5}
+  .orgmonthchip:hover{border-color:var(--accent)}
+  .orgcontrols .toggle{background:var(--surface)}
+  .orgcontrols .toggle .n{font-size:13px;font-weight:700;color:var(--muted);background:var(--surface2);border-radius:999px;padding:1px 7px;line-height:1.5}
+  .orgcontrols .toggle[aria-pressed="true"] .n{background:rgba(255,255,255,.25);color:#fff}
+  .toggle .n{font-size:13px;font-weight:700;color:var(--muted);background:var(--surface2);border-radius:999px;padding:1px 7px;line-height:1.5}
+  .toggle[aria-pressed="true"] .n{background:rgba(255,255,255,.25);color:#fff}
+  .orgmonth{scroll-margin-top:16px}
+  .orgmonthhead{
+    font-family:"Archivo",sans-serif;font-size:24px;font-weight:800;letter-spacing:-.01em;
+    margin:30px 0 14px;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;
+  }
+  .orgmonthhead span{color:var(--muted);font-family:"Public Sans",sans-serif;font-size:14px;font-weight:600}
+  @media (max-width:560px){.orghero{padding:20px;border-radius:22px}}
+  /* organisation directory */
+  .dirsheet{max-width:640px}
+  .dirsearch{margin-top:16px}
+  .dirlist{display:grid;gap:8px;margin-top:14px}
+  .dirrow{
+    display:flex;align-items:center;gap:12px;width:100%;text-align:left;
+    border:1.5px solid var(--line);background:var(--surface);border-radius:14px;
+    padding:10px 14px;min-height:64px;
+  }
+  .dirrow:hover{border-color:var(--accent)}
+  .dirmeta{min-width:0;flex:1}
+  .dirname{display:block;font-weight:800;font-size:16px;line-height:1.3;overflow-wrap:anywhere}
+  .dirsub{display:block;color:var(--muted);font-size:13.5px;font-weight:600;margin-top:2px}
+  .dircount{flex:none;font-weight:800;font-size:14px;background:var(--surface2);border-radius:999px;padding:4px 11px;white-space:nowrap}
+  .sheetorgbtn{
+    width:100%;border:1.5px solid color-mix(in srgb,var(--c) 38%,var(--line));
+    background:color-mix(in srgb,var(--c) 8%,var(--surface));
+    border-radius:14px;padding:10px 12px;margin:2px 0 16px;
+  }
+  .sheetorgbtn .orgviewall{display:block;color:var(--muted);font-size:13.5px;font-weight:700;margin-top:2px}
+  .sheetorgbtn:hover .org{text-decoration:underline;text-underline-offset:3px}
+
+  /* ---------- feedback ---------- */
+  .feedback{
+    background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+    box-shadow:var(--shadow);padding:20px;margin-top:34px;display:grid;gap:14px;
+  }
+  @media (min-width:780px){
+    .feedback{grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:28px;padding:24px}
+  }
+  .feedback h2{font-family:"Archivo",sans-serif;font-size:24px;line-height:1.15;font-weight:800;letter-spacing:-.015em;margin:0 0 7px}
+  .feedback .fbcopy{margin:0;color:var(--muted);font-size:15.5px;font-weight:500;max-width:44ch}
+  .feedback .fbcopy a{font-weight:700;color:var(--ink)}
+  .fbform{display:grid;gap:10px}
+  .fbform label{font-size:14px;font-weight:800;display:grid;gap:6px}
+  .fbform textarea,.fbform input[type="email"]{
+    width:100%;border:1.5px solid var(--line);border-radius:12px;background:var(--bg);
+    padding:11px 14px;font-size:16px;font-weight:500;font-family:inherit;
+  }
+  .fbform textarea{min-height:104px;resize:vertical;line-height:1.45}
+  .fbform textarea:focus-visible,.fbform input[type="email"]:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+  .fbbtn{
+    min-height:50px;padding:11px 22px;border-radius:12px;border:0;background:var(--grad);
+    color:#fff;font-weight:700;font-size:16px;justify-self:start;
+  }
+  .fbbtn:hover{text-decoration:underline;text-underline-offset:3px}
+  .fbbtn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+  .fbnote{margin:0;color:var(--muted);font-size:13.5px;font-weight:500}
+  .fbstatus{margin:0;font-size:14.5px;font-weight:700}
+  .fbstatus:empty{display:none}
+  @media (max-width:560px){.fbbtn{width:100%;justify-self:stretch}}
+
   footer{margin-top:44px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:14px}
   footer p{margin:0 0 8px;max-width:72ch}
   .hidden{display:none !important}
@@ -425,14 +542,14 @@
 </head>
 <body>
 <div class="wrap">
-  <header>
+  <header id="siteheader">
     <p class="kicker">January – December 2027 · Aotearoa New Zealand</p>
     <h1>Professional events,<br /><span class="hl">one calendar.</span></h1>
-    <p class="sub">Networking, seminars, webinars and conferences from 169 New Zealand professional bodies, business networks, student associations and community groups. Pick your industry and event type to narrow it down, or browse everything in one calendar.</p>
+    <p class="sub">Networking, seminars, webinars and conferences from 169 New Zealand professional bodies, business networks, student associations and community groups. Pick your industry and event type to narrow it down, browse everything in one calendar, or tap an organiser to see all of its 2027 events on one page.</p>
     <div class="stats" id="stats"></div>
   </header>
 
-  <section class="signup" aria-labelledby="signuptitle">
+  <section class="signup" id="signupsection" aria-labelledby="signuptitle">
     <div>
       <h2 id="signuptitle">Sign up by email</h2>
       <p class="signupcopy">Tick the newsletter box and sign up with your email address. <b>No sign-up is needed to browse.</b> The full calendar stays open to everyone.</p>
@@ -455,7 +572,7 @@
     </form>
   </section>
 
-  <a class="adslot featured" href="mailto:loyd4484@gmail.com?subject=NZ%20Pro%20Events%20%E2%80%94%20Featured%20banner%20enquiry" aria-label="Advertise here: your event featured at the top of NZ Pro Events. Email to enquire.">
+  <a class="adslot featured" id="featuredad" href="mailto:loyd4484@gmail.com?subject=NZ%20Pro%20Events%20%E2%80%94%20Featured%20banner%20enquiry" aria-label="Advertise here: your event featured at the top of NZ Pro Events. Email to enquire.">
     <span class="adtag">Ad</span>
     <span class="adcopy">
       <span class="adtitle">Your event here</span>
@@ -477,11 +594,12 @@
     </div>
     <div class="modeactions">
       <button type="button" class="modebtn hidden" id="viewall">View all</button>
+      <button type="button" class="modebtn" id="openorgs">Organisations</button>
       <button type="button" class="modebtn primary" id="changeind">Change industry</button>
     </div>
   </section>
 
-  <div class="toolbar">
+  <div class="toolbar" id="toolbar">
     <div class="seg months" id="monthseg" role="group" aria-label="Month"></div>
     <div class="seg" role="group" aria-label="View">
       <button type="button" id="vcal" aria-pressed="true">Calendar</button>
@@ -489,7 +607,7 @@
     </div>
   </div>
 
-  <section class="filters" aria-label="Filters">
+  <section class="filters" id="filters" aria-label="Filters">
     <div class="frow">
       <label class="search">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
@@ -502,13 +620,13 @@
       <div class="typechips" id="typechips" role="group" aria-labelledby="typelabel"></div>
     </div>
     <div class="toggles">
+      <button type="button" class="toggle" id="tfree" aria-pressed="false">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.6 13.4 11 3H4v7l9.6 10.4a2 2 0 0 0 2.8 0l4.2-4.2a2 2 0 0 0 0-2.8Z"/><circle cx="8" cy="7" r="1.4" fill="currentColor" stroke="none"/></svg>
+        Free only<span class="n" id="freecount"></span>
+      </button>
       <button type="button" class="toggle" id="tonline" aria-pressed="false">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="5" width="18" height="13" rx="2"/><path d="M8 21h8M12 18v3"/></svg>
         Online only
-      </button>
-      <button type="button" class="toggle" id="tfree" aria-pressed="false">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.6 13.4 11 3H4v7l9.6 10.4a2 2 0 0 0 2.8 0l4.2-4.2a2 2 0 0 0 0-2.8Z"/><circle cx="8" cy="7" r="1.4" fill="currentColor" stroke="none"/></svg>
-        Free only
       </button>
       <button type="button" class="clearbtn hidden" id="clear">Clear filters</button>
     </div>
@@ -526,6 +644,8 @@
     <section id="listview" class="hidden" aria-label="Event list"></section>
   </main>
 
+  <section id="orgview" class="hidden" aria-label="Organisation events"></section>
+
   <a class="adslot sponsor" href="mailto:loyd4484@gmail.com?subject=NZ%20Pro%20Events%20%E2%80%94%20Sponsorship%20enquiry" aria-label="Sponsor NZ Pro Events. Email to enquire about this banner space.">
     <span class="adtag">Ad</span>
     <span class="adcopy">
@@ -536,6 +656,25 @@
       <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
     </span>
   </a>
+
+  <section class="feedback" aria-labelledby="fbtitle">
+    <div>
+      <h2 id="fbtitle">Send feedback</h2>
+      <p class="fbcopy">Missing an organisation, spotted a wrong date, or have an idea for this calendar? Tell us here, or email
+        <a href="mailto:loyd4484@gmail.com?subject=NZ%20Pro%20Events%20feedback">loyd4484@gmail.com</a> directly.</p>
+    </div>
+    <form class="fbform" id="fbform">
+      <label for="fbmsg">Your feedback
+        <textarea id="fbmsg" placeholder="What should we add, fix or improve?" required></textarea>
+      </label>
+      <label for="fbemail">Your email <span style="color:var(--muted);font-weight:600">(optional, if you want a reply)</span>
+        <input type="email" id="fbemail" placeholder="you@example.com" autocomplete="email" inputmode="email" />
+      </label>
+      <button type="submit" class="fbbtn">Send feedback</button>
+      <p class="fbnote">Sending opens your email app with your message addressed to loyd4484@gmail.com — just press send there.</p>
+      <p class="fbstatus" id="fbstatus" aria-live="polite"></p>
+    </form>
+  </section>
 
   <footer>
     <p><b>Sources:</b> 814 listings collected 12 December 2026 from 169 organisations, including the NZ Law Society, Property Council NZ, regional chambers of commerce, medical colleges, universities and student associations. Full details are on each organiser's page.</p>
@@ -554,6 +693,24 @@
       <button type="button" class="closebtn hidden" id="pickerclose" aria-label="Close industry picker">✕</button>
     </div>
     <div class="pickergrid" id="pickergrid" role="group" aria-label="Industries"></div>
+  </div>
+</div>
+
+<div class="overlay" id="orgdiroverlay">
+  <div class="sheet dirsheet" role="dialog" aria-modal="true" aria-labelledby="dirtitle">
+    <div class="grab" aria-hidden="true"></div>
+    <div class="pickerhead">
+      <div>
+        <h2 id="dirtitle">Organisations</h2>
+        <p id="dirsub">Tap an organisation to see all of its 2027 events on one page, month by month.</p>
+      </div>
+      <button type="button" class="closebtn" id="dirclose" aria-label="Close organisations">✕</button>
+    </div>
+    <label class="search dirsearch">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input type="search" id="dirq" placeholder="Search organisations…" aria-label="Search organisations" />
+    </label>
+    <div class="dirlist" id="dirlist"></div>
   </div>
 </div>
 
@@ -686,6 +843,17 @@ EVENTS.sort(function(a,b){
   return (a.startMin==null?9999:a.startMin)-(b.startMin==null?9999:b.startMin);
 });
 var byId={}; EVENTS.forEach(function(e){byId[e.id]=e;});
+/* Organisation index: each organiser's events, already date-sorted. */
+var ORGS={};
+EVENTS.forEach(function(e){(ORGS[e.org]=ORGS[e.org]||[]).push(e);});
+var ORG_NAMES=Object.keys(ORGS).sort(function(a,b){return a.localeCompare(b);});
+function orgIndustries(org){
+  var counts={};
+  ORGS[org].forEach(function(e){counts[e.industry]=(counts[e.industry]||0)+1;});
+  return Object.keys(counts).sort(function(a,b){
+    return counts[b]-counts[a]||ind({industry:a}).label.localeCompare(ind({industry:b}).label);
+  });
+}
 
 function fmtTime(min){
   var h=Math.floor(min/60), m=min%60, ap=h>=12?"pm":"am", h12=h%12===0?12:h%12;
@@ -752,14 +920,14 @@ function setMode(mode){
 }
 
 /* ---------- state ---------- */
-var state={month:1,view:"cal",mode:"all",type:"all",online:false,free:false,city:"",q:"",selDay:null};
+var state={month:1,view:"cal",mode:"all",type:"all",online:false,free:false,city:"",q:"",selDay:null,org:null,orgFree:false};
 
-function matches(e,ignoreMonth,ignoreType){
+function matches(e,ignoreMonth,ignoreType,ignoreFree){
   if(!ignoreMonth && e.month!==state.month) return false;
   if(state.mode!=="all" && e.industry!==state.mode) return false;
   if(!ignoreType && state.type!=="all" && e.tags.indexOf(state.type)<0) return false;
   if(state.online && !e.online) return false;
-  if(state.free && e.free!==true) return false;
+  if(!ignoreFree && state.free && e.free!==true) return false;
   if(state.city && e.city!==state.city) return false;
   if(state.q){
     var hay=(e.title+" "+e.org+" "+(e.city||"")+" "+(e.venue||"")+" "+ind(e).label+" "+
@@ -1547,31 +1715,43 @@ var ORG_LOGOS = {
  }
 };
 function logoHtml(e,big){
+  var size=big==="xl"?" xl":(big?" big":"");
   var o=ORG_LOGOS[e.org];
   var badge=o&&o.badge?o.badge:e.org.split(/\s+/).map(function(w){return w.charAt(0);}).join("").slice(0,3).toUpperCase();
   var badgeHtml='<span class="badge'+(badge.length>4?" long":"")+'" aria-hidden="true">'+esc(badge)+'</span>';
   if(!o||!o.src){
-    return '<span class="logoplate'+(big?" big":"")+' noimg">'+badgeHtml+'</span>';
+    return '<span class="logoplate'+size+' noimg">'+badgeHtml+'</span>';
   }
-  return '<span class="logoplate'+(big?" big":"")+(o.dark?" dark":"")+'">'+
+  return '<span class="logoplate'+size+(o.dark?" dark":"")+'">'+
     '<img src="'+esc(o.src)+'" alt="" loading="lazy" decoding="async" '+
     'onerror="this.parentNode.classList.add(\'noimg\');this.remove()" />'+
     badgeHtml+'</span>';
 }
 
-function cardHtml(e){
+var calSvg='<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>';
+function cardHtml(e,opts){
+  opts=opts||{};
   var i=ind(e), p=priceLabel(e);
-  return '<button type="button" class="card" data-id="'+e.id+'" style="--c:'+i.color+'" aria-label="'+esc(e.title)+' — view details">'+
+  var dateMeta="";
+  if(opts.date){
+    var dObj=new Date(2027,e.month-1,e.day);
+    dateMeta='<span>'+calSvg+esc(dObj.toLocaleDateString("en-NZ",{weekday:"short",day:"numeric",month:"short"}))+'</span>';
+  }
+  var orgRow=opts.hideOrg?"":'<button type="button" class="orgbtn" data-org="'+esc(e.org)+'" '+
+    'aria-label="View all '+ORGS[e.org].length+' events by '+esc(e.org)+'">'+
+    logoHtml(e,false)+'<span class="org">'+esc(e.org)+'</span>'+
+    '<span class="orgchev" aria-hidden="true">›</span></button>';
+  return '<article class="card" data-id="'+e.id+'" style="--c:'+i.color+'">'+
     '<span class="cardtop"><span class="ind"><i></i>'+esc(i.label)+'</span>'+
     '<span class="tagrow">'+tagLabels(e,true).map(function(l){
       return '<span class="typechip">'+esc(l)+'</span>';
     }).join("")+'</span>'+
     '<span class="price'+(p.free?" free":"")+'">'+esc(p.text)+'</span></span>'+
-    '<h3>'+esc(e.title)+'</h3>'+
-    '<span class="orgrow">'+logoHtml(e,false)+'<span class="org">'+esc(e.org)+'</span></span>'+
-    '<span class="meta"><span>'+clockSvg+esc(timeLabel(e))+'</span>'+
+    '<h3><button type="button" class="cardtitle" aria-label="'+esc(e.title)+' — view details">'+esc(e.title)+'</button></h3>'+
+    orgRow+
+    '<span class="meta">'+dateMeta+'<span>'+clockSvg+esc(timeLabel(e))+'</span>'+
     '<span>'+(e.online?screenSvg:pinSvg)+esc(placeLabel(e))+'</span></span>'+
-  '</button>';
+  '</article>';
 }
 function emptyHtml(){
   var buttons="";
@@ -1586,7 +1766,18 @@ function emptyHtml(){
 }
 
 /* ---------- render ---------- */
+var BROWSE_IDS=["siteheader","signupsection","featuredad","modebar","toolbar","filters"];
+function applyOrgView(){
+  var open=!!state.org;
+  BROWSE_IDS.forEach(function(id){
+    document.getElementById(id).classList.toggle("hidden",open);
+  });
+  document.querySelector("main").classList.toggle("hidden",open);
+  document.getElementById("orgview").classList.toggle("hidden",!open);
+}
 function render(){
+  applyOrgView();
+  if(state.org) renderOrg();
   var list=filtered();
   /* industry mode bar, stats and picker selection */
   var pool=modePool();
@@ -1616,6 +1807,8 @@ function render(){
   document.getElementById("calview").classList.toggle("hidden",state.view!=="cal");
   document.getElementById("listview").classList.toggle("hidden",state.view!=="list");
   document.getElementById("clear").classList.toggle("hidden",!anyFilter());
+  document.getElementById("freecount").textContent=
+    EVENTS.filter(function(e){return e.free===true&&matches(e,false,false,true);}).length;
   renderTypeChips();
   var parts=[list.length+(list.length===1?" event":" events")+" in "+MONTHS[state.month].name+" 2027"];
   if(state.mode!=="all") parts.push(modeLabel()+" only");
@@ -1658,7 +1851,7 @@ function renderCal(list){
   var evs2=byDay[state.selDay];
   var dObj=new Date(2027,state.month-1,state.selDay);
   sec.innerHTML='<h2 class="dayhead">'+dObj.toLocaleDateString("en-NZ",{weekday:"long",day:"numeric",month:"long"})+'</h2>'+
-    '<p class="daysub">'+evs2.length+(evs2.length===1?" event":" events")+' · tap a card for details, registration and calendar options</p>'+
+    '<p class="daysub">'+evs2.length+(evs2.length===1?" event":" events")+' · tap a card for details, or an organiser for its full 2027 calendar</p>'+
     '<div class="cards">'+evs2.map(cardHtml).join("")+'</div>';
 }
 
@@ -1680,6 +1873,150 @@ function renderList(list){
   });
   flush();
   el.innerHTML=html;
+}
+
+/* ---------- organisation page ---------- */
+var browseScrollY=0;
+function orgHash(org){return "#org="+encodeURIComponent(org);}
+function parseOrgHash(){
+  var m=/^#org=(.+)$/.exec(window.location.hash||"");
+  if(!m) return null;
+  try{return decodeURIComponent(m[1]);}catch(err){return null;}
+}
+function pushHash(hash){
+  try{window.history.pushState(null,"",hash);}catch(err){/* sandboxed: in-page state still works */}
+}
+function renderOrg(){
+  var org=state.org, evs=ORGS[org];
+  if(!evs){document.getElementById("orgview").innerHTML="";return;}
+  var inds=orgIndustries(org);
+  var primary=ind({industry:inds[0]});
+  var free=evs.filter(function(e){return e.free===true;}).length;
+  var online=evs.filter(function(e){return e.online;}).length;
+  var months=[];
+  evs.forEach(function(e){if(months.indexOf(e.month)<0)months.push(e.month);});
+  var range=months.length===1?MONTHS[months[0]].name+" 2027"
+    :MONTHS[months[0]].short+" – "+MONTHS[months[months.length-1]].short+" 2027";
+  var shown=state.orgFree?evs.filter(function(e){return e.free===true;}):evs;
+
+  var html='<button type="button" class="backbtn" data-orgback="1">'+
+    '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>'+
+    'All events</button>';
+  html+='<div class="orghero" style="--c:'+primary.color+'">'+
+    logoHtml(evs[0],"xl")+
+    '<h2 id="orgtitle" tabindex="-1">'+esc(org)+'</h2>'+
+    '<div class="orginds">'+inds.map(function(k){
+      var i=ind({industry:k});
+      return '<span class="ind" style="--c:'+i.color+'"><i></i>'+esc(i.label)+'</span>';
+    }).join("")+'</div>'+
+    '<div class="orgstats">'+
+      '<span class="orgstat"><b>'+evs.length+'</b> <span>'+(evs.length===1?"event":"events")+' in 2027</span></span>'+
+      '<span class="orgstat"><b>'+free+'</b> <span>free</span></span>'+
+      '<span class="orgstat"><b>'+online+'</b> <span>online</span></span>'+
+      '<span class="orgstat"><b>'+esc(range)+'</b></span>'+
+    '</div>'+
+    '<p class="orgnote">Every 2027 listing from '+esc(org)+' in one place, month by month. Tap a card for details, registration and calendar options.</p>'+
+  '</div>';
+
+  html+='<div class="orgcontrols" style="--c:'+primary.color+'">'+
+    '<button type="button" class="toggle" id="orgfree" aria-pressed="'+String(state.orgFree)+'">'+
+      '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.6 13.4 11 3H4v7l9.6 10.4a2 2 0 0 0 2.8 0l4.2-4.2a2 2 0 0 0 0-2.8Z"/><circle cx="8" cy="7" r="1.4" fill="currentColor" stroke="none"/></svg>'+
+      'Free only<span class="n">'+free+'</span></button>'+
+    months.map(function(m){
+      var n=shown.filter(function(e){return e.month===m;}).length;
+      return n?'<button type="button" class="orgmonthchip" data-orgmonth="'+m+'">'+
+        MONTHS[m].short+'<span class="n">'+n+'</span></button>':"";
+    }).join("")+
+  '</div>';
+
+  if(!shown.length){
+    html+='<div class="empty" style="margin-top:18px"><b>No free events listed</b>'+
+      esc(org)+' has no free events in the 2027 calendar yet.'+
+      '<br /><button type="button" data-orgshowall="1">Show all '+evs.length+' events</button></div>';
+  }else{
+    months.forEach(function(m){
+      var group=shown.filter(function(e){return e.month===m;});
+      if(!group.length) return;
+      html+='<section class="orgmonth" id="orgmonth-'+m+'">'+
+        '<h3 class="orgmonthhead">'+MONTHS[m].name+' 2027'+
+        '<span>'+group.length+(group.length===1?" event":" events")+'</span></h3>'+
+        '<div class="cards">'+group.map(function(e){
+          return cardHtml(e,{date:true,hideOrg:true});
+        }).join("")+'</div></section>';
+    });
+  }
+  document.getElementById("orgview").innerHTML=html;
+  document.getElementById("orgfree").addEventListener("click",function(){
+    state.orgFree=!state.orgFree;
+    renderOrg();
+    var btn=document.getElementById("orgfree");
+    if(btn) btn.focus();
+  });
+}
+function openOrg(org,fromHash){
+  if(!ORGS[org]) return;
+  if(!state.org) browseScrollY=window.scrollY||0;
+  if(state.org!==org) state.orgFree=false;
+  state.org=org;
+  document.getElementById("overlay").classList.remove("open");
+  document.getElementById("orgdiroverlay").classList.remove("open");
+  document.getElementById("pickeroverlay").classList.remove("open");
+  document.body.style.overflow="";
+  if(!fromHash && parseOrgHash()!==org) pushHash(orgHash(org));
+  render();
+  window.scrollTo(0,0);
+  var title=document.getElementById("orgtitle");
+  if(title) title.focus({preventScroll:true});
+}
+function closeOrg(fromHash){
+  state.org=null; state.orgFree=false;
+  if(!fromHash && parseOrgHash()) pushHash("#");
+  render();
+  window.scrollTo(0,browseScrollY);
+}
+
+/* ---------- organisation directory ---------- */
+var dirOverlay=null, dirLastFocus=null;
+function renderDirList(){
+  var q=document.getElementById("dirq").value.trim().toLowerCase();
+  var names=ORG_NAMES.filter(function(name){
+    if(!q) return true;
+    var hay=(name+" "+orgIndustries(name).map(function(k){
+      return ind({industry:k}).label;
+    }).join(" ")).toLowerCase();
+    return hay.indexOf(q)>=0;
+  });
+  document.getElementById("dirsub").textContent=
+    names.length+(names.length===1?" organisation":" organisations")+
+    " · tap one to see all of its 2027 events, month by month.";
+  document.getElementById("dirlist").innerHTML=names.length?names.map(function(name){
+    var evs=ORGS[name], i=ind({industry:orgIndustries(name)[0]});
+    return '<button type="button" class="dirrow" data-org="'+esc(name)+'" style="--c:'+i.color+'" '+
+      'aria-label="View all '+evs.length+' events by '+esc(name)+'">'+
+      logoHtml(evs[0],false)+
+      '<span class="dirmeta"><span class="dirname">'+esc(name)+'</span>'+
+      '<span class="dirsub">'+esc(i.label)+'</span></span>'+
+      '<span class="dircount">'+evs.length+(evs.length===1?" event":" events")+'</span>'+
+      '<span class="orgchev" aria-hidden="true">›</span></button>';
+  }).join("")
+  :'<div class="empty"><b>No organisations match</b>Try a different search.</div>';
+}
+function openDir(){
+  dirLastFocus=document.activeElement;
+  renderDirList();
+  dirOverlay.classList.add("open");
+  document.body.style.overflow="hidden";
+  if(window.matchMedia("(min-width:700px)").matches)
+    document.getElementById("dirq").focus();
+  else document.getElementById("dirclose").focus();
+}
+function closeDir(){
+  dirOverlay.classList.remove("open");
+  if(!document.getElementById("overlay").classList.contains("open") &&
+     !document.getElementById("pickeroverlay").classList.contains("open"))
+    document.body.style.overflow="";
+  if(dirLastFocus && dirLastFocus.focus && document.contains(dirLastFocus))
+    dirLastFocus.focus();
 }
 
 /* ---------- detail sheet ---------- */
@@ -1707,7 +2044,9 @@ function openPicker(){
 }
 function closePicker(){
   pickerOverlay.classList.remove("open");
-  if(!overlay.classList.contains("open")) document.body.style.overflow="";
+  if(!overlay.classList.contains("open") &&
+     !(dirOverlay && dirOverlay.classList.contains("open")))
+    document.body.style.overflow="";
   if(pickerLastFocus && pickerLastFocus.focus && document.contains(pickerLastFocus)) pickerLastFocus.focus();
 }
 
@@ -1793,8 +2132,10 @@ function openSheet(e){
     }).join("")+'</span>'+
     '<button type="button" class="closebtn" id="closebtn" aria-label="Close">✕</button></div>'+
     '<h2 id="sheettitle">'+esc(e.title)+'</h2>'+
-    '<div class="orgrow sheetorgrow" style="--c:'+i.color+'">'+logoHtml(e,true)+
-    '<p class="sheetorg">'+esc(e.org)+'</p></div>'+
+    '<button type="button" class="orgbtn sheetorgbtn" data-org="'+esc(e.org)+'" style="--c:'+i.color+'" '+
+      'aria-label="View all '+ORGS[e.org].length+' events by '+esc(e.org)+'">'+logoHtml(e,true)+
+      '<span><span class="org sheetorg">'+esc(e.org)+'</span>'+
+      '<span class="orgviewall">View all '+ORGS[e.org].length+' events by this organiser ›</span></span></button>'+
     '<dl class="rows">'+
       '<div class="row"><dt>Date</dt><dd>'+esc(fullDate(e))+'</dd></div>'+
       '<div class="row"><dt>Time</dt><dd>'+esc(timeLabel(e))+(e.startMin!=null?' <span class="note">New Zealand time</span>':"")+'</dd></div>'+
@@ -1879,13 +2220,16 @@ function openSheet(e){
 }
 function closeSheet(){
   overlay.classList.remove("open");
-  document.body.style.overflow="";
+  if(!dirOverlay.classList.contains("open") &&
+     !document.getElementById("pickeroverlay").classList.contains("open"))
+    document.body.style.overflow="";
   if(lastFocus && lastFocus.focus) lastFocus.focus();
 }
 overlay.addEventListener("click",function(ev){ if(ev.target===overlay) closeSheet(); });
 document.addEventListener("keydown",function(ev){
   if(ev.key!=="Escape") return;
-  if(pickerOverlay.classList.contains("open")) closePicker();
+  if(dirOverlay.classList.contains("open")) closeDir();
+  else if(pickerOverlay.classList.contains("open")) closePicker();
   else if(overlay.classList.contains("open")) closeSheet();
 });
 
@@ -1936,7 +2280,21 @@ document.getElementById("q").addEventListener("input",function(){
   state.q=this.value.trim().toLowerCase(); render();
 });
 document.getElementById("clear").addEventListener("click",clearFilters);
-document.querySelector("main").addEventListener("click",function(ev){
+document.addEventListener("click",function(ev){
+  var orgBtn=ev.target.closest("[data-org]");
+  if(orgBtn){ openOrg(orgBtn.getAttribute("data-org")); return; }
+  if(ev.target.closest("[data-orgback]")){ closeOrg(); return; }
+  if(ev.target.closest("[data-orgshowall]")){
+    state.orgFree=false; renderOrg();
+    var fb=document.getElementById("orgfree"); if(fb) fb.focus();
+    return;
+  }
+  var monthChip=ev.target.closest("[data-orgmonth]");
+  if(monthChip){
+    var target=document.getElementById("orgmonth-"+monthChip.getAttribute("data-orgmonth"));
+    if(target) target.scrollIntoView({behavior:window.matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"});
+    return;
+  }
   var dayBtn=ev.target.closest(".day.has");
   if(dayBtn){ state.selDay=+dayBtn.getAttribute("data-day"); render(); return; }
   if(ev.target.closest("[data-clear]")){ clearFilters(); return; }
@@ -1944,6 +2302,43 @@ document.querySelector("main").addEventListener("click",function(ev){
   var card=ev.target.closest(".card");
   if(card) openSheet(byId[+card.getAttribute("data-id")]);
 });
+
+/* ---------- organisation directory wiring ---------- */
+dirOverlay=document.getElementById("orgdiroverlay");
+document.getElementById("openorgs").addEventListener("click",openDir);
+document.getElementById("dirclose").addEventListener("click",closeDir);
+document.getElementById("dirq").addEventListener("input",renderDirList);
+dirOverlay.addEventListener("click",function(ev){
+  if(ev.target===dirOverlay) closeDir();
+});
+
+/* ---------- feedback: opens the visitor's email app addressed to
+   loyd4484@gmail.com with the message prefilled ---------- */
+document.getElementById("fbform").addEventListener("submit",function(ev){
+  ev.preventDefault();
+  var msg=document.getElementById("fbmsg").value.trim();
+  var email=document.getElementById("fbemail").value.trim();
+  var status=document.getElementById("fbstatus");
+  if(!msg){
+    status.textContent="Write your feedback first, then press Send feedback.";
+    document.getElementById("fbmsg").focus();
+    return;
+  }
+  var body=msg+(email?"\n\nReply to: "+email:"");
+  status.textContent="Opening your email app — press send there to deliver your feedback to loyd4484@gmail.com.";
+  window.location.href="mailto:loyd4484@gmail.com"+
+    "?subject="+encodeURIComponent("NZ Pro Events feedback")+
+    "&body="+encodeURIComponent(body);
+});
+
+/* ---------- org page deep link / browser back ---------- */
+function syncOrgFromHash(){
+  var org=parseOrgHash();
+  if(org && ORGS[org] && state.org!==org) openOrg(org,true);
+  else if(!org && state.org) closeOrg(true);
+}
+window.addEventListener("popstate",syncOrgFromHash);
+window.addEventListener("hashchange",syncOrgFromHash);
 
 /* ---------- email sign-up via Buttondown (optional, browsing stays open).
    The form posts straight to Buttondown, but only when the newsletter
@@ -1963,8 +2358,13 @@ document.getElementById("signupform").addEventListener("submit",function(ev){
 });
 
 loadStoredMode();
+var deepOrg=parseOrgHash();
+if(deepOrg && ORGS[deepOrg]){ state.org=deepOrg; choiceMade=true; }
 render();
-if(!choiceMade) openPicker();
+if(state.org){
+  var deepTitle=document.getElementById("orgtitle");
+  if(deepTitle) deepTitle.focus({preventScroll:true});
+}else if(!choiceMade) openPicker();
 </script>
 </body>
 </html>
