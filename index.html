@@ -326,6 +326,49 @@
     .adslot .adcta{padding:8px 12px;font-size:13.5px}
   }
 
+  /* ---------- email sign-up ---------- */
+  .signup{
+    background:var(--surface);border:1.5px solid var(--line);border-radius:var(--radius);
+    padding:20px;margin:4px 0 14px;display:grid;gap:16px;
+  }
+  @media (min-width:780px){
+    .signup{grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);align-items:center;gap:28px;padding:24px}
+  }
+  .signup h2{font-family:"Archivo",sans-serif;font-size:24px;line-height:1.15;font-weight:800;letter-spacing:-.015em;margin:0 0 7px}
+  .signup .signupcopy{margin:0;color:var(--muted);font-size:15.5px;font-weight:500;max-width:46ch}
+  .signup .signupcopy b{color:var(--ink)}
+  .signupform{display:grid;gap:10px}
+  .signupform label.emaillabel{font-size:14px;font-weight:800}
+  .signuprow{display:flex;gap:10px;flex-wrap:wrap}
+  .signuprow input[type="email"]{
+    flex:1 1 220px;min-width:0;min-height:50px;border:1.5px solid var(--line);border-radius:12px;
+    background:var(--bg);padding:11px 14px;font-size:16px;
+  }
+  .signuprow input[type="email"]:focus-visible{outline:3px solid var(--muted);outline-offset:2px}
+  .signupbtn{
+    flex:0 1 auto;min-height:50px;padding:11px 22px;border-radius:12px;border:1.5px solid var(--accent);
+    background:var(--accent);color:var(--accent-ink);font-weight:700;font-size:16px;white-space:nowrap;
+  }
+  .signupbtn:hover{text-decoration:underline;text-underline-offset:3px}
+  .signupbtn:focus-visible{outline:3px solid var(--muted);outline-offset:2px}
+  .newscheck{
+    display:flex;align-items:flex-start;gap:10px;min-height:44px;padding:8px 2px;cursor:pointer;
+    font-size:15.5px;font-weight:600;line-height:1.4;
+  }
+  .newscheck input{
+    flex:none;width:22px;height:22px;margin:1px 0 0;accent-color:var(--accent);cursor:pointer;
+  }
+  .newscheck .newssub{display:block;color:var(--muted);font-weight:500;font-size:14px;margin-top:1px}
+  .signupnote{margin:0;color:var(--muted);font-size:13.5px;font-weight:500}
+  .signupstatus{margin:0;font-size:14.5px;font-weight:700;color:var(--free)}
+  .signupstatus:empty{display:none}
+  @media (max-width:560px){
+    .signup{padding:18px}
+    .signuprow{flex-direction:column}
+    .signuprow input[type="email"]{flex:none;width:100%}
+    .signupbtn{width:100%}
+  }
+
   footer{margin-top:44px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:14px}
   footer p{margin:0 0 8px;max-width:72ch}
   .hidden{display:none !important}
@@ -339,6 +382,28 @@
     <p class="sub">Networking, seminars, webinars and conferences from 169 New Zealand professional bodies, business networks, student associations and community groups. Pick your industry and event type to narrow it down, or browse everything in one calendar.</p>
     <div class="stats" id="stats"></div>
   </header>
+
+  <section class="signup" aria-labelledby="signuptitle">
+    <div>
+      <h2 id="signuptitle">Sign up by email</h2>
+      <p class="signupcopy">Join NZ Pro Events with your email address, and tick the box if you would like the newsletter too. <b>No sign-up is needed to browse.</b> The full calendar stays open to everyone.</p>
+    </div>
+    <form class="signupform" id="signupform">
+      <label class="emaillabel" for="signupemail">Email address</label>
+      <div class="signuprow">
+        <input type="email" id="signupemail" name="email" placeholder="you@example.com" autocomplete="email" inputmode="email" required />
+        <button type="submit" class="signupbtn">Sign up by email</button>
+      </div>
+      <label class="newscheck" for="newsletter">
+        <input type="checkbox" id="newsletter" name="newsletter" />
+        <span>Yes, email me the NZ Pro Events newsletter
+          <span class="newssub">New events and registration deadlines, sent to your inbox.</span>
+        </span>
+      </label>
+      <p class="signupnote">This opens your email app with your sign-up ready to send to us. We add you from that email.</p>
+      <p class="signupstatus" id="signupstatus" aria-live="polite"></p>
+    </form>
+  </section>
 
   <a class="adslot featured" href="mailto:loyd4484@gmail.com?subject=NZ%20Pro%20Events%20%E2%80%94%20Featured%20banner%20enquiry" aria-label="Advertise here: your event featured at the top of NZ Pro Events. Email to enquire.">
     <span class="adtag">Ad</span>
@@ -1732,6 +1797,26 @@ document.querySelector("main").addEventListener("click",function(ev){
   if(ev.target.closest("[data-all]")){ setMode("all"); return; }
   var card=ev.target.closest(".card");
   if(card) openSheet(byId[+card.getAttribute("data-id")]);
+});
+
+/* ---------- email sign-up (optional, browsing stays open) ---------- */
+document.getElementById("signupform").addEventListener("submit",function(ev){
+  ev.preventDefault();
+  var email=document.getElementById("signupemail").value.trim();
+  var newsletter=document.getElementById("newsletter").checked;
+  if(!email) return;
+  var subject="NZ Pro Events - email sign-up"+(newsletter?" + newsletter":"");
+  var body=[
+    "Hi NZ Pro Events,",
+    "",
+    "Please sign me up for NZ Pro Events.",
+    "",
+    "Email: "+email,
+    "Newsletter: "+(newsletter?"Yes, please email me the NZ Pro Events newsletter.":"No thanks."),
+    "Industry: "+modeLabel()
+  ].join("\n");
+  document.getElementById("signupstatus").textContent="Your email app should open now. Press send there to finish signing up.";
+  window.location.href="mailto:loyd4484@gmail.com?subject="+encodeURIComponent(subject)+"&body="+encodeURIComponent(body);
 });
 
 loadStoredMode();
