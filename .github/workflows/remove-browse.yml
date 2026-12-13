@@ -1,0 +1,70 @@
+name: Remove Browse section
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  remove:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Remove Browse section from index.html
+        run: |
+          python3 - <<'PY'
+          import re, sys
+          from pathlib import Path
+          p = Path('index.html')
+          s = p.read_text(encoding='utf-8')
+          print('original chars', len(s))
+          targets = ['Browse 2027 events by city and industry', 'Browse events by city and industry']
+          idx = -1
+          for t in targets:
+              print(t, s.count(t))
+              if s.count(t):
+                  idx = s.find(t)
+                  break
+          if idx == -1:
+              for m in re.finditer('Browse', s):
+                  print(m.start(), repr(s[m.start()-120:m.start()+200]))
+              sys.exit('Browse target not found')
+          start = s.rfind('<section', 0, idx)
+          print('section start', start, 'target', idx)
+          print('context', repr(s[max(0, start-200):idx+200]))
+          if start == -1 or '</section>' in s[start:idx]:
+              sys.exit('Enclosing section not found; aborting without changes')
+          depth = 0
+          end = None
+          for m in re.finditer(r'<section\b[^>]*>|</section\s*>', s[start:], re.I):
+              tag = m.group(0).lower()
+              if tag.startswith('</'):
+                  depth -= 1
+                  if depth == 0:
+                      end = start + m.end()
+                      break
+              elif not tag.endswith('/>'):
+                  depth += 1
+          if end is None:
+              sys.exit('Section end not found')
+          removed = s[start:end]
+          print('removed chars', len(removed))
+          print('removed head', repr(removed[:500]))
+          print('removed tail', repr(removed[-500:]))
+          if not (200 < len(removed) < 300000):
+              sys.exit('Removed size out of expected range; aborting')
+          new = s[:start] + s[end:]
+          for t in targets:
+              if t in new:
+                  sys.exit('Target still present after removal')
+          if 'Find your next' not in new:
+              sys.exit('Homepage marker missing after removal')
+          p.write_text(new, encoding='utf-8')
+          print('new chars', len(new))
+          PY
+      - name: Commit and push
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git rm -q .github/workflows/remove-browse.yml
+          git add index.html
+          git commit -m 'Remove Browse section from homepage'
+          git push
