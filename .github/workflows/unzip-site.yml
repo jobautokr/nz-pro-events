@@ -12,6 +12,26 @@ jobs:
           mkdir -p /tmp/extracted
           unzip -o nz-pro-events-site.zip -d /tmp/extracted
           rsync -a --exclude='.git/' --exclude='.github/' /tmp/extracted/ ./
+          python3 - <<'PY'
+          import pathlib, re, sys
+          from urllib.parse import unquote
+          sitemap = pathlib.Path('sitemap.xml').read_text(encoding='utf-8', errors='ignore')
+          keep = {unquote(s) for s in re.findall(r'/events/([^/<>]+)/', sitemap)}
+          pages = sorted(pathlib.Path('events').glob('*/index.html'))
+          orphans = [p for p in pages if p.parent.name not in keep]
+          print(f'Sitemap event slugs: {len(keep)}')
+          print(f'Event detail pages: {len(pages)}')
+          print(f'Orphan detail pages: {len(orphans)}')
+          if len(keep) < 500 or len(orphans) > 200:
+              sys.exit('Safety check failed: refusing orphan cleanup')
+          for page in orphans:
+              print(f'Removing orphan: {page}')
+              page.unlink()
+              try:
+                  page.parent.rmdir()
+              except OSError:
+                  pass
+          PY
           rm -f nz-pro-events-site.zip
       - name: Commit changes
         run: |
