@@ -24,12 +24,9 @@ jobs:
                   idx = s.find(t)
                   break
           if idx == -1:
-              for m in re.finditer('Browse', s):
-                  print(m.start(), repr(s[m.start()-120:m.start()+200]))
               sys.exit('Browse target not found')
           start = s.rfind('<section', 0, idx)
           print('section start', start, 'target', idx)
-          print('context', repr(s[max(0, start-200):idx+200]))
           if start == -1 or '</section>' in s[start:idx]:
               sys.exit('Enclosing section not found; aborting without changes')
           depth = 0
@@ -45,18 +42,24 @@ jobs:
                   depth += 1
           if end is None:
               sys.exit('Section end not found')
+          before = re.search(r'<!--\s*seo-links:start\s*-->\s*$', s[:start])
+          if before:
+              start = before.start()
+          after = re.match(r'\s*<!--\s*seo-links:end\s*-->', s[end:])
+          if after:
+              end = end + after.end()
           removed = s[start:end]
           print('removed chars', len(removed))
-          print('removed head', repr(removed[:500]))
-          print('removed tail', repr(removed[-500:]))
+          print('removed head', repr(removed[:300]))
+          print('removed tail', repr(removed[-300:]))
           if not (200 < len(removed) < 300000):
               sys.exit('Removed size out of expected range; aborting')
           new = s[:start] + s[end:]
           for t in targets:
               if t in new:
                   sys.exit('Target still present after removal')
-          if 'Find your next' not in new:
-              sys.exit('Homepage marker missing after removal')
+          if '</html>' not in new or 'NZ Pro Events' not in new:
+              sys.exit('Homepage markers missing after removal')
           p.write_text(new, encoding='utf-8')
           print('new chars', len(new))
           PY
