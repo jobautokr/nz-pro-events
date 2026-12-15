@@ -10,7 +10,7 @@ jobs:
       - name: Extract zip over repo
         run: |
           mkdir -p /tmp/extracted
-          unzip -o nz-pro-events-site.zip -d /tmp/extracted
+          unzip -o nz-pro-events-site*.zip -d /tmp/extracted
           rsync -a --exclude='.git/' --exclude='.github/' /tmp/extracted/ ./
           python3 - <<'PY'
           import pathlib, re, sys
@@ -32,7 +32,7 @@ jobs:
               except OSError:
                   pass
           PY
-          rm -f nz-pro-events-site.zip
+          rm -f nz-pro-events-site*.zip
       - name: Commit changes
         run: |
           git config user.name "github-actions[bot]"
