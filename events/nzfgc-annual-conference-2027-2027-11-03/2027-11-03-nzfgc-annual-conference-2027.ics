@@ -26,8 +26,8 @@ DTSTART;TZID=Pacific/Auckland:20271103T160000
 DTEND;TZID=Pacific/Auckland:20271105T160000
 SUMMARY:NZFGC Annual Conference 2027
 LOCATION:Ahuriri Napier
-DESCRIPTION:NZ Food and Grocery Council · Industry\nView on the organiser
-  site: https://www.fgc.org.nz/events-1/nzfgc-annual-conference-2027
+DESCRIPTION:NZ Food and Grocery Council · Industry\nVisit website: https:
+ //www.fgc.org.nz/events-1/nzfgc-annual-conference-2027
 URL:https://www.fgc.org.nz/events-1/nzfgc-annual-conference-2027
 END:VEVENT
 END:VCALENDAR

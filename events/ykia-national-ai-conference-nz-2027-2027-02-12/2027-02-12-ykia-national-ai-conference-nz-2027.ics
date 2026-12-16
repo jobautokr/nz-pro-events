@@ -27,8 +27,8 @@ DTSTART;TZID=Pacific/Auckland:20270212T083000
 DTEND;TZID=Pacific/Auckland:20270212T170000
 SUMMARY:YKIA National AI Conference NZ 2027
 LOCATION:Novotel Auckland Airport\, 35 Tom Pearce Drive
-DESCRIPTION:Young Kiwi in AI · Young Professionals\nView on the organiser
-  site: https://www.youngkiwisai.nz/conference
+DESCRIPTION:Young Kiwi in AI · Young Professionals\nVisit website: https:
+ //www.youngkiwisai.nz/conference
 URL:https://www.youngkiwisai.nz/conference
 END:VEVENT
 END:VCALENDAR

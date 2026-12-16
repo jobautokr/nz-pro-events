@@ -27,8 +27,8 @@ DTSTART;TZID=Pacific/Auckland:20270128T163000
 DTEND;TZID=Pacific/Auckland:20270128T183000
 SUMMARY:2027 NZ Hi-Tech Awards Dunedin Launch
 LOCATION:Virtual Eye
-DESCRIPTION:NZ Hi-Tech Trust · Tech\nView on the organiser site: https://
- www.hitech.org.nz/events/all-events/
+DESCRIPTION:NZ Hi-Tech Trust · Tech\nVisit website: https://www.hitech.or
+ g.nz/events/all-events/
 URL:https://www.hitech.org.nz/events/all-events/
 END:VEVENT
 END:VCALENDAR

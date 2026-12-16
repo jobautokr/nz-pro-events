@@ -27,9 +27,9 @@ DTSTART;TZID=Pacific/Auckland:20270222T090000
 DTEND;TZID=Pacific/Auckland:20270222T130000
 SUMMARY:International Orientation - Semester One
 LOCATION:Sir Owen G Glenn Building\, 12 Grafton Road\, City Campus
-DESCRIPTION:University of Auckland · Students\nView on the organiser site
- : https://www.auckland.ac.nz/en/students/student-support/personal-support
- /international-student-support/international-orientation.html
+DESCRIPTION:University of Auckland · Students\nVisit website: https://www
+ .auckland.ac.nz/en/students/student-support/personal-support/internationa
+ l-student-support/international-orientation.html
 URL:https://www.auckland.ac.nz/en/students/student-support/personal-suppo
  rt/international-student-support/international-orientation.html
 END:VEVENT

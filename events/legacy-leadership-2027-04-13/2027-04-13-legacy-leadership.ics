@@ -26,9 +26,8 @@ DTSTART;TZID=Pacific/Auckland:20270413T090000
 DTEND;TZID=Pacific/Auckland:20270414T170000
 SUMMARY:Legacy Leadership
 LOCATION:Invercargill
-DESCRIPTION:Southland Chamber of Commerce · Regional Business\nView on th
- e organiser site: https://southlandchamber.co.nz/events/events/legacy-lea
- dership-2
+DESCRIPTION:Southland Chamber of Commerce · Regional Business\nVisit webs
+ ite: https://southlandchamber.co.nz/events/events/legacy-leadership-2
 URL:https://southlandchamber.co.nz/events/events/legacy-leadership-2
 END:VEVENT
 END:VCALENDAR

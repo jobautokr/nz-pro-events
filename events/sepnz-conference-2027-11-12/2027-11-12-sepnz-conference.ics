@@ -26,8 +26,8 @@ DTSTART;TZID=Pacific/Auckland:20271112T090000
 DTEND;TZID=Pacific/Auckland:20271113T170000
 SUMMARY:SEPNZ Conference
 LOCATION:Tauranga
-DESCRIPTION:Physiotherapy NZ (PNZ) · Health\nView on the organiser site: 
- https://pnz.org.nz/Event?Action=View&Event_id=4598
+DESCRIPTION:Physiotherapy NZ (PNZ) · Health\nVisit website: https://pnz.o
+ rg.nz/Event?Action=View&Event_id=4598
 URL:https://pnz.org.nz/Event?Action=View&Event_id=4598
 END:VEVENT
 END:VCALENDAR

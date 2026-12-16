@@ -27,8 +27,8 @@ DTSTART;TZID=Pacific/Auckland:20270312T090000
 DTEND;TZID=Pacific/Auckland:20270312T150000
 SUMMARY:NZNO Nursing Research Section Golden Jubilee Research Forum
 LOCATION:UCOL
-DESCRIPTION:NZ Nurses Organisation (NZNO) · Health\nView on the organiser
-  site: https://nz.linkedin.com/company/nznonrs/
+DESCRIPTION:NZ Nurses Organisation (NZNO) · Health\nVisit website: https:
+ //nz.linkedin.com/company/nznonrs/
 URL:https://nz.linkedin.com/company/nznonrs/
 END:VEVENT
 END:VCALENDAR

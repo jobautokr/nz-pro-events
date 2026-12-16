@@ -27,8 +27,7 @@ DTSTART;TZID=Pacific/Auckland:20270319T081500
 DTEND;TZID=Pacific/Auckland:20270319T173000
 SUMMARY:Residential Property Management Conference 2027
 LOCATION:LIFE Central
-DESCRIPTION:REINZ · Property\nView on the organiser site: https://rpm2027
- .reinz.co.nz/
+DESCRIPTION:REINZ · Property\nVisit website: https://rpm2027.reinz.co.nz/
 URL:https://rpm2027.reinz.co.nz/
 END:VEVENT
 END:VCALENDAR

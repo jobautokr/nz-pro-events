@@ -26,8 +26,8 @@ DTSTART;VALUE=DATE:20270517
 DTEND;VALUE=DATE:20270518
 SUMMARY:Techweek27
 LOCATION:Online
-DESCRIPTION:Tech New Zealand (NZTech) · Tech\nView on the organiser site:
-  https://techweek.co.nz/
+DESCRIPTION:Tech New Zealand (NZTech) · Tech\nVisit website: https://tech
+ week.co.nz/
 URL:https://techweek.co.nz/
 END:VEVENT
 END:VCALENDAR

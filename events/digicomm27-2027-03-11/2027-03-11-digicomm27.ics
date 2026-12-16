@@ -26,8 +26,8 @@ DTSTART;TZID=Pacific/Auckland:20270311T080000
 DTEND;TZID=Pacific/Auckland:20270311T180000
 SUMMARY:DigiComm27
 LOCATION:Aotea Centre
-DESCRIPTION:NZ Institute of Building · Construction\nView on the organise
- r site: https://buildinginstitute.nz/connect/digicomm27
+DESCRIPTION:NZ Institute of Building · Construction\nVisit website: https
+ ://buildinginstitute.nz/connect/digicomm27
 URL:https://buildinginstitute.nz/connect/digicomm27
 END:VEVENT
 END:VCALENDAR

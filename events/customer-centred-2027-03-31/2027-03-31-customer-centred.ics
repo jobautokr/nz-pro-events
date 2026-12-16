@@ -26,8 +26,8 @@ DTSTART;TZID=Pacific/Auckland:20270331T090000
 DTEND;TZID=Pacific/Auckland:20270331T170000
 SUMMARY:Customer Centred
 LOCATION:Grand Millennium Auckland
-DESCRIPTION:Brightstar · Operations & Procurement\nView on the organiser 
- site: https://brightstar.co.nz/events/customer-centred/
+DESCRIPTION:Brightstar · Operations & Procurement\nVisit website: https:/
+ /brightstar.co.nz/events/customer-centred/
 URL:https://brightstar.co.nz/events/customer-centred/
 END:VEVENT
 END:VCALENDAR

@@ -26,8 +26,8 @@ DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:OPAL Study Day
 LOCATION:Auckland
-DESCRIPTION:Physiotherapy NZ (PNZ) · Health\nView on the organiser site: 
- https://pnz.org.nz/Event?Action=View&Event_id=4444
+DESCRIPTION:Physiotherapy NZ (PNZ) · Health\nVisit website: https://pnz.o
+ rg.nz/Event?Action=View&Event_id=4444
 URL:https://pnz.org.nz/Event?Action=View&Event_id=4444
 END:VEVENT
 END:VCALENDAR

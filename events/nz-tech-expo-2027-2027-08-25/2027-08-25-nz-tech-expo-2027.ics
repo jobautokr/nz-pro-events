@@ -26,8 +26,8 @@ DTSTART;VALUE=DATE:20270825
 DTEND;VALUE=DATE:20270826
 SUMMARY:NZ Tech Expo 2027
 LOCATION:New Zealand International Convention Centre (NZICC)
-DESCRIPTION:NZ Tech Expo · Tech\nView on the organiser site: https://nzte
- chexpo.co.nz/about-us
+DESCRIPTION:NZ Tech Expo · Tech\nVisit website: https://nztechexpo.co.nz/
+ about-us
 URL:https://nztechexpo.co.nz/about-us
 END:VEVENT
 END:VCALENDAR

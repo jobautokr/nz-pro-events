@@ -26,8 +26,8 @@ DTSTART;TZID=Pacific/Auckland:20270302T120000
 DTEND;TZID=Pacific/Auckland:20270302T124500
 SUMMARY:Pay off your home loan faster
 LOCATION:Online
-DESCRIPTION:ANZ Bank New Zealand · Finance\nView on the organiser site: h
- ttps://www.anz.co.nz/banking-with-anz/financial-wellbeing/webinars/
+DESCRIPTION:ANZ Bank New Zealand · Finance\nVisit website: https://www.an
+ z.co.nz/banking-with-anz/financial-wellbeing/webinars/
 URL:https://www.anz.co.nz/banking-with-anz/financial-wellbeing/webinars/
 END:VEVENT
 END:VCALENDAR

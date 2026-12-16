@@ -27,8 +27,8 @@ DTSTART;TZID=Pacific/Auckland:20270318T074500
 DTEND;TZID=Pacific/Auckland:20270318T181500
 SUMMARY:Residential Development Summit 2027
 LOCATION:New Zealand International Convention Centre
-DESCRIPTION:Property Council NZ · Property\nView on the organiser site: h
- ttps://www.propertynz.co.nz/residential-development-summit
+DESCRIPTION:Property Council NZ · Property\nVisit website: https://www.pr
+ opertynz.co.nz/residential-development-summit
 URL:https://www.propertynz.co.nz/residential-development-summit
 END:VEVENT
 END:VCALENDAR

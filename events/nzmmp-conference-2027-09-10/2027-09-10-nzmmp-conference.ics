@@ -26,8 +26,8 @@ DTSTART;VALUE=DATE:20270910
 DTEND;VALUE=DATE:20270911
 SUMMARY:NZMMP Conference
 LOCATION:Wellington
-DESCRIPTION:Physiotherapy NZ (PNZ) · Health\nView on the organiser site: 
- https://pnz.org.nz/Category?Action=View&Category_id=1213
+DESCRIPTION:Physiotherapy NZ (PNZ) · Health\nVisit website: https://pnz.o
+ rg.nz/Category?Action=View&Category_id=1213
 URL:https://pnz.org.nz/Category?Action=View&Category_id=1213
 END:VEVENT
 END:VCALENDAR

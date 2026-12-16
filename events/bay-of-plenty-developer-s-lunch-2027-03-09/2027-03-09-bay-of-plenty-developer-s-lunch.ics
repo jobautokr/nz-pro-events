@@ -27,8 +27,8 @@ DTSTART;TZID=Pacific/Auckland:20270309T113000
 DTEND;TZID=Pacific/Auckland:20270309T130000
 SUMMARY:Bay of Plenty Developer's Lunch
 LOCATION:Tauranga Club
-DESCRIPTION:Property Council NZ · Property\nView on the organiser site: h
- ttps://www.propertynz.co.nz/event/bay-of-plenty-developers-lunch
+DESCRIPTION:Property Council NZ · Property\nVisit website: https://www.pr
+ opertynz.co.nz/event/bay-of-plenty-developers-lunch
 URL:https://www.propertynz.co.nz/event/bay-of-plenty-developers-lunch
 END:VEVENT
 END:VCALENDAR

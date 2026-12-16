@@ -27,9 +27,8 @@ DTSTART;TZID=Pacific/Auckland:20270318T161500
 DTEND;TZID=Pacific/Auckland:20270318T183000
 SUMMARY:Site Tour: Inside Beca's New Wellington Workspace
 LOCATION:55 Molesworth Street
-DESCRIPTION:Property Council NZ · Property\nView on the organiser site: h
- ttps://www.propertynz.co.nz/event/site-tour-inside-becas-new-wellington-w
- orkspace/
+DESCRIPTION:Property Council NZ · Property\nVisit website: https://www.pr
+ opertynz.co.nz/event/site-tour-inside-becas-new-wellington-workspace/
 URL:https://www.propertynz.co.nz/event/site-tour-inside-becas-new-welling
  ton-workspace/
 END:VEVENT

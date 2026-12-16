@@ -26,8 +26,8 @@ DTSTART;TZID=Pacific/Auckland:20270301T190000
 DTEND;TZID=Pacific/Auckland:20270301T220000
 SUMMARY:Accom Toga Party
 LOCATION:University of Auckland City Campus main stage
-DESCRIPTION:AUSA · Students\nView on the organiser site: https://ausa.org
- .nz/eventspartnerships/partnerships/
+DESCRIPTION:AUSA · Students\nVisit website: https://ausa.org.nz/eventspar
+ tnerships/partnerships/
 URL:https://ausa.org.nz/eventspartnerships/partnerships/
 END:VEVENT
 END:VCALENDAR

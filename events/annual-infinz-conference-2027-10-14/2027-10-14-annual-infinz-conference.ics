@@ -26,8 +26,8 @@ DTSTART;VALUE=DATE:20271014
 DTEND;VALUE=DATE:20271015
 SUMMARY:Annual INFINZ Conference
 LOCATION:New Zealand International Convention Centre
-DESCRIPTION:INFINZ · Finance\nView on the organiser site: https://www.inf
- inz.com/Site/INFINZConference/
+DESCRIPTION:INFINZ · Finance\nVisit website: https://www.infinz.com/Site/
+ INFINZConference/
 URL:https://www.infinz.com/Site/INFINZConference/
 END:VEVENT
 END:VCALENDAR

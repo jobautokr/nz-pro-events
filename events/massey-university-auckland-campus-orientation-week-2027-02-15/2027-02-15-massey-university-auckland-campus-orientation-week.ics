@@ -27,9 +27,9 @@ DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:Massey University Auckland campus Orientation Week
 LOCATION:Massey University Auckland campus
-DESCRIPTION:Massey University · Students\nView on the organiser site: htt
- ps://events.massey.ac.nz/orientation/on-campus-orientation/auckland-campu
- s-orientation/
+DESCRIPTION:Massey University · Students\nVisit website: https://events.m
+ assey.ac.nz/orientation/on-campus-orientation/auckland-campus-orientation
+ /
 URL:https://events.massey.ac.nz/orientation/on-campus-orientation/aucklan
  d-campus-orientation/
 END:VEVENT

@@ -26,8 +26,8 @@ DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:PWMH Hui
 LOCATION:Wellington
-DESCRIPTION:Physiotherapy NZ (PNZ) · Health\nView on the organiser site: 
- https://pnz.org.nz/Event?Action=View&Event_id=4567
+DESCRIPTION:Physiotherapy NZ (PNZ) · Health\nVisit website: https://pnz.o
+ rg.nz/Event?Action=View&Event_id=4567
 URL:https://pnz.org.nz/Event?Action=View&Event_id=4567
 END:VEVENT
 END:VCALENDAR

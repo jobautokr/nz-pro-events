@@ -26,8 +26,8 @@ DTSTART;VALUE=DATE:20270222
 DTEND;VALUE=DATE:20270223
 SUMMARY:Orientation Week 1
 LOCATION:University of Waikato Hamilton campus
-DESCRIPTION:University of Waikato · Students\nView on the organiser site:
-  https://www.waikato.ac.nz/news-events/events/orientation
+DESCRIPTION:University of Waikato · Students\nVisit website: https://www.
+ waikato.ac.nz/news-events/events/orientation
 URL:https://www.waikato.ac.nz/news-events/events/orientation
 END:VEVENT
 END:VCALENDAR

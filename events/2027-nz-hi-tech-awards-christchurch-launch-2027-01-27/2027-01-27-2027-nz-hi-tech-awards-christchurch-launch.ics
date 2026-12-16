@@ -27,8 +27,8 @@ DTSTART;TZID=Pacific/Auckland:20270127T163000
 DTEND;TZID=Pacific/Auckland:20270127T183000
 SUMMARY:2027 NZ Hi-Tech Awards Christchurch Launch
 LOCATION:Ministry of Awesome
-DESCRIPTION:NZ Hi-Tech Trust · Tech\nView on the organiser site: https://
- www.hitech.org.nz/events/all-events/
+DESCRIPTION:NZ Hi-Tech Trust · Tech\nVisit website: https://www.hitech.or
+ g.nz/events/all-events/
 URL:https://www.hitech.org.nz/events/all-events/
 END:VEVENT
 END:VCALENDAR

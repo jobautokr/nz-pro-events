@@ -27,8 +27,8 @@ DTSTART;TZID=Pacific/Auckland:20270322T083000
 DTEND;TZID=Pacific/Auckland:20270322T151500
 SUMMARY:National Cyber Security Summit 2027
 LOCATION:Tākina Wellington Convention and Exhibition Centre
-DESCRIPTION:Tech New Zealand / Brightstar · Tech\nView on the organiser s
- ite: https://technewzealand.org.nz/our-conferences/
+DESCRIPTION:Tech New Zealand / Brightstar · Tech\nVisit website: https://
+ technewzealand.org.nz/our-conferences/
 URL:https://technewzealand.org.nz/our-conferences/
 END:VEVENT
 END:VCALENDAR

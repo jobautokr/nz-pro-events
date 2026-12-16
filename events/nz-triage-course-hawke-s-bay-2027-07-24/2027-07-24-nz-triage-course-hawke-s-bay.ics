@@ -26,9 +26,9 @@ DTSTART;TZID=Pacific/Auckland:20270724T080000
 DTEND;TZID=Pacific/Auckland:20270724T163000
 SUMMARY:NZ Triage Course - Hawke's Bay
 LOCATION:Hawkes Bay Hospital\, Education Centre\, Canning Road\, Hastings
-DESCRIPTION:NZ Nurses Organisation (NZNO) · Health\nView on the organiser
-  site: https://www.nzno.org.nz/groups/colleges_sections/colleges/college_
- of_emergency_nurses/courses
+DESCRIPTION:NZ Nurses Organisation (NZNO) · Health\nVisit website: https:
+ //www.nzno.org.nz/groups/colleges_sections/colleges/college_of_emergency_
+ nurses/courses
 URL:https://www.nzno.org.nz/groups/colleges_sections/colleges/college_of_
  emergency_nurses/courses
 END:VEVENT

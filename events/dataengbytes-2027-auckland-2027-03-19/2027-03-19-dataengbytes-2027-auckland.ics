@@ -26,8 +26,8 @@ DTSTART;TZID=Pacific/Auckland:20270319T090000
 DTEND;TZID=Pacific/Auckland:20270319T173000
 SUMMARY:DataEngBytes 2027 — Auckland
 LOCATION:Auckland
-DESCRIPTION:DataEngBytes · Data\nView on the organiser site: https://data
- engbytes.com/2027/auckland/
+DESCRIPTION:DataEngBytes · Data\nVisit website: https://dataengbytes.com/
+ 2027/auckland/
 URL:https://dataengbytes.com/2027/auckland/
 END:VEVENT
 END:VCALENDAR

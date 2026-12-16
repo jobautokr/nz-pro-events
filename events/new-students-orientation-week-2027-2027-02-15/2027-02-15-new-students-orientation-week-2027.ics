@@ -27,9 +27,8 @@ DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:New Students' Orientation Week 2027
 LOCATION:Kelburn campus\, Victoria University of Wellington
-DESCRIPTION:Victoria University of Wellington · Students\nView on the org
- aniser site: https://www.wgtn.ac.nz/students/study/new-students/orientati
- on/about
+DESCRIPTION:Victoria University of Wellington · Students\nVisit website: 
+ https://www.wgtn.ac.nz/students/study/new-students/orientation/about
 URL:https://www.wgtn.ac.nz/students/study/new-students/orientation/about
 END:VEVENT
 END:VCALENDAR

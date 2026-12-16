@@ -1855,7 +1855,7 @@ function eventDetails(e){
   if(e.cpd) lines.push("CPD: "+cpdLabel(e)+" (stated by the organiser)");
   if(e.startMin!=null && e.endMin==null && !e.end_date)
     lines.push("The organiser lists a start time but no end time, so this entry runs for one hour.");
-  lines.push("View on the organiser site: "+e.url);
+  lines.push("Visit website: "+e.url);
   return lines.join("\n");
 }
 function googleUrl(e){
@@ -1938,7 +1938,7 @@ function openSheet(e){
       (e.cpd?'<div class="row"><dt>CPD</dt><dd>'+esc(cpdLabel(e))+' <span class="subdetail">Stated by the organiser on its own event page.</span></dd></div>':"")+
     '</dl>'+
     '<div class="actions">'+
-      '<a class="btn primary" href="'+esc(e.url)+'" target="_blank" rel="noopener">View on the organiser site '+
+      '<a class="btn primary" href="'+esc(e.url)+'" target="_blank" rel="noopener">Visit website '+
         '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>'+
       '<div class="calrow">'+
         '<a class="btn" href="'+esc(googleUrl(e))+'" target="_blank" rel="noopener">+ Google Calendar</a>'+

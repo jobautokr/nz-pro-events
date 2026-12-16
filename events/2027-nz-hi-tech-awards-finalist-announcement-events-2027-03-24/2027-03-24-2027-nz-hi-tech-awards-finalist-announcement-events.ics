@@ -27,8 +27,8 @@ DTSTART;TZID=Pacific/Auckland:20270324T173000
 DTEND;TZID=Pacific/Auckland:20270324T190000
 SUMMARY:2027 NZ Hi-Tech Awards Finalist Announcement Events
 LOCATION:Auckland\, Wellington and Christchurch (simultaneous events)
-DESCRIPTION:NZ Hi-Tech Trust · Tech\nView on the organiser site: https://
- www.hitech.org.nz/awards/faqs/
+DESCRIPTION:NZ Hi-Tech Trust · Tech\nVisit website: https://www.hitech.or
+ g.nz/awards/faqs/
 URL:https://www.hitech.org.nz/awards/faqs/
 END:VEVENT
 END:VCALENDAR

@@ -26,9 +26,8 @@ DTSTART;TZID=Pacific/Auckland:20270317T010000
 DTEND;TZID=Pacific/Auckland:20270318T090000
 SUMMARY:Māori Leadership Summit 2027
 LOCATION:Hilton Auckland\, Princes Wharf\, 147 Quay Street\, Auckland CBD
-DESCRIPTION:The Leadership Institute / Whakaaro · Leadership\nView on the
-  organiser site: https://www.theleadershipinstitute.com.au/maori-leadersh
- ip-summit
+DESCRIPTION:The Leadership Institute / Whakaaro · Leadership\nVisit websi
+ te: https://www.theleadershipinstitute.com.au/maori-leadership-summit
 URL:https://www.theleadershipinstitute.com.au/maori-leadership-summit
 END:VEVENT
 END:VCALENDAR

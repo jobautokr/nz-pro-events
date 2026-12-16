@@ -26,8 +26,8 @@ DTSTART;TZID=Pacific/Auckland:20270304T090000
 DTEND;TZID=Pacific/Auckland:20270304T190000
 SUMMARY:The Worthies Conference 2027
 LOCATION:Wellington
-DESCRIPTION:The Worthies Awards · Marketing & PR\nView on the organiser s
- ite: https://www.theworthiesawards.com/conference
+DESCRIPTION:The Worthies Awards · Marketing & PR\nVisit website: https://
+ www.theworthiesawards.com/conference
 URL:https://www.theworthiesawards.com/conference
 END:VEVENT
 END:VCALENDAR

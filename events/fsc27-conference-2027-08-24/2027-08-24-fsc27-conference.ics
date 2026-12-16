@@ -26,8 +26,7 @@ DTSTART;VALUE=DATE:20270824
 DTEND;VALUE=DATE:20270826
 SUMMARY:FSC27 Conference
 LOCATION:New Zealand International Convention Centre
-DESCRIPTION:FSC · Finance\nView on the organiser site: https://www.fsc.or
- g.nz/events
+DESCRIPTION:FSC · Finance\nVisit website: https://www.fsc.org.nz/events
 URL:https://www.fsc.org.nz/events
 END:VEVENT
 END:VCALENDAR

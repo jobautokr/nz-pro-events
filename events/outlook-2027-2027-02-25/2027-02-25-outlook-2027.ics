@@ -26,8 +26,8 @@ DTSTART;TZID=Pacific/Auckland:20270225T070000
 DTEND;TZID=Pacific/Auckland:20270225T100000
 SUMMARY:Outlook 2027
 LOCATION:Hilton Auckland\, 147 Quay Street\, Auckland CBD
-DESCRIPTION:FSC · Finance\nView on the organiser site: https://www.fsc.or
- g.nz/outlook-2027
+DESCRIPTION:FSC · Finance\nVisit website: https://www.fsc.org.nz/outlook-
+ 2027
 URL:https://www.fsc.org.nz/outlook-2027
 END:VEVENT
 END:VCALENDAR

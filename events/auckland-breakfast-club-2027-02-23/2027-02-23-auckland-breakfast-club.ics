@@ -26,8 +26,8 @@ DTSTART;TZID=Pacific/Auckland:20270223T073000
 DTEND;TZID=Pacific/Auckland:20270223T084500
 SUMMARY:Auckland Breakfast Club
 LOCATION:BNZ Auckland HQ
-DESCRIPTION:Property Council NZ · Property\nView on the organiser site: h
- ttps://www.propertynz.co.nz/event/auckland-breakfast-club/
+DESCRIPTION:Property Council NZ · Property\nVisit website: https://www.pr
+ opertynz.co.nz/event/auckland-breakfast-club/
 URL:https://www.propertynz.co.nz/event/auckland-breakfast-club/
 END:VEVENT
 END:VCALENDAR

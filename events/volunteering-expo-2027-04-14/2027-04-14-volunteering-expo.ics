@@ -26,9 +26,8 @@ DTSTART;TZID=Pacific/Auckland:20270414T110000
 DTEND;TZID=Pacific/Auckland:20270414T133000
 SUMMARY:Volunteering Expo
 LOCATION:The Pā\, Hamilton Campus
-DESCRIPTION:University of Waikato Careers & Employability · Students\nVie
- w on the organiser site: https://www.waikato.ac.nz/industry-partners/empl
- oyers/
+DESCRIPTION:University of Waikato Careers & Employability · Students\nVis
+ it website: https://www.waikato.ac.nz/industry-partners/employers/
 URL:https://www.waikato.ac.nz/industry-partners/employers/
 END:VEVENT
 END:VCALENDAR

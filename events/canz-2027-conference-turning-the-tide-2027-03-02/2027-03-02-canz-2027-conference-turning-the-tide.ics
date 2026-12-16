@@ -27,9 +27,8 @@ DTSTART;TZID=Pacific/Auckland:20270302T080000
 DTEND;TZID=Pacific/Auckland:20270302T170000
 SUMMARY:CANZ 2027 Conference - Turning the Tide
 LOCATION:Harbourside Function Venue\, 4 Taranaki Street
-DESCRIPTION:Companion Animals New Zealand · Health\nView on the organiser
-  site: https://www.companionanimals.nz/canz-2027-conference-turning-the-t
- ide
+DESCRIPTION:Companion Animals New Zealand · Health\nVisit website: https:
+ //www.companionanimals.nz/canz-2027-conference-turning-the-tide
 URL:https://www.companionanimals.nz/canz-2027-conference-turning-the-tide
 END:VEVENT
 END:VCALENDAR

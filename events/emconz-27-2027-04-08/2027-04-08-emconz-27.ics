@@ -26,8 +26,8 @@ DTSTART;TZID=Pacific/Auckland:20270408T083000
 DTEND;TZID=Pacific/Auckland:20270408T170000
 SUMMARY:EMCONZ '27
 LOCATION:AUT Events Centre
-DESCRIPTION:Engineering New Zealand · Engineering\nView on the organiser 
- site: https://pd.engineeringnz.org/w/ipenzc/upcoming//page-2
+DESCRIPTION:Engineering New Zealand · Engineering\nVisit website: https:/
+ /pd.engineeringnz.org/w/ipenzc/upcoming//page-2
 URL:https://pd.engineeringnz.org/w/ipenzc/upcoming//page-2
 END:VEVENT
 END:VCALENDAR

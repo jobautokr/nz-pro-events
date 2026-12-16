@@ -27,9 +27,8 @@ DTSTART;TZID=Pacific/Auckland:20270914T171500
 DTEND;TZID=Pacific/Auckland:20270914T190000
 SUMMARY:Save the Date - September Network of Trades
 LOCATION:New Plymouth
-DESCRIPTION:Taranaki Chamber of Commerce · Regional Business\nView on the
-  organiser site: https://www.taranakichamber.co.nz/events-training/events
- /?page=2
+DESCRIPTION:Taranaki Chamber of Commerce · Regional Business\nVisit websi
+ te: https://www.taranakichamber.co.nz/events-training/events/?page=2
 URL:https://www.taranakichamber.co.nz/events-training/events/?page=2
 END:VEVENT
 END:VCALENDAR

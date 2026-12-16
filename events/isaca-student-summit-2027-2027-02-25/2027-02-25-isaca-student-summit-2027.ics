@@ -26,8 +26,8 @@ DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
 SUMMARY:ISACA Student Summit 2027
 LOCATION:Online
-DESCRIPTION:ISACA · Tech\nView on the organiser site: https://www.isaca.o
- rg/training-and-events/conferences/student-summit
+DESCRIPTION:ISACA · Tech\nVisit website: https://www.isaca.org/training-a
+ nd-events/conferences/student-summit
 URL:https://www.isaca.org/training-and-events/conferences/student-summit
 END:VEVENT
 END:VCALENDAR
