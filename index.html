@@ -299,16 +299,16 @@ img{max-width:100%}
 /* ============ day section + cards ============ */
 .dayhead{
   display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;
-  margin:30px 0 14px;
+  margin:34px 0 16px;padding-bottom:11px;border-bottom:1px solid var(--line-soft);
 }
-.dayhead h2{font-family:var(--serif);font-size:24px;font-weight:600;margin:0;letter-spacing:-.01em}
+.dayhead h2{font-family:var(--serif);font-size:25px;font-weight:600;margin:0;letter-spacing:-.012em}
 .dayhead span{font-size:13px;color:var(--muted);font-weight:550}
-.cards{display:grid;gap:12px}
+.cards{display:grid;gap:14px;align-items:start}
 @media (min-width:820px){.cards{grid-template-columns:1fr 1fr}}
 .card{
-  display:grid;grid-template-columns:58px minmax(0,1fr);gap:16px;
+  display:grid;grid-template-columns:58px minmax(0,1fr);gap:18px;
   text-align:left;width:100%;background:var(--card);border:1px solid var(--line);border-radius:var(--r-md);
-  padding:16px 18px;box-shadow:0 1px 2px rgba(15,36,56,.04);
+  padding:17px 20px 18px;box-shadow:0 1px 2px rgba(15,36,56,.04);
   transition:border-color .15s ease,box-shadow .15s ease,transform .15s ease;
 }
 .card:hover{border-color:#b9c6d8;box-shadow:0 8px 22px rgba(15,36,56,.09);transform:translateY(-1px)}
@@ -320,7 +320,7 @@ img{max-width:100%}
 .datechip .dw{font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#8b98a9}
 .datechip .dn{font-size:26px;font-weight:650;line-height:1.05;color:var(--navy);font-variant-numeric:tabular-nums;letter-spacing:-.02em}
 .datechip .dm{font-size:10.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
-.cardbody{min-width:0;display:flex;flex-direction:column;gap:7px}
+.cardbody{min-width:0;display:flex;flex-direction:column;gap:8px}
 .cardtop{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
 .industry{
   display:inline-flex;align-items:center;gap:6px;font-size:10.5px;font-weight:700;
@@ -328,7 +328,8 @@ img{max-width:100%}
 }
 .industry i{width:6px;height:6px;border-radius:50%;background:var(--c,#64748b);flex:none}
 .card h3{
-  font-size:16.5px;line-height:1.34;font-weight:600;margin:0;letter-spacing:-.005em;color:var(--navy);
+  font-size:17px;line-height:1.38;font-weight:600;margin:0;letter-spacing:-.008em;color:var(--navy);
+  text-wrap:pretty;
 }
 .cardtitle{border:0;background:none;padding:0;text-align:left;width:100%;font:inherit;color:inherit;letter-spacing:inherit;font-weight:600}
 .cardtitle:hover{text-decoration:underline;text-underline-offset:3px}
@@ -340,10 +341,10 @@ img{max-width:100%}
 .orgline .chev{font-size:15px;line-height:1;color:#a9b6c7;flex:none}
 .orgline:hover{color:var(--navy)}
 .orgline:hover span{text-decoration:underline;text-underline-offset:3px}
-.metaline{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:12.5px;color:var(--muted);font-weight:500}
+.metaline{display:flex;flex-wrap:wrap;gap:5px 16px;font-size:12.5px;color:var(--muted);font-weight:500}
 .metaline span{display:inline-flex;align-items:center;gap:5px}
 .metaline svg{flex:none;opacity:.8}
-.badges{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-top:2px}
+.badges{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin-top:3px}
 .tag{
   font-size:11px;font-weight:600;color:#41536b;background:#f2f5fa;border-radius:4px;padding:2.5px 7px;
 }
@@ -354,7 +355,7 @@ img{max-width:100%}
 .elig svg{flex:none}
 .elig.member{background:var(--gold-wash);color:var(--gold-ink);border-color:#eeddba}
 .elig.student{background:#eef3fb;color:#1e4a7f;border-color:#d8e3f4}
-.legend{margin:14px 2px 0;font-size:12px;color:#7d8b9d}
+.legend{margin:16px 2px 0;font-size:12px;color:#7d8b9d;display:flex;flex-wrap:wrap;align-items:center;gap:8px;line-height:1.7}
 .empty{
   background:var(--card);border:1px dashed #c9d4e2;border-radius:var(--r-md);padding:34px 20px;
   text-align:center;color:var(--muted);
@@ -365,13 +366,14 @@ img{max-width:100%}
   background:var(--navy);color:#fff;font-weight:600;font-size:14px;
 }
 .listdate{
-  display:flex;align-items:baseline;gap:10px;margin:26px 0 12px;
+  display:flex;align-items:baseline;gap:10px;margin:30px 0 14px;
   font-family:var(--serif);font-size:19px;font-weight:600;letter-spacing:-.01em;
+  padding-bottom:9px;border-bottom:1px solid var(--line-soft);
 }
 .listdate span{font-family:var(--sans);font-size:12px;font-weight:600;color:var(--muted)}
 
 /* ============ newsletter ============ */
-.band{margin-top:44px}
+.band{margin-top:18px}
 .newsletter{
   background:var(--navy-2);color:#fff;border-radius:var(--r-lg);padding:30px 34px;
   display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.92fr);gap:32px;align-items:center;
@@ -586,6 +588,89 @@ img{max-width:100%}
 }
 .orgmonthhead span{font-family:var(--sans);font-size:12.5px;font-weight:600;color:var(--muted)}
 
+/* ============ on the horizon (upcoming highlights) ============ */
+.horizon{
+  margin-top:14px;background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);
+  box-shadow:0 1px 2px rgba(15,36,56,.04);padding:15px 20px 17px;
+}
+.horizon-head{
+  display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;
+  padding:0 2px 11px;border-bottom:1px solid var(--line-soft);
+}
+.horizon-head .eyebrow{margin:0;color:var(--gold-ink);font-size:10.5px}
+.horizon-head .eyebrow::before{background:var(--gold);opacity:.6}
+.horizon-head h2{font-family:var(--serif);font-size:20px;font-weight:600;margin:0;letter-spacing:-.01em}
+.horizon-note{margin:0 0 0 auto;font-size:12px;font-weight:600;color:#8492a6;letter-spacing:.02em}
+.horizon-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.horizon-list > li{display:flex;min-width:0}
+.horizon-list > li + li{border-left:1px solid var(--line-soft)}
+.hl{
+  display:flex;flex-direction:column;gap:6px;width:100%;text-align:left;
+  background:none;border:0;border-radius:8px;padding:13px 18px 5px;margin:0;
+  font-family:inherit;color:inherit;transition:background .15s ease;
+}
+@media (prefers-reduced-motion:reduce){.hl{transition:none}}
+.hl:hover{background:#f9fbfd}
+.hl:focus-visible{outline-offset:-2px}
+.horizon-list > li:first-child .hl{padding-left:2px}
+.horizon-list > li:last-child .hl{padding-right:2px}
+.hl-date{
+  font-size:11px;font-weight:700;letter-spacing:.11em;text-transform:uppercase;
+  color:var(--gold-ink);font-variant-numeric:tabular-nums;
+}
+.hl-title{
+  font-family:var(--serif);font-size:15.5px;font-weight:600;line-height:1.3;color:var(--navy);
+  letter-spacing:-.005em;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;
+}
+.hl-ind{
+  display:inline-flex;align-items:center;gap:6px;font-size:10px;font-weight:700;
+  letter-spacing:.09em;text-transform:uppercase;color:#4b5d73;
+}
+.hl-ind i{width:6px;height:6px;border-radius:50%;background:var(--c,#64748b);flex:none}
+.hl-meta{display:flex;align-items:center;gap:8px;min-width:0;margin-top:auto;padding-top:3px}
+.hl-org{
+  font-size:12px;font-weight:550;color:var(--muted);white-space:nowrap;
+  overflow:hidden;text-overflow:ellipsis;min-width:0;flex:1 1 auto;
+}
+.hl-fmt{
+  flex:none;display:inline-flex;align-items:center;gap:4px;max-width:100%;
+  font-size:10.5px;font-weight:650;color:#41536b;background:#f2f5fa;border-radius:4px;padding:2px 6px;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+}
+.hl-fmt svg{flex:none;opacity:.75}
+.hl-fmt.online{background:#eaf4f2;color:#0f6b62}
+
+/* ============ for organisers ============ */
+.organisers{
+  margin-top:44px;background:var(--card);border:1px solid var(--line);border-top:3px solid var(--gold);
+  border-radius:var(--r-lg);padding:24px 30px 26px;box-shadow:var(--shadow);
+  display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,.86fr);gap:30px;align-items:center;
+}
+.organisers .eyebrow{margin-bottom:9px;color:var(--gold-ink)}
+.organisers .eyebrow::before{background:var(--gold);opacity:.65}
+.organisers h2{
+  font-family:var(--serif);font-size:clamp(22px,2vw,26px);font-weight:600;line-height:1.18;
+  margin:0 0 9px;letter-spacing:-.012em;
+}
+.organisers p{margin:0;font-size:14px;color:var(--muted);line-height:1.6;max-width:54ch}
+.organisers .org-note{margin-top:10px;font-size:13px;color:#3c4d63;line-height:1.55}
+.organisers .org-proof{margin-top:8px;font-size:12px;color:#8b98a9;line-height:1.5}
+.org-actions{display:grid;gap:8px;align-content:center}
+.org-primary,.org-secondary{
+  display:flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 16px;
+  border-radius:9px;font-size:14px;font-weight:600;text-decoration:none;text-align:center;line-height:1.3;
+  font-family:inherit;cursor:pointer;
+}
+.org-primary{background:var(--navy);border:1px solid var(--navy);color:#fff}
+.org-primary:hover{background:var(--navy-2);border-color:var(--navy-2)}
+.org-secondary{background:#fff;border:1px solid var(--line);color:#33465c}
+.org-secondary:hover{border-color:#b9c6d8;background:#fbfcfe}
+.org-link{
+  margin-top:3px;justify-self:center;font-size:12.5px;font-weight:600;color:var(--muted);
+  text-decoration:underline;text-underline-offset:3px;
+}
+.org-link:hover{color:var(--navy)}
+
 /* ============ responsive ============ */
 @media (max-width:1120px){
   .hero-card{grid-template-columns:minmax(0,1.3fr) minmax(300px,.7fr);gap:28px;padding:24px 26px}
@@ -595,6 +680,20 @@ img{max-width:100%}
 @media (max-width:980px){
   .nav-item{padding:9px 9px;font-size:13.5px}
   .nav-cta{padding:9px 12px;font-size:13.5px}
+  /* the newsletter form is too narrow for one line beside its copy here */
+  .newsletter{padding:26px 26px;gap:24px}
+  .nlrow{flex-wrap:wrap}
+  .nlbtn{width:100%}
+}
+/* Between the phone layout and a full desktop row, four highlights in a line
+   squeeze the organiser names away, so they sit two by two instead. */
+@media (min-width:861px) and (max-width:1179px){
+  .horizon-list{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .horizon-list > li + li{border-left:0}
+  .horizon-list > li:nth-child(2n){border-left:1px solid var(--line-soft)}
+  .horizon-list > li:nth-child(n+3){border-top:1px solid var(--line-soft)}
+  .horizon-list > li:nth-child(odd) .hl{padding-left:2px}
+  .horizon-list > li:nth-child(even) .hl{padding-right:2px}
 }
 @media (max-width:860px){
   .topbar-inner{height:56px;padding:0 16px;gap:12px}
@@ -667,10 +766,12 @@ img{max-width:100%}
   .dayhead{margin:20px 0 9px;gap:8px}
   .dayhead h2{font-size:18px}
   .dayhead span{font-size:11.5px}
-  .card{grid-template-columns:46px minmax(0,1fr);gap:11px;padding:13px 13px 13px 12px}
-  .datechip{padding-right:9px}
+  .cards{gap:10px}
+  .card{grid-template-columns:46px minmax(0,1fr);gap:12px;padding:14px 14px 15px 13px}
+  .datechip{padding-right:10px}
   .datechip .dn{font-size:21px}
-  .card h3{font-size:15px;line-height:1.32}
+  .card h3{font-size:15.5px;line-height:1.36}
+  .cardbody{gap:7px}
   .metaline{font-size:12px}
   .card .industry{font-size:10px}
   .legend{font-size:11px;margin-top:10px}
@@ -691,6 +792,29 @@ img{max-width:100%}
   .sheet{padding:8px 18px 22px}
   .sheet h2{font-size:20px}
   .calrow{grid-template-columns:1fr}
+
+  /* on the horizon: one swipeable strip of compact cards */
+  .horizon{margin-top:16px;padding:12px 14px 13px;border-radius:12px}
+  .horizon-head{padding:0 0 9px;gap:8px}
+  .horizon-head .eyebrow{font-size:9.5px}
+  .horizon-head h2{font-size:17px}
+  .horizon-note{margin:0;width:100%;font-size:11px}
+  .horizon-list{
+    display:flex;gap:9px;overflow-x:auto;scroll-snap-type:x mandatory;
+    -webkit-overflow-scrolling:touch;scrollbar-width:none;padding-bottom:2px;
+  }
+  .horizon-list::-webkit-scrollbar{display:none}
+  .horizon-list > li{flex:0 0 78%;border-left:0;scroll-snap-align:start}
+  .hl{border:1px solid var(--line-soft);border-radius:10px;padding:11px 12px 10px;gap:5px;min-height:118px}
+  .horizon-list > li:first-child .hl,
+  .horizon-list > li:last-child .hl{padding-left:12px;padding-right:12px}
+  .hl-title{font-size:14.5px;-webkit-line-clamp:2}
+  .hl-org{font-size:11.5px}
+
+  .organisers{margin-top:26px;grid-template-columns:1fr;padding:20px 18px 21px;gap:16px;border-radius:12px}
+  .organisers h2{font-size:21px}
+  .organisers p{font-size:13.5px}
+  .band{margin-top:12px}
 }
 @media (max-width:420px){
   .brand{gap:9px}
@@ -763,6 +887,17 @@ window.va = window.va || function () { (window.vaq = window.vaq || []).push(argu
     </section>
   </div>
 
+  <div class="container" id="horizonrow">
+    <section class="horizon" id="horizon" aria-labelledby="horizontitle">
+      <div class="horizon-head">
+        <p class="eyebrow">On the horizon</p>
+        <h2 id="horizontitle">Coming up</h2>
+        <p class="horizon-note" id="horizonnote"></p>
+      </div>
+      <ol class="horizon-list" id="horizonlist"></ol>
+    </section>
+  </div>
+
   <div class="toolbar" id="browse">
     <div class="toolbar-inner">
       <div class="trow">
@@ -811,6 +946,21 @@ window.va = window.va || function () { (window.vaq = window.vaq || []).push(argu
   </div>
 
   <div class="container" id="bandrow">
+    <section class="organisers" id="organisers" aria-labelledby="fororgtitle">
+      <div>
+        <p class="eyebrow">For organisers</p>
+        <h2 id="fororgtitle">List your 2027 events</h2>
+        <p>Associations, chambers of commerce, universities and event teams: send us your 2027 calendar and we will add it to the directory, with the date, venue and registration link people need. Every listing links straight to the organiser's own page.</p>
+        <p class="org-note">Submissions are checked against the organiser's own page before they are listed.</p>
+        <p class="org-proof" id="orgproof"></p>
+      </div>
+      <div class="org-actions">
+        <button type="button" class="org-primary" data-mail="list">Email us your 2027 events</button>
+        <button type="button" class="org-secondary" data-mail="fix">Ask for a correction</button>
+        <a class="org-link" href="/about/">How listings work</a>
+      </div>
+    </section>
+
     <section class="band" id="newsletterband" aria-labelledby="nltitle" style="scroll-margin-top:150px">
       <div class="newsletter">
         <div>
@@ -876,6 +1026,7 @@ window.va = window.va || function () { (window.vaq = window.vaq || []).push(argu
       <ul class="foot-list">
         <li><a href="mailto:info@nzproevents.co.nz">info@nzproevents.co.nz</a></li>
         <li><button type="button" data-nav="report">Report a listing</button></li>
+        <li><button type="button" data-mail="list">List your 2027 events</button></li>
         <li><button type="button" data-nav="newsletter">Newsletter</button></li>
       </ul>
     </div>
@@ -1228,6 +1379,119 @@ function emptyHtml(){
   return '<div class="empty"><b>No events match</b>Try another month, city or industry — January to December 2027.<br />'+buttons+'</div>';
 }
 
+/* ---------- on the horizon (upcoming highlights) ----------
+   Four notable, varied listings from today onward, chosen from the event data
+   itself: one per month, industry and place first, then the next best of what
+   is left. Nothing is shown about an event beyond its own fields. */
+var NOTABLE_TYPES={
+  "Conference":4,"Conference & Expo":4,"Expo & Conference":4,"Conference & Trade Show":3,
+  "Summit":4,"Forum":3,"Symposium":3,"Awards":3,"Awards & Networking":3,"Awards Dinner":3,
+  "Gala & Awards":3,"Festival":3,"Expo":3,"Careers Expo":2,"Careers Fair":2,
+  "Launch & Networking":2,"Competition":1,"Seminar":1,"Careers":1,"Orientation":1
+};
+function isoDay(d){
+  function two(n){return (n<10?"0":"")+n;}
+  return d.getFullYear()+"-"+two(d.getMonth()+1)+"-"+two(d.getDate());
+}
+function fmtBadge(e){
+  var online=!!(e.online||e.attendance==="online"||e.attendance==="hybrid");
+  var label;
+  if(e.attendance==="hybrid") label="Hybrid"+(e.city?" · "+e.city:"");
+  else if(online) label="Online"+(e.city&&e.city!=="Online"?" · "+e.city:"");
+  else label=e.city||"In person";
+  return {label:label,online:online};
+}
+function highlightScore(e,soonest){
+  var s=NOTABLE_TYPES[e.type]||0;
+  if(/\b(summit|conference|symposium|forum|awards|gala|festival|expo|national)\b/.test(e.title.toLowerCase())) s+=2;
+  if(e.startMin!=null) s+=1;
+  if(e.online) s+=1;
+  if(e.elig) s-=2;
+  /* the nearest months lead: this strip answers "what is coming next", not "what is biggest" */
+  if(soonest!=null) s+=Math.max(0,3-(e.month-soonest))*2;
+  return s;
+}
+function highlightPicks(count){
+  count=count||4;
+  var pool=EVENTS.filter(function(e){return e.date>=isoDay(new Date());});
+  if(!pool.length) pool=EVENTS.slice();
+  var soonest=pool.reduce(function(m,e){return m==null||e.month<m?e.month:m;},null);
+  /* stay in the four months that start the run, so the strip reads as "coming up" */
+  var near=pool.filter(function(e){return e.month<=soonest+3;});
+  if(near.length>=count) pool=near;
+  var ranked=pool.map(function(e){return {e:e,s:highlightScore(e,soonest)};});
+  ranked.sort(function(a,b){return b.s-a.s||(a.e.date<b.e.date?-1:a.e.date>b.e.date?1:0);});
+  var picks=[], usedInd={}, usedMonth={}, usedPlace={};
+  function add(e){picks.push(e); usedInd[e.industry]=1; usedMonth[e.month]=1; usedPlace[e.city||"online"]=1;}
+  ranked.forEach(function(r){
+    if(picks.length>=count) return;
+    var e=r.e;
+    if(usedInd[e.industry]||usedMonth[e.month]||usedPlace[e.city||"online"]) return;
+    add(e);
+  });
+  ranked.forEach(function(r){
+    if(picks.length>=count) return;
+    if(picks.indexOf(r.e)>=0||usedInd[r.e.industry]) return;
+    add(r.e);
+  });
+  ranked.forEach(function(r){
+    if(picks.length>=count) return;
+    if(picks.indexOf(r.e)<0) picks.push(r.e);
+  });
+  picks.sort(function(a,b){return a.date<b.date?-1:a.date>b.date?1:0;});
+  return picks;
+}
+/* One strip, two placements: above the toolbar on wide screens and after the
+   calendar on phones, where the calendar has to keep the first screen. */
+function placeHorizon(){
+  var row=document.getElementById("horizonrow");
+  var bar=document.getElementById("browse");
+  var cal=document.querySelector(".container.main");
+  if(!row||!bar||!cal) return;
+  var afterCalendar=window.matchMedia("(max-width:860px)").matches;
+  if(afterCalendar){
+    if(cal.nextElementSibling!==row) cal.parentNode.insertBefore(row,cal.nextSibling);
+  }else if(row.nextElementSibling!==bar){
+    bar.parentNode.insertBefore(row,bar);
+  }
+}
+function renderHighlights(){
+  var list=document.getElementById("horizonlist"), row=document.getElementById("horizonrow");
+  if(!list||!row) return;
+  var picks=highlightPicks(4);
+  if(!picks.length){ row.classList.add("hidden"); return; }
+  row.classList.remove("hidden");
+  var note=document.getElementById("horizonnote");
+  if(note) note.textContent="From "+MONTHS[picks[0].month].name+" 2027";
+  list.innerHTML=picks.map(function(e){
+    var i=ind(e), d=new Date(2027,e.month-1,e.day), badge=fmtBadge(e);
+    var dow=d.toLocaleDateString("en-NZ",{weekday:"short"});
+    return '<li><button type="button" class="hl" data-hlid="'+e.id+'" '+
+      'aria-label="'+esc(e.title)+", "+esc(dow+" "+d.getDate()+" "+MONTHS[e.month].name)+", "+esc(e.org)+'">'+
+      '<span class="hl-date">'+esc(dow)+" "+d.getDate()+" "+esc(MONTHS[e.month].short)+'</span>'+
+      '<span class="hl-title">'+esc(e.title)+'</span>'+
+      '<span class="hl-ind" style="--c:'+i.color+'"><i aria-hidden="true"></i>'+esc(i.label)+'</span>'+
+      '<span class="hl-meta"><span class="hl-org">'+esc(e.org)+'</span>'+
+      '<span class="hl-fmt'+(badge.online?" online":"")+'">'+(badge.online?screenSvg:pinSvg)+esc(badge.label)+'</span></span>'+
+    '</button></li>';
+  }).join("");
+}
+
+/* ---------- organiser mail ----------
+   The contact address is put together when someone presses the button, so the
+   page does not carry a ready-made mailto for scrapers to harvest. */
+function mailtoFor(kind){
+  var address="info"+"@"+"nzproevents"+"."+"co.nz";
+  var subject=kind==="fix"?"Update a 2027 listing":"List our 2027 events";
+  var body=kind==="fix"
+    ? "Listing to fix (title, date or page):\n\nCorrect detail:\n"
+    : "Organisation:\nWebsite:\n2027 calendar or event links:\nContact for corrections:\n";
+  return "mailto:"+address+"?subject="+encodeURIComponent(subject)+"&body="+encodeURIComponent(body);
+}
+function openOrganiserMail(kind){
+  window.location.href=mailtoFor(kind);
+}
+
 /* ---------- static panels ---------- */
 (function initStatic(){
   document.getElementById("herstats").innerHTML=
@@ -1271,6 +1535,10 @@ function emptyHtml(){
   document.getElementById("citygrid").innerHTML=CITIES.map(function(c){
     return '<button type="button" class="cityrow" data-city="'+esc(c)+'"><span>'+esc(c)+'</span><span class="cn">'+CITY_COUNTS[c]+'</span></button>';
   }).join("");
+
+  var proof=document.getElementById("orgproof");
+  if(proof) proof.textContent=Object.keys(ORGS).length+" organisations and "+EVENTS.length+
+    " listings are already in the directory, and new ones are added as organisers publish their 2027 calendars.";
 })();
 
 function renderTypeChips(){
@@ -1298,6 +1566,7 @@ function renderNextUp(list){
 function render(){
   var open=!!state.org;
   document.querySelector(".hero").classList.toggle("hidden",open);
+  document.getElementById("horizonrow").classList.toggle("hidden",open);
   document.getElementById("browse").classList.toggle("hidden",open);
   document.getElementById("calview").parentNode.classList.toggle("hidden",open);
   document.getElementById("bandrow").classList.toggle("hidden",open);
@@ -1769,6 +2038,10 @@ document.addEventListener("click",function(ev){
   if(dayBtn){ state.selDay=+dayBtn.getAttribute("data-day"); render(); return; }
   if(ev.target.closest("[data-clear]")){ clearFilters(); return; }
   if(ev.target.closest("[data-all]")){ state.mode="all"; render(); return; }
+  var mail=ev.target.closest("[data-mail]");
+  if(mail){ ev.preventDefault(); openOrganiserMail(mail.getAttribute("data-mail")); return; }
+  var hl=ev.target.closest("[data-hlid]");
+  if(hl){ openSheet(byId[+hl.getAttribute("data-hlid")]); return; }
   var card=ev.target.closest(".card");
   if(card) openSheet(byId[+card.getAttribute("data-id")]);
 });
@@ -1879,6 +2152,13 @@ if(deepOrg && ORGS[deepOrg]) state.org=deepOrg;
   if(pick===null) for(m=Math.min(want,last);m>=first;m--){ if(months.indexOf(m)>=0){ pick=m; break; } }
   state.month=(pick===null)?want:pick;
 })();
+placeHorizon();
+var placeTimer;
+window.addEventListener("resize",function(){
+  clearTimeout(placeTimer);
+  placeTimer=setTimeout(placeHorizon,150);
+});
+renderHighlights();
 render();
 </script>
 </body>
