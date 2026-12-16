@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NZ Pro Events//EN
+BEGIN:VTIMEZONE
+TZID:Pacific/Auckland
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+1200
+TZOFFSETTO:+1300
+TZNAME:NZDT
+DTSTART:19700927T020000
+RRULE:FREQ=YEARLY;BYMONTH=9;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+1300
+TZOFFSETTO:+1200
+TZNAME:NZST
+DTSTART:19700405T030000
+RRULE:FREQ=YEARLY;BYMONTH=4;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-bi-annual-psychological-contract-pc-small-group-conference-the-psychological-contract-2027-04-05@nzproevents.co.nz
+SUMMARY:2027 Bi-Annual Psychological Contract (PC) Small Group Conference: The Psychological Contract in and Beyond Employment: Ethics\, Inclusion\, and Collective Wellbeing
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270407
+LOCATION:Auckland University of Technology (AUT)\, Auckland\, New Zealand
+DESCRIPTION:Visit website: https://nzpri.aut.ac.nz/media-and-events/upcoming-events/call-for-papers-the-psychological-contract-in-and-beyond-employment-ethics\,-inclusion\,-and-collective-wellbeing
+END:VEVENT
+END:VCALENDAR
