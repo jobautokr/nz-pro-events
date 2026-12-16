@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NZ Pro Events//EN
+BEGIN:VTIMEZONE
+TZID:Pacific/Auckland
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+1200
+TZOFFSETTO:+1300
+TZNAME:NZDT
+DTSTART:19700927T020000
+RRULE:FREQ=YEARLY;BYMONTH=9;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+1300
+TZOFFSETTO:+1200
+TZNAME:NZST
+DTSTART:19700405T030000
+RRULE:FREQ=YEARLY;BYMONTH=4;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ai-forum-2027-artificial-intelligence-in-legal-practice-in-person-2027-03-18@nzproevents.co.nz
+SUMMARY:AI Forum 2027 – Artificial Intelligence in Legal Practice (In Person)
+DTSTART;TZID=Pacific/Auckland:20270318T150000
+DTEND;TZID=Pacific/Auckland:20270318T170000
+LOCATION:The Law Association of New Zealand\, Level 18\, Vero Centre\, 48 Shortland Street\, Auckland Central
+DESCRIPTION:Visit website: https://www.thelawassociation.nz/event/ai-forum-2027-artificial-intelligence-in-legal-practice-in-person/
+END:VEVENT
+END:VCALENDAR

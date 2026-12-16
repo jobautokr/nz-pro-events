@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NZ Pro Events//EN
+BEGIN:VTIMEZONE
+TZID:Pacific/Auckland
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+1200
+TZOFFSETTO:+1300
+TZNAME:NZDT
+DTSTART:19700927T020000
+RRULE:FREQ=YEARLY;BYMONTH=9;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+1300
+TZOFFSETTO:+1200
+TZNAME:NZST
+DTSTART:19700405T030000
+RRULE:FREQ=YEARLY;BYMONTH=4;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:assessment-of-suspected-sexual-abuse-in-children-and-adolescents-asac-starship-hospital-tr-2027-03-04@nzproevents.co.nz
+SUMMARY:Assessment of Suspected Sexual Abuse in Children and Adolescents (ASAC): Starship Hospital Training Course
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270306
+LOCATION:Auckland City Hospital\, 2 Park Road\, Grafton
+DESCRIPTION:Visit website: https://www.racp.edu.au/news-and-events/all-events/event-details?id=7970d9af-bbb2-61c2-b08b-ff01001c3177
+END:VEVENT
+END:VCALENDAR
