@@ -475,6 +475,9 @@ def _strip_named_years(text: str) -> str:
     """
     t = re.sub(r"\bact[\s-]+(?:19|20)\d{2}\b", " Act ", text, flags=re.I)
     t = re.sub(r"(?<![\d])(?:19|20)\d{2}\s*[/–—-]\s*(?:19|20)\d{2}(?![\d])", " ", t)
+    # Named annual indices/reports (e.g. "Global Pension Index 2026") — the year is
+    # part of the publication's name, not the event's schedule year.
+    t = re.sub(r"\b(?:index|indices|report|survey|review|outlook)[\s-]+(?:19|20)\d{2}\b", " ", t, flags=re.I)
     return t
 
 

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NZ Pro Events//EN
+BEGIN:VTIMEZONE
+TZID:Pacific/Auckland
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+1200
+TZOFFSETTO:+1300
+TZNAME:NZDT
+DTSTART:19700927T020000
+RRULE:FREQ=YEARLY;BYMONTH=9;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+1300
+TZOFFSETTO:+1200
+TZNAME:NZST
+DTSTART:19700405T030000
+RRULE:FREQ=YEARLY;BYMONTH=4;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:a-i-applications-free-introduction-workshop-for-everyday-use-small-bus-2027-02-04@nzproevents.co.nz
+SUMMARY:A.I. Applications FREE Introduction Workshop for Everyday Use & Small Business
+DTSTART;TZID=Pacific/Auckland:20270204T180000
+DTEND;TZID=Pacific/Auckland:20270204T193000
+LOCATION:Parnell Community Centre\, 545 Parnell Road\, Parnell
+DESCRIPTION:Visit website: https://enrolmy.com/parnell-community-centre/activity/1576-2027_Term_1_A_I_Applications_FREE_Introduction_Workshop_for_Everyday
+END:VEVENT
+END:VCALENDAR
