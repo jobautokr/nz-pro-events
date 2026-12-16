@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NZ Pro Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Pacific/Auckland
+BEGIN:STANDARD
+DTSTART:19700405T030000
+TZOFFSETFROM:+1300
+TZOFFSETTO:+1200
+TZNAME:NZST
+RRULE:FREQ=YEARLY;BYMONTH=4;BYDAY=1SU
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700927T020000
+TZOFFSETFROM:+1200
+TZOFFSETTO:+1300
+TZNAME:NZDT
+RRULE:FREQ=YEARLY;BYMONTH=9;BYDAY=-1SU
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-02-13-nz-triage-course-christchurch-2027-02-13@nzproevents.co.nz
+DTSTAMP:20261216T044023Z
+DTSTART;TZID=Pacific/Auckland:20270213T080000
+DTEND;TZID=Pacific/Auckland:20270213T163000
+SUMMARY:NZ Triage Course - Christchurch
+LOCATION:Manawa Building\, 276 Antigua Street\, Christchurch
+DESCRIPTION:NZ Nurses Organisation (NZNO) · Health\nView on the organiser
+  site: https://www.nzno.org.nz/get_involved/event_calendar/3399/nz-triage
+ -course-christchurch-february-2027-13-feb-2027
+URL:https://www.nzno.org.nz/get_involved/event_calendar/3399/nz-triage-co
+ urse-christchurch-february-2027-13-feb-2027
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NZ Pro Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Pacific/Auckland
+BEGIN:STANDARD
+DTSTART:19700405T030000
+TZOFFSETFROM:+1300
+TZOFFSETTO:+1200
+TZNAME:NZST
+RRULE:FREQ=YEARLY;BYMONTH=4;BYDAY=1SU
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700927T020000
+TZOFFSETFROM:+1200
+TZOFFSETTO:+1300
+TZNAME:NZDT
+RRULE:FREQ=YEARLY;BYMONTH=9;BYDAY=-1SU
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-03-22-research-to-innovation-hatchery-kick-off-event-2027-03-22@
+ nzproevents.co.nz
+DTSTAMP:20261216T044023Z
+DTSTART;TZID=Pacific/Auckland:20270322T093000
+DTEND;TZID=Pacific/Auckland:20270322T160000
+SUMMARY:Research to Innovation Hatchery Kick-off Event
+LOCATION:Auckland
+DESCRIPTION:Centre for Innovation and Entrepreneurship\, University of Au
+ ckland · Students\nView on the organiser site: https://www.auckland.ac.nz
+ /en/cie/programmes-workshops-events/all/research-innovation-hatchery.html
+URL:https://www.auckland.ac.nz/en/cie/programmes-workshops-events/all/res
+ earch-innovation-hatchery.html
+END:VEVENT
+END:VCALENDAR

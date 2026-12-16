@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NZ Pro Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Pacific/Auckland
+BEGIN:STANDARD
+DTSTART:19700405T030000
+TZOFFSETFROM:+1300
+TZOFFSETTO:+1200
+TZNAME:NZST
+RRULE:FREQ=YEARLY;BYMONTH=4;BYDAY=1SU
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700927T020000
+TZOFFSETFROM:+1200
+TZOFFSETTO:+1300
+TZNAME:NZDT
+RRULE:FREQ=YEARLY;BYMONTH=9;BYDAY=-1SU
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-04-05-2027-bi-annual-psychological-contract-pc-small-group-confe
+ rence-the-ps-2027-04-05@nzproevents.co.nz
+DTSTAMP:20261216T044023Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270407
+SUMMARY:2027 Bi-Annual Psychological Contract (PC) Small Group Conference
+ : The Psychological Contract in and Beyond Employment: Ethics\, Inclusion
+ \, and Collective Wellbeing
+LOCATION:Auckland University of Technology (AUT)\, Auckland\, New Zealand
+DESCRIPTION:Auckland University of Technology · HR & People\nView on the 
+ organiser site: https://nzpri.aut.ac.nz/media-and-events/upcoming-events/
+ call-for-papers-the-psychological-contract-in-and-beyond-employment-ethic
+ s\,-inclusion\,-and-collective-wellbeing
+URL:https://nzpri.aut.ac.nz/media-and-events/upcoming-events/call-for-pap
+ ers-the-psychological-contract-in-and-beyond-employment-ethics,-inclusion
+ ,-and-collective-wellbeing
+END:VEVENT
+END:VCALENDAR

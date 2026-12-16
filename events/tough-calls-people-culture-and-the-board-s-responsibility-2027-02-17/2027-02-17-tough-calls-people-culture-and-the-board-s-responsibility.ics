@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NZ Pro Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Pacific/Auckland
+BEGIN:STANDARD
+DTSTART:19700405T030000
+TZOFFSETFROM:+1300
+TZOFFSETTO:+1200
+TZNAME:NZST
+RRULE:FREQ=YEARLY;BYMONTH=4;BYDAY=1SU
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700927T020000
+TZOFFSETFROM:+1200
+TZOFFSETTO:+1300
+TZNAME:NZDT
+RRULE:FREQ=YEARLY;BYMONTH=9;BYDAY=-1SU
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-02-17-tough-calls-people-culture-and-the-board-s-responsibility-
+ 2027-02-17@nzproevents.co.nz
+DTSTAMP:20261216T044023Z
+DTSTART;TZID=Pacific/Auckland:20270217T070000
+DTEND;TZID=Pacific/Auckland:20270217T090000
+SUMMARY:Tough calls: People\, culture and the board's responsibility
+LOCATION:Auckland
+DESCRIPTION:IoD NZ · Governance\nView on the organiser site: https://www.
+ iod.org.nz/all-events/auckland-branch-event/tough-calls-people-culture-an
+ d-the-boards-responsibility
+URL:https://www.iod.org.nz/all-events/auckland-branch-event/tough-calls-p
+ eople-culture-and-the-boards-responsibility
+END:VEVENT
+END:VCALENDAR

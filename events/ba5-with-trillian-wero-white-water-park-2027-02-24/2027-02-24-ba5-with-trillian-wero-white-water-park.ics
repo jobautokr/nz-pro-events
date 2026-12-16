@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NZ Pro Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Pacific/Auckland
+BEGIN:STANDARD
+DTSTART:19700405T030000
+TZOFFSETFROM:+1300
+TZOFFSETTO:+1200
+TZNAME:NZST
+RRULE:FREQ=YEARLY;BYMONTH=4;BYDAY=1SU
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700927T020000
+TZOFFSETFROM:+1200
+TZOFFSETTO:+1300
+TZNAME:NZDT
+RRULE:FREQ=YEARLY;BYMONTH=9;BYDAY=-1SU
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-02-24-ba5-with-trillian-wero-white-water-park-2027-02-24@nzproev
+ ents.co.nz
+DTSTAMP:20261216T044023Z
+DTSTART;TZID=Pacific/Auckland:20270224T170000
+DTEND;TZID=Pacific/Auckland:20270224T190000
+SUMMARY:Ba5 with Trillian Wero White Water Park
+LOCATION:Wero Whitewater Park\, 770 Great South Road\, Auckland\, 2104
+DESCRIPTION:Auckland Business Chamber · Regional Business\nView on the or
+ ganiser site: https://aucklandchamber.co.nz/event/ba5-with-trillian-wero-
+ white-water-park/
+URL:https://aucklandchamber.co.nz/event/ba5-with-trillian-wero-white-wate
+ r-park/
+END:VEVENT
+END:VCALENDAR

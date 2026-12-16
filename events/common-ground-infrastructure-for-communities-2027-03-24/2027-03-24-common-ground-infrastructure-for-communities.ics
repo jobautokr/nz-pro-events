@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NZ Pro Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Pacific/Auckland
+BEGIN:STANDARD
+DTSTART:19700405T030000
+TZOFFSETFROM:+1300
+TZOFFSETTO:+1200
+TZNAME:NZST
+RRULE:FREQ=YEARLY;BYMONTH=4;BYDAY=1SU
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700927T020000
+TZOFFSETFROM:+1200
+TZOFFSETTO:+1300
+TZNAME:NZDT
+RRULE:FREQ=YEARLY;BYMONTH=9;BYDAY=-1SU
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-03-24-common-ground-infrastructure-for-communities-2027-03-24@nz
+ proevents.co.nz
+DTSTAMP:20261216T044023Z
+DTSTART;TZID=Pacific/Auckland:20270324T080000
+DTEND;TZID=Pacific/Auckland:20270324T180000
+SUMMARY:Common Ground: Infrastructure for Communities
+LOCATION:Te Papa
+DESCRIPTION:Infrastructure NZ · Infrastructure\nView on the organiser sit
+ e: https://portal.infrastructure.org.nz/all-events/events-details/?id=840
+ 103dd-139d-4391-b93b-9b6cf7ae088f
+URL:https://portal.infrastructure.org.nz/all-events/events-details/?id=84
+ 0103dd-139d-4391-b93b-9b6cf7ae088f
+END:VEVENT
+END:VCALENDAR

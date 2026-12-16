@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NZ Pro Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Pacific/Auckland
+BEGIN:STANDARD
+DTSTART:19700405T030000
+TZOFFSETFROM:+1300
+TZOFFSETTO:+1200
+TZNAME:NZST
+RRULE:FREQ=YEARLY;BYMONTH=4;BYDAY=1SU
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700927T020000
+TZOFFSETFROM:+1200
+TZOFFSETTO:+1300
+TZNAME:NZDT
+RRULE:FREQ=YEARLY;BYMONTH=9;BYDAY=-1SU
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-03-01-clubs-expo-semester-one-2027-03-01@nzproevents.co.nz
+DTSTAMP:20261216T044023Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Clubs Expo Semester One
+LOCATION:City Campus and Grafton Campus\, University of Auckland
+DESCRIPTION:University of Auckland · Students\nView on the organiser site
+ : https://www.auckland.ac.nz/assets/on-campus/life-on-campus/clubs-and-so
+ cieties/guide-to-running-a-club/Clubs-Planning-Guide-2027-FINAL.pdf
+URL:https://www.auckland.ac.nz/assets/on-campus/life-on-campus/clubs-and-
+ societies/guide-to-running-a-club/Clubs-Planning-Guide-2027-FINAL.pdf
+END:VEVENT
+END:VCALENDAR

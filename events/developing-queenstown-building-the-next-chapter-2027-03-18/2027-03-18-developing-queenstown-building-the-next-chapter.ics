@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NZ Pro Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Pacific/Auckland
+BEGIN:STANDARD
+DTSTART:19700405T030000
+TZOFFSETFROM:+1300
+TZOFFSETTO:+1200
+TZNAME:NZST
+RRULE:FREQ=YEARLY;BYMONTH=4;BYDAY=1SU
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700927T020000
+TZOFFSETFROM:+1200
+TZOFFSETTO:+1300
+TZNAME:NZDT
+RRULE:FREQ=YEARLY;BYMONTH=9;BYDAY=-1SU
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-03-18-developing-queenstown-building-the-next-chapter-2027-03-18
+ @nzproevents.co.nz
+DTSTAMP:20261216T044023Z
+DTSTART;TZID=Pacific/Auckland:20270318T160000
+DTEND;TZID=Pacific/Auckland:20270318T190000
+SUMMARY:Developing Queenstown: Building the Next Chapter
+LOCATION:Sherwood Queenstown
+DESCRIPTION:Property Council NZ · Property\nView on the organiser site: h
+ ttps://www.propertynz.co.nz/event/developing-queenstown-building-the-next
+ -chapter
+URL:https://www.propertynz.co.nz/event/developing-queenstown-building-the
+ -next-chapter
+END:VEVENT
+END:VCALENDAR

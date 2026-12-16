@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NZ Pro Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Pacific/Auckland
+BEGIN:STANDARD
+DTSTART:19700405T030000
+TZOFFSETFROM:+1300
+TZOFFSETTO:+1200
+TZNAME:NZST
+RRULE:FREQ=YEARLY;BYMONTH=4;BYDAY=1SU
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700927T020000
+TZOFFSETFROM:+1200
+TZOFFSETTO:+1300
+TZNAME:NZDT
+RRULE:FREQ=YEARLY;BYMONTH=9;BYDAY=-1SU
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-05-04-essential-supervision-and-team-leader-skills-2027-05-04@nz
+ proevents.co.nz
+DTSTAMP:20261216T044023Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270506
+SUMMARY:Essential Supervision and Team Leader Skills
+LOCATION:Christchurch
+DESCRIPTION:Canterbury Employers' Chamber of Commerce (Business Canterbur
+ y) · Regional Business\nView on the organiser site: https://training.cecc
+ .org.nz/w/events/2-essential-supervision-and-team-leader-skills/1221
+URL:https://training.cecc.org.nz/w/events/2-essential-supervision-and-tea
+ m-leader-skills/1221
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NZ Pro Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Pacific/Auckland
+BEGIN:STANDARD
+DTSTART:19700405T030000
+TZOFFSETFROM:+1300
+TZOFFSETTO:+1200
+TZNAME:NZST
+RRULE:FREQ=YEARLY;BYMONTH=4;BYDAY=1SU
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700927T020000
+TZOFFSETFROM:+1200
+TZOFFSETTO:+1300
+TZNAME:NZDT
+RRULE:FREQ=YEARLY;BYMONTH=9;BYDAY=-1SU
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-02-11-after-5-member-connect-distinguished-fellows-presentation-
+ auckland-2027-02-11@nzproevents.co.nz
+DTSTAMP:20261216T044023Z
+DTSTART;TZID=Pacific/Auckland:20270211T170000
+DTEND;TZID=Pacific/Auckland:20270211T190000
+SUMMARY:After 5 Member Connect & Distinguished Fellows Presentation – Auc
+ kland
+LOCATION:Auckland
+DESCRIPTION:IoD NZ · Governance\nView on the organiser site: https://www.
+ iod.org.nz/all-events/auckland-branch-event/after-5-member-connect-and-di
+ stinguished-fellows-presentation-auckland
+URL:https://www.iod.org.nz/all-events/auckland-branch-event/after-5-membe
+ r-connect-and-distinguished-fellows-presentation-auckland
+END:VEVENT
+END:VCALENDAR

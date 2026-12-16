@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NZ Pro Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Pacific/Auckland
+BEGIN:STANDARD
+DTSTART:19700405T030000
+TZOFFSETFROM:+1300
+TZOFFSETTO:+1200
+TZNAME:NZST
+RRULE:FREQ=YEARLY;BYMONTH=4;BYDAY=1SU
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700927T020000
+TZOFFSETFROM:+1200
+TZOFFSETTO:+1300
+TZNAME:NZDT
+RRULE:FREQ=YEARLY;BYMONTH=9;BYDAY=-1SU
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-06-16-xero-masterclass-intermediate-course-2027-06-16@nzproevent
+ s.co.nz
+DTSTAMP:20261216T044023Z
+DTSTART;TZID=Pacific/Auckland:20270616T123000
+DTEND;TZID=Pacific/Auckland:20270616T153000
+SUMMARY:Xero Masterclass - Intermediate Course
+LOCATION:Invercargill
+DESCRIPTION:Southland Chamber of Commerce · Regional Business\nView on th
+ e organiser site: https://southlandchamber.co.nz/events/events/xero-maste
+ rclass-intermediate-course
+URL:https://southlandchamber.co.nz/events/events/xero-masterclass-interme
+ diate-course
+END:VEVENT
+END:VCALENDAR

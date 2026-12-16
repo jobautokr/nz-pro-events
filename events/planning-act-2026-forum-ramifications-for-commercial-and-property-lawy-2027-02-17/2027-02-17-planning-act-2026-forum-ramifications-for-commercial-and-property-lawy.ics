@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NZ Pro Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Pacific/Auckland
+BEGIN:STANDARD
+DTSTART:19700405T030000
+TZOFFSETFROM:+1300
+TZOFFSETTO:+1200
+TZNAME:NZST
+RRULE:FREQ=YEARLY;BYMONTH=4;BYDAY=1SU
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700927T020000
+TZOFFSETFROM:+1200
+TZOFFSETTO:+1300
+TZNAME:NZDT
+RRULE:FREQ=YEARLY;BYMONTH=9;BYDAY=-1SU
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-02-17-planning-act-2026-forum-ramifications-for-commercial-and-p
+ roperty-lawy-2027-02-17@nzproevents.co.nz
+DTSTAMP:20261216T044023Z
+DTSTART;TZID=Pacific/Auckland:20270217T160000
+DTEND;TZID=Pacific/Auckland:20270217T180000
+SUMMARY:Planning Act 2026 Forum – Ramifications for Commercial and Proper
+ ty Lawyers (In Person)
+LOCATION:The Law Association of New Zealand\, Vero Centre
+DESCRIPTION:The Law Association · Law\nView on the organiser site: https:
+ //www.thelawassociation.nz/events/list/
+URL:https://www.thelawassociation.nz/events/list/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NZ Pro Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Pacific/Auckland
+BEGIN:STANDARD
+DTSTART:19700405T030000
+TZOFFSETFROM:+1300
+TZOFFSETTO:+1200
+TZNAME:NZST
+RRULE:FREQ=YEARLY;BYMONTH=4;BYDAY=1SU
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700927T020000
+TZOFFSETFROM:+1200
+TZOFFSETTO:+1300
+TZNAME:NZDT
+RRULE:FREQ=YEARLY;BYMONTH=9;BYDAY=-1SU
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-03-10-relationship-property-masterclass-assets-valuation-equal-s
+ haring-post-2027-03-10@nzproevents.co.nz
+DTSTAMP:20261216T044023Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:Relationship Property Masterclass: Assets\, Valuation\, Equal Sha
+ ring & Post-Separation Adjustments
+LOCATION:Online
+DESCRIPTION:Legalwise NZ · Law\nCPD: 4 CPD hours (stated by the organiser
+ )\nView on the organiser site: https://legalwiseseminars.co.nz/seminar-de
+ tails?event=60097992540
+URL:https://legalwiseseminars.co.nz/seminar-details?event=60097992540
+END:VEVENT
+END:VCALENDAR

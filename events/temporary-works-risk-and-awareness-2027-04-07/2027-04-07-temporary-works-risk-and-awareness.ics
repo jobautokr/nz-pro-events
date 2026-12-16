@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NZ Pro Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Pacific/Auckland
+BEGIN:STANDARD
+DTSTART:19700405T030000
+TZOFFSETFROM:+1300
+TZOFFSETTO:+1200
+TZNAME:NZST
+RRULE:FREQ=YEARLY;BYMONTH=4;BYDAY=1SU
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700927T020000
+TZOFFSETFROM:+1200
+TZOFFSETTO:+1300
+TZNAME:NZDT
+RRULE:FREQ=YEARLY;BYMONTH=9;BYDAY=-1SU
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-04-07-temporary-works-risk-and-awareness-2027-04-07@nzproevents.
+ co.nz
+DTSTAMP:20261216T044023Z
+DTSTART;TZID=Pacific/Auckland:20270407T090000
+DTEND;TZID=Pacific/Auckland:20270407T163000
+SUMMARY:Temporary Works: Risk and Awareness
+LOCATION:Queenstown
+DESCRIPTION:Engineering New Zealand · Engineering\nCPD: 7.5 CPD hours (st
+ ated by the organiser)\nView on the organiser site: https://pd.engineerin
+ gnz.org/w/ipenzc/courses/4545-temporary-works-risk-and-awareness/9855
+URL:https://pd.engineeringnz.org/w/ipenzc/courses/4545-temporary-works-ri
+ sk-and-awareness/9855
+END:VEVENT
+END:VCALENDAR

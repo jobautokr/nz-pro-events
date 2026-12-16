@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NZ Pro Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Pacific/Auckland
+BEGIN:STANDARD
+DTSTART:19700405T030000
+TZOFFSETFROM:+1300
+TZOFFSETTO:+1200
+TZNAME:NZST
+RRULE:FREQ=YEARLY;BYMONTH=4;BYDAY=1SU
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700927T020000
+TZOFFSETFROM:+1200
+TZOFFSETTO:+1300
+TZNAME:NZDT
+RRULE:FREQ=YEARLY;BYMONTH=9;BYDAY=-1SU
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-09-05-aviation-industry-association-conference-2027-2027-09-05@n
+ zproevents.co.nz
+DTSTAMP:20261216T044023Z
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270906
+SUMMARY:Aviation Industry Association Conference 2027
+LOCATION:Claudelands Events Centre
+DESCRIPTION:Aviation NZ · Infrastructure\nView on the organiser site: htt
+ ps://www.prgmtc.tech/event-scout/events/aviation-industry-association-ann
+ ual-conference-2026
+URL:https://www.prgmtc.tech/event-scout/events/aviation-industry-associat
+ ion-annual-conference-2026
+END:VEVENT
+END:VCALENDAR

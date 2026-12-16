@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NZ Pro Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Pacific/Auckland
+BEGIN:STANDARD
+DTSTART:19700405T030000
+TZOFFSETFROM:+1300
+TZOFFSETTO:+1200
+TZNAME:NZST
+RRULE:FREQ=YEARLY;BYMONTH=4;BYDAY=1SU
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700927T020000
+TZOFFSETFROM:+1200
+TZOFFSETTO:+1300
+TZNAME:NZDT
+RRULE:FREQ=YEARLY;BYMONTH=9;BYDAY=-1SU
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-02-15-massey-university-manawatu-campus-orientation-week-2027-02
+ -15@nzproevents.co.nz
+DTSTAMP:20261216T044023Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Massey University Manawatū campus Orientation Week
+LOCATION:Massey University Manawatū campus
+DESCRIPTION:Massey University · Students\nView on the organiser site: htt
+ ps://events.massey.ac.nz/orientation/on-campus-orientation/manawatu-campu
+ s-orientation/
+URL:https://events.massey.ac.nz/orientation/on-campus-orientation/manawat
+ u-campus-orientation/
+END:VEVENT
+END:VCALENDAR

@@ -88,6 +88,9 @@ KNOWN_EXTRA_FIELDS = {
     "eligibility", "eligibility_note", "audience", "access", "restriction",
     "price_status", "price_text", "price_evidence", "evidence",
     "attendance", "id", "start", "end", "note", "notes",
+    # CPD credit the organiser states for this event on its own page
+    # (drafts/cpd-verified.json). A number in cpd plus the unit it is counted in.
+    "cpd", "cpd_unit",
 }
 
 # attendance — online 플래그가 "참석할 수 있는 방식"을 담게 되면서

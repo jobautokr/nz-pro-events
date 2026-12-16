@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NZ Pro Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Pacific/Auckland
+BEGIN:STANDARD
+DTSTART:19700405T030000
+TZOFFSETFROM:+1300
+TZOFFSETTO:+1200
+TZNAME:NZST
+RRULE:FREQ=YEARLY;BYMONTH=4;BYDAY=1SU
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700927T020000
+TZOFFSETFROM:+1200
+TZOFFSETTO:+1300
+TZNAME:NZDT
+RRULE:FREQ=YEARLY;BYMONTH=9;BYDAY=-1SU
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-02-22-maori-and-pacific-orientation-2027-02-22@nzproevents.co.nz
+DTSTAMP:20261216T044023Z
+DTSTART;TZID=Pacific/Auckland:20270222T103000
+DTEND;TZID=Pacific/Auckland:20270222T113000
+SUMMARY:Māori and Pacific Orientation
+LOCATION:B201\, 10 Symonds St\, City Campus
+DESCRIPTION:University of Auckland · Students\nThe organiser lists a star
+ t time but no end time\, so this entry runs for one hour.\nView on the or
+ ganiser site: https://www.auckland.ac.nz/en/students/newstudents/orientat
+ ion-new-students/orientation-programme/maori-pacific-orientation.html
+URL:https://www.auckland.ac.nz/en/students/newstudents/orientation-new-st
+ udents/orientation-programme/maori-pacific-orientation.html
+END:VEVENT
+END:VCALENDAR

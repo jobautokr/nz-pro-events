@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NZ Pro Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Pacific/Auckland
+BEGIN:STANDARD
+DTSTART:19700405T030000
+TZOFFSETFROM:+1300
+TZOFFSETTO:+1200
+TZNAME:NZST
+RRULE:FREQ=YEARLY;BYMONTH=4;BYDAY=1SU
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700927T020000
+TZOFFSETFROM:+1200
+TZOFFSETTO:+1300
+TZNAME:NZDT
+RRULE:FREQ=YEARLY;BYMONTH=9;BYDAY=-1SU
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-02-18-bnz-auckland-lantern-festival-2027-2027-02-18@nzproevents.
+ co.nz
+DTSTAMP:20261216T044023Z
+DTSTART;TZID=Pacific/Auckland:20270218T170000
+DTEND;TZID=Pacific/Auckland:20270218T223000
+SUMMARY:BNZ Auckland Lantern Festival 2027
+LOCATION:Manukau Sports Bowl\, 1 Te Irirangi Drive\, Manukau
+DESCRIPTION:Tātaki Auckland Unlimited / Auckland Council Events · Communi
+ ty\nView on the organiser site: https://www.scoop.co.nz/stories/CU2612/S0
+ 0050/bnz-auckland-lantern-festival-returns-to-celebrate-the-year-of-the-g
+ oat.htm
+URL:https://www.scoop.co.nz/stories/CU2612/S00050/bnz-auckland-lantern-fe
+ stival-returns-to-celebrate-the-year-of-the-goat.htm
+END:VEVENT
+END:VCALENDAR

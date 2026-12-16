@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NZ Pro Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Pacific/Auckland
+BEGIN:STANDARD
+DTSTART:19700405T030000
+TZOFFSETFROM:+1300
+TZOFFSETTO:+1200
+TZNAME:NZST
+RRULE:FREQ=YEARLY;BYMONTH=4;BYDAY=1SU
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700927T020000
+TZOFFSETFROM:+1200
+TZOFFSETTO:+1300
+TZNAME:NZDT
+RRULE:FREQ=YEARLY;BYMONTH=9;BYDAY=-1SU
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-02-24-mckinsey-and-company-campus-presentation-2027-02-24@nzproe
+ vents.co.nz
+DTSTAMP:20261216T044023Z
+DTSTART;TZID=Pacific/Auckland:20270224T160000
+DTEND;TZID=Pacific/Auckland:20270224T180000
+SUMMARY:McKinsey and Company Campus Presentation
+LOCATION:Engineering Building 401-439 Lecture Theatre\, University of Auc
+ kland
+DESCRIPTION:Careers Development and Employability Services\, University o
+ f Auckland · Students\nView on the organiser site: https://www.auckland.a
+ c.nz/en/students/student-support/academic-support/career-development-and-
+ employability-services/cdes-events1/cdes-employer-recruitment-events-work
+ shops.html
+URL:https://www.auckland.ac.nz/en/students/student-support/academic-suppo
+ rt/career-development-and-employability-services/cdes-events1/cdes-employ
+ er-recruitment-events-workshops.html
+END:VEVENT
+END:VCALENDAR

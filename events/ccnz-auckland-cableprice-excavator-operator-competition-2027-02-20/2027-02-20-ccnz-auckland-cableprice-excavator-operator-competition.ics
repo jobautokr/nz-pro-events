@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NZ Pro Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Pacific/Auckland
+BEGIN:STANDARD
+DTSTART:19700405T030000
+TZOFFSETFROM:+1300
+TZOFFSETTO:+1200
+TZNAME:NZST
+RRULE:FREQ=YEARLY;BYMONTH=4;BYDAY=1SU
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700927T020000
+TZOFFSETFROM:+1200
+TZOFFSETTO:+1300
+TZNAME:NZDT
+RRULE:FREQ=YEARLY;BYMONTH=9;BYDAY=-1SU
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-02-20-ccnz-auckland-cableprice-excavator-operator-competition-20
+ 27-02-20@nzproevents.co.nz
+DTSTAMP:20261216T044023Z
+DTSTART;TZID=Pacific/Auckland:20270220T080000
+DTEND;TZID=Pacific/Auckland:20270220T170000
+SUMMARY:CCNZ Auckland CablePrice Excavator Operator Competition
+LOCATION:Franklin A&P Show
+DESCRIPTION:Civil Contractors NZ · Construction\nView on the organiser si
+ te: https://civilcontractors.co.nz/ccnz-auckland-cableprice-excavator-ope
+ rator-competition/10922-7508a193-9e23-425d-b726-2ddbd6d28ed2/
+URL:https://civilcontractors.co.nz/ccnz-auckland-cableprice-excavator-ope
+ rator-competition/10922-7508a193-9e23-425d-b726-2ddbd6d28ed2/
+END:VEVENT
+END:VCALENDAR

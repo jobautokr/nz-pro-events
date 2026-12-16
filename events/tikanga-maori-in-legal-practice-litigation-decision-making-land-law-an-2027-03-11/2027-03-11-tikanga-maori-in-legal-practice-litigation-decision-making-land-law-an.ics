@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NZ Pro Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Pacific/Auckland
+BEGIN:STANDARD
+DTSTART:19700405T030000
+TZOFFSETFROM:+1300
+TZOFFSETTO:+1200
+TZNAME:NZST
+RRULE:FREQ=YEARLY;BYMONTH=4;BYDAY=1SU
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700927T020000
+TZOFFSETFROM:+1200
+TZOFFSETTO:+1300
+TZNAME:NZDT
+RRULE:FREQ=YEARLY;BYMONTH=9;BYDAY=-1SU
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-03-11-tikanga-maori-in-legal-practice-litigation-decision-making
+ -land-law-an-2027-03-11@nzproevents.co.nz
+DTSTAMP:20261216T044023Z
+DTSTART;TZID=Pacific/Auckland:20270311T090000
+DTEND;TZID=Pacific/Auckland:20270311T131500
+SUMMARY:Tikanga Māori in Legal Practice: Litigation\, Decision Making\, L
+ and Law and Governance
+LOCATION:Online
+DESCRIPTION:Legalwise NZ · Law\nCPD: 4 CPD hours (stated by the organiser
+ )\nView on the organiser site: https://legalwiseseminars.co.nz/seminar-de
+ tails?event=60169824793
+URL:https://legalwiseseminars.co.nz/seminar-details?event=60169824793
+END:VEVENT
+END:VCALENDAR

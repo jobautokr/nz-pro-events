@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NZ Pro Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Pacific/Auckland
+BEGIN:STANDARD
+DTSTART:19700405T030000
+TZOFFSETFROM:+1300
+TZOFFSETTO:+1200
+TZNAME:NZST
+RRULE:FREQ=YEARLY;BYMONTH=4;BYDAY=1SU
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700927T020000
+TZOFFSETFROM:+1200
+TZOFFSETTO:+1300
+TZNAME:NZDT
+RRULE:FREQ=YEARLY;BYMONTH=9;BYDAY=-1SU
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-07-27-new-zealand-horticulture-conference-2027-incorporating-the
+ -rse-confere-2027-07-27@nzproevents.co.nz
+DTSTAMP:20261216T044023Z
+DTSTART;VALUE=DATE:20270727
+DTEND;VALUE=DATE:20270729
+SUMMARY:New Zealand Horticulture Conference 2027 (incorporating the RSE C
+ onference)
+LOCATION:Te Pae Christchurch Convention Centre
+DESCRIPTION:Horticulture NZ · Agriculture\nView on the organiser site: ht
+ tps://www.hortnz.co.nz/news-events-and-media/events
+URL:https://www.hortnz.co.nz/news-events-and-media/events
+END:VEVENT
+END:VCALENDAR

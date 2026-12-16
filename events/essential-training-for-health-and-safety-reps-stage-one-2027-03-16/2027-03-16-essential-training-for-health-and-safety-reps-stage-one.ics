@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NZ Pro Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Pacific/Auckland
+BEGIN:STANDARD
+DTSTART:19700405T030000
+TZOFFSETFROM:+1300
+TZOFFSETTO:+1200
+TZNAME:NZST
+RRULE:FREQ=YEARLY;BYMONTH=4;BYDAY=1SU
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700927T020000
+TZOFFSETFROM:+1200
+TZOFFSETTO:+1300
+TZNAME:NZDT
+RRULE:FREQ=YEARLY;BYMONTH=9;BYDAY=-1SU
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-03-16-essential-training-for-health-and-safety-reps-stage-one-20
+ 27-03-16@nzproevents.co.nz
+DTSTAMP:20261216T044023Z
+DTSTART;TZID=Pacific/Auckland:20270316T090000
+DTEND;TZID=Pacific/Auckland:20270317T153000
+SUMMARY:Essential Training for Health and Safety Reps (Stage One)
+LOCATION:Christchurch
+DESCRIPTION:Canterbury Employers' Chamber of Commerce (Business Canterbur
+ y) · Regional Business\nView on the organiser site: https://training.cecc
+ .org.nz/w/events/6-essential-training-for-health-and-safety-reps-stage-on
+ e/1208
+URL:https://training.cecc.org.nz/w/events/6-essential-training-for-health
+ -and-safety-reps-stage-one/1208
+END:VEVENT
+END:VCALENDAR

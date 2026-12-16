@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NZ Pro Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Pacific/Auckland
+BEGIN:STANDARD
+DTSTART:19700405T030000
+TZOFFSETFROM:+1300
+TZOFFSETTO:+1200
+TZNAME:NZST
+RRULE:FREQ=YEARLY;BYMONTH=4;BYDAY=1SU
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700927T020000
+TZOFFSETFROM:+1200
+TZOFFSETTO:+1300
+TZNAME:NZDT
+RRULE:FREQ=YEARLY;BYMONTH=9;BYDAY=-1SU
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-02-04-member-coffee-connect-christchurch-2027-02-04@nzproevents.
+ co.nz
+DTSTAMP:20261216T044023Z
+DTSTART;TZID=Pacific/Auckland:20270204T080000
+DTEND;TZID=Pacific/Auckland:20270204T090000
+SUMMARY:Member Coffee Connect - Christchurch
+LOCATION:The George\, 50 Park Terrace\, Christchurch Central City
+DESCRIPTION:IoD NZ · Governance\nCPD: 1 CPD point (stated by the organise
+ r)\nView on the organiser site: https://www.iod.org.nz/all-events/canterb
+ ury-branch-event/member-coffee-connect-christchurch
+URL:https://www.iod.org.nz/all-events/canterbury-branch-event/member-coff
+ ee-connect-christchurch
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NZ Pro Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Pacific/Auckland
+BEGIN:STANDARD
+DTSTART:19700405T030000
+TZOFFSETFROM:+1300
+TZOFFSETTO:+1200
+TZNAME:NZST
+RRULE:FREQ=YEARLY;BYMONTH=4;BYDAY=1SU
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700927T020000
+TZOFFSETFROM:+1200
+TZOFFSETTO:+1300
+TZNAME:NZDT
+RRULE:FREQ=YEARLY;BYMONTH=9;BYDAY=-1SU
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-03-12-gisborne-golf-2027-03-12@nzproevents.co.nz
+DTSTAMP:20261216T044023Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:Gisborne Golf
+LOCATION:Poverty Bay Golf Course
+DESCRIPTION:Registered Master Builders / Master Builders · Construction\n
+ View on the organiser site: https://www.masterbuilder.org.nz/RMBA/News/As
+ semble/Central_North_Island/2026/August/News_Items_In_This_Issue.aspx?Web
+ siteKey=a792ced6-8a14-43e1-bef6-785c7aabd610
+URL:https://www.masterbuilder.org.nz/RMBA/News/Assemble/Central_North_Isl
+ and/2026/August/News_Items_In_This_Issue.aspx?WebsiteKey=a792ced6-8a14-43
+ e1-bef6-785c7aabd610
+END:VEVENT
+END:VCALENDAR

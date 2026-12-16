@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NZ Pro Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Pacific/Auckland
+BEGIN:STANDARD
+DTSTART:19700405T030000
+TZOFFSETFROM:+1300
+TZOFFSETTO:+1200
+TZNAME:NZST
+RRULE:FREQ=YEARLY;BYMONTH=4;BYDAY=1SU
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700927T020000
+TZOFFSETFROM:+1200
+TZOFFSETTO:+1300
+TZNAME:NZDT
+RRULE:FREQ=YEARLY;BYMONTH=9;BYDAY=-1SU
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-03-15-aminz-mediation-skills-intensive-auckland-march-2027-2027-
+ 03-15@nzproevents.co.nz
+DTSTAMP:20261216T044023Z
+DTSTART;TZID=Pacific/Auckland:20270315T090000
+DTEND;TZID=Pacific/Auckland:20270315T100000
+SUMMARY:AMINZ Mediation Skills Intensive | Auckland | March 2027
+LOCATION:Cliftons Conference Centre
+DESCRIPTION:Arbitrators and Mediators Institute of NZ (AMINZ) · Law\nCPD:
+  10 CPD points (stated by the organiser)\nThe organiser lists a start tim
+ e but no end time\, so this entry runs for one hour.\nView on the organis
+ er site: https://www.aminz.org.nz/events/amsi-auckland-march-2027
+URL:https://www.aminz.org.nz/events/amsi-auckland-march-2027
+END:VEVENT
+END:VCALENDAR

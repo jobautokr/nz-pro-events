@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NZ Pro Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Pacific/Auckland
+BEGIN:STANDARD
+DTSTART:19700405T030000
+TZOFFSETFROM:+1300
+TZOFFSETTO:+1200
+TZNAME:NZST
+RRULE:FREQ=YEARLY;BYMONTH=4;BYDAY=1SU
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700927T020000
+TZOFFSETFROM:+1200
+TZOFFSETTO:+1300
+TZNAME:NZDT
+RRULE:FREQ=YEARLY;BYMONTH=9;BYDAY=-1SU
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-03-03-members-evening-march-2027-part-of-a-four-event-series-202
+ 7-03-03@nzproevents.co.nz
+DTSTAMP:20261216T044023Z
+DTSTART;TZID=Pacific/Auckland:20270303T170000
+DTEND;TZID=Pacific/Auckland:20270303T190000
+SUMMARY:Member’s Evening – March 2027 | Part of a Four-Event Series
+LOCATION:Goode Brothers\, Shop 5\, NorthWest Shopping Mall\, Maki Street\
+ , Auckland\, 0814
+DESCRIPTION:Auckland Business Chamber · Regional Business\nView on the or
+ ganiser site: https://aucklandchamber.co.nz/event/members-evening-march-2
+ 027-part-of-a-four-event-series/
+URL:https://aucklandchamber.co.nz/event/members-evening-march-2027-part-o
+ f-a-four-event-series/
+END:VEVENT
+END:VCALENDAR

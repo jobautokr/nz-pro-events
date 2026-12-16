@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NZ Pro Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Pacific/Auckland
+BEGIN:STANDARD
+DTSTART:19700405T030000
+TZOFFSETFROM:+1300
+TZOFFSETTO:+1200
+TZNAME:NZST
+RRULE:FREQ=YEARLY;BYMONTH=4;BYDAY=1SU
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700927T020000
+TZOFFSETFROM:+1200
+TZOFFSETTO:+1300
+TZNAME:NZDT
+RRULE:FREQ=YEARLY;BYMONTH=9;BYDAY=-1SU
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-02-22-customer-experience-sales-workshop-new-2027-02-22@nzproeve
+ nts.co.nz
+DTSTAMP:20261216T044023Z
+DTSTART;TZID=Pacific/Auckland:20270222T090000
+DTEND;TZID=Pacific/Auckland:20270223T163000
+SUMMARY:Customer Experience & Sales Workshop - NEW
+LOCATION:Invercargill
+DESCRIPTION:Southland Chamber of Commerce · Regional Business\nView on th
+ e organiser site: https://southlandchamber.co.nz/events/events/customer-e
+ xperience-and-sales-workshop-new
+URL:https://southlandchamber.co.nz/events/events/customer-experience-and-
+ sales-workshop-new
+END:VEVENT
+END:VCALENDAR

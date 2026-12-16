@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NZ Pro Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Pacific/Auckland
+BEGIN:STANDARD
+DTSTART:19700405T030000
+TZOFFSETFROM:+1300
+TZOFFSETTO:+1200
+TZNAME:NZST
+RRULE:FREQ=YEARLY;BYMONTH=4;BYDAY=1SU
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700927T020000
+TZOFFSETFROM:+1200
+TZOFFSETTO:+1300
+TZNAME:NZDT
+RRULE:FREQ=YEARLY;BYMONTH=9;BYDAY=-1SU
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-02-19-introduction-to-neuromodulators-in-the-dental-setting-2027
+ -02-19@nzproevents.co.nz
+DTSTAMP:20261216T044023Z
+DTSTART;TZID=Pacific/Auckland:20270219T090000
+DTEND;TZID=Pacific/Auckland:20270219T130000
+SUMMARY:Introduction to Neuromodulators in the Dental Setting
+LOCATION:Dental Artistry Academy\, 38 Broadway\, Newmarket
+DESCRIPTION:NZ Dental Association (NZDA) · Health\nView on the organiser 
+ site: https://www.nzda.org.nz/education/courses-events/this-is-an-introdu
+ ctory-course-for-dentists-looking-to-incorporate-neuro
+URL:https://www.nzda.org.nz/education/courses-events/this-is-an-introduct
+ ory-course-for-dentists-looking-to-incorporate-neuro
+END:VEVENT
+END:VCALENDAR

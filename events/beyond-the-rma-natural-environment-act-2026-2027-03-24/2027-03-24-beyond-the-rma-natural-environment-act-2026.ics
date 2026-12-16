@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NZ Pro Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Pacific/Auckland
+BEGIN:STANDARD
+DTSTART:19700405T030000
+TZOFFSETFROM:+1300
+TZOFFSETTO:+1200
+TZNAME:NZST
+RRULE:FREQ=YEARLY;BYMONTH=4;BYDAY=1SU
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700927T020000
+TZOFFSETFROM:+1200
+TZOFFSETTO:+1300
+TZNAME:NZDT
+RRULE:FREQ=YEARLY;BYMONTH=9;BYDAY=-1SU
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-03-24-beyond-the-rma-natural-environment-act-2026-2027-03-24@nzp
+ roevents.co.nz
+DTSTAMP:20261216T044023Z
+DTSTART;TZID=Pacific/Auckland:20270324T130000
+DTEND;TZID=Pacific/Auckland:20270324T143000
+SUMMARY:Beyond the RMA – Natural Environment Act 2026
+LOCATION:Online
+DESCRIPTION:The Law Association · Law\nCPD: 1.5 CPD hours (stated by the 
+ organiser)\nView on the organiser site: https://www.thelawassociation.nz/
+ event/beyond-the-rma-natural-environment-act-2026/
+URL:https://www.thelawassociation.nz/event/beyond-the-rma-natural-environ
+ ment-act-2026/
+END:VEVENT
+END:VCALENDAR

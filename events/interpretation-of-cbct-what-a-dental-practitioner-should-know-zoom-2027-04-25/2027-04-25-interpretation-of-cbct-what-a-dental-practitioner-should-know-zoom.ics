@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NZ Pro Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Pacific/Auckland
+BEGIN:STANDARD
+DTSTART:19700405T030000
+TZOFFSETFROM:+1300
+TZOFFSETTO:+1200
+TZNAME:NZST
+RRULE:FREQ=YEARLY;BYMONTH=4;BYDAY=1SU
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700927T020000
+TZOFFSETFROM:+1200
+TZOFFSETTO:+1300
+TZNAME:NZDT
+RRULE:FREQ=YEARLY;BYMONTH=9;BYDAY=-1SU
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-04-25-interpretation-of-cbct-what-a-dental-practitioner-should-k
+ now-zoom-2027-04-25@nzproevents.co.nz
+DTSTAMP:20261216T044023Z
+DTSTART;TZID=Pacific/Auckland:20270425T103000
+DTEND;TZID=Pacific/Auckland:20270425T183000
+SUMMARY:Interpretation of CBCT – What a dental practitioner should know (
+ Zoom)
+LOCATION:Online
+DESCRIPTION:NZ Dental Association (NZDA) · Health\nView on the organiser 
+ site: https://www.nzda.org.nz/education/courses-events/interpretation-of-
+ cbct-what-a-dental-practitioner-should-know-zoom
+URL:https://www.nzda.org.nz/education/courses-events/interpretation-of-cb
+ ct-what-a-dental-practitioner-should-know-zoom
+END:VEVENT
+END:VCALENDAR
