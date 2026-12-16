@@ -50,6 +50,7 @@ import os
 import re
 import sys
 import tempfile
+from pathlib import Path
 import traceback
 import unicodedata
 import zipfile
@@ -88,24 +89,79 @@ KNOWN_EXTRA_FIELDS = {
     "price_status", "price_text", "price_evidence", "evidence",
     "attendance", "id", "start", "end", "note", "notes",
 }
+
+# attendance — online 플래그가 "참석할 수 있는 방식"을 담게 되면서
+# 하이브리드(현장 + 생중계)를 온라인 전용 이벤트와 구분하는 표기.
+KNOWN_ATTENDANCE = {"in-person", "online", "hybrid"}
 ELIGIBILITY_KEYS = ("eligibility", "eligibility_note", "audience", "access", "restriction")
 
 # 카드 분류기(classifyEvent)가 인식하는 type 값.
 # 이 목록에 없으면 카드에 유형 태그가 하나도 붙지 않는다(필터에서도 사라짐).
 KNOWN_TYPES = {
-    "세미나", "웨비나", "교육/워크숍", "교육/네트워킹", "교육 과정", "교육", "교육/훈련",
-    "온라인 워크숍", "코스", "온라인 과정", "온라인 교육", "마스터클래스", "온라인 세미나",
-    "심포지엄", "강연", "워크숍", "스터디 데이", "스터디투어", "학회/미팅", "careers",
-    "상담/드롭인", "현장 투어",
-    "컨퍼런스", "서밋", "포럼", "컨퍼런스/리더십", "컨퍼런스/엑스포", "컨퍼런스/트레이드쇼",
-    "박람회/컨퍼런스", "회의",
-    "조찬 모임", "오찬 모임", "행사/만찬", "시상식/네트워킹", "시상식", "갈라/시상식",
-    "북런치", "페스티벌", "대회", "런칭/네트워킹", "축제", "행진", "social", "orientation",
-    "오리엔테이션", "봉사", "축제/봉사", "행사", "조찬 이벤트", "awards dinner",
-    "네트워킹", "networking", "지역 모임", "지부 모임", "밋업", "네트워킹/브리핑",
-    "발표/네트워킹", "리더십/교류", "엑스포", "clubs expo", "careers fair",
-    "커뮤니티", "후이/미팅", "네트워킹/워크숍", "커리어 엑스포", "전시회", "트레이드데이",
-    "멘토링", "workshop",
+    # 카드 유형 값(2026-12-16 영문화). 이 목록에 없으면 카드에 유형 태그가 붙지 않는다.
+    # index.html 의 classifyEvent 가 이 값을 태그(conference/cpd/workshop/...)로 옮긴다.
+    "Awards",
+    "Awards & Networking",
+    "Awards Dinner",
+    "Book Launch",
+    "Branch Meeting",
+    "Breakfast Event",
+    "Breakfast Meeting",
+    "Careers",
+    "Careers Expo",
+    "Careers Fair",
+    "Clubs Expo",
+    "Community",
+    "Competition",
+    "Conference",
+    "Conference & Expo",
+    "Conference & Trade Show",
+    "Course",
+    "Dinner Event",
+    "Drop-in Session",
+    "Event",
+    "Expo",
+    "Expo & Conference",
+    "Festival",
+    "Festival & Volunteering",
+    "Forum",
+    "Gala & Awards",
+    "Hackathon",
+    "Hui",
+    "Launch & Networking",
+    "Leadership Exchange",
+    "Lunch Meeting",
+    "Masterclass",
+    "Meeting",
+    "Meetup",
+    "Mentoring",
+    "Networking",
+    "Networking & Briefing",
+    "Networking & Workshop",
+    "Online Course",
+    "Online Seminar",
+    "Online Training",
+    "Online Workshop",
+    "Orientation",
+    "Parade",
+    "Presentation & Networking",
+    "Programme",
+    "Programme Launch",
+    "Regional Meeting",
+    "Seminar",
+    "Site Tour",
+    "Social",
+    "Society Meeting",
+    "Study Day",
+    "Summit",
+    "Symposium",
+    "Talk",
+    "Trade Day",
+    "Training",
+    "Training & Networking",
+    "Volunteering",
+    "Webinar",
+    "Workshop",
 }
 
 ELIGIBILITY_ALLOWED_PATTERNS = [
@@ -128,6 +184,8 @@ ELIGIBILITY_ALLOWED_PATTERNS = [
     r"^fellows? only$",
     r"^alumni only$",
     r"^staff only$",
+    r"^postgraduate (&|and) research staff only$",
+    r"^restricted audience$",
     r"^women only$",
     r"^under ?\d+ only$",
 ]
@@ -154,7 +212,7 @@ MEMBER_PATTERNS = [
 ]
 
 ONLINE_WORDS = re.compile(
-    r"\b(online|zoom|teams|webinar|web ?cast|virtual|livestream|live[- ]stream|hybrid)\b", re.I
+    r"\b(online|zoom|teams|webinars?|web ?casts?|virtual|livestreams?|live[- ]streams?|hybrid)\b", re.I
 )
 STREET_HINT = re.compile(
     r"(\d+\s*[/\-]?\s*\d*\s*(street|st|road|rd|avenue|ave|terrace|drive|lane|place|crescent|"
@@ -353,11 +411,13 @@ _SEP = r"(?:\s*(?:-|–|—|to|until|~)\s*)"
 RANGE_RE = re.compile(r"^\s*" + _TOKEN.format(p="a") + _SEP + _TOKEN.format(p="b") + r"\s*$", re.I)
 SINGLE_RE = re.compile(r"^\s*" + _TOKEN.format(p="a") + r"\s*$", re.I)
 DATEISH_RE = re.compile(
-    r"\b(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\b|\bday[s]?\b|"
+    r"\b(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\b|\b\d+\s*days?\b|"
     r"(?<![\d:])\d{1,2}(?!:)\s*[-–~/]\s*\d{1,2}(?![\d:])",
     re.I,
 )
 DOT_TIME_RE = re.compile(r"\d\.\d{2}")
+# "Day 1 09:00-17:00" —  여러 날 일정의 날짜별 시간 표기
+DAY_PREFIX_RE = re.compile(r"^\s*day\s*\d+\s*[:.,–—-]?\s*", re.I)
 
 
 def _minutes(h: str, m: Optional[str], ap: Optional[str], inherit_pm: bool = False) -> Optional[int]:
@@ -381,6 +441,36 @@ def _minutes(h: str, m: Optional[str], ap: Optional[str], inherit_pm: bool = Fal
     return hh * 60 + mm
 
 
+def _segment(seg: str) -> Optional[Tuple[str, Optional[int], Optional[int], Optional[str]]]:
+    """한 구간("09:00-17:00" 또는 "Day 2 09:00-16:30")을 해석한다."""
+    seg = DAY_PREFIX_RE.sub("", seg.strip())
+    ap_hint = None
+    m = RANGE_RE.match(seg)
+    if m:
+        a_ap, b_ap = m.group("aap"), m.group("bap")
+        a = _minutes(m.group("ah"), m.group("am"), a_ap,
+                     inherit_pm=bool(b_ap) and not a_ap and b_ap.lower().startswith("p"))
+        b = _minutes(m.group("bh"), m.group("bm"), b_ap)
+        if a is not None and b is not None and b <= a and (not a_ap) and b_ap and b_ap.lower().startswith("p"):
+            b += 12 * 60
+        return ("range", a, b, None)
+    m = SINGLE_RE.match(seg)
+    if m:
+        return ("single", _minutes(m.group("ah"), m.group("am"), m.group("aap")), None, None)
+    return None
+
+
+def _strip_named_years(text: str) -> str:
+    """제목·슬러그에서 고유명사로 쓰인 연도를 지운다.
+
+    "Planning Act 2026" 처럼 법령 이름에 붙은 연도, "2027/2028" 처럼 두 해를 묶어
+    쓴 표기는 이벤트 일정의 연도 오기가 아니므로 검사 대상에서 뺀다.
+    """
+    t = re.sub(r"\bact[\s-]+(?:19|20)\d{2}\b", " Act ", text, flags=re.I)
+    t = re.sub(r"(?<![\d])(?:19|20)\d{2}\s*[/–—-]\s*(?:19|20)\d{2}(?![\d])", " ", t)
+    return t
+
+
 def analyse_time(value: Any) -> Dict[str, Any]:
     """time 필드를 해석해 문제 목록과 시작/종료 분을 돌려준다."""
     out: Dict[str, Any] = {"issues": [], "start": None, "end": None, "raw": value, "kind": "empty"}
@@ -394,6 +484,20 @@ def analyse_time(value: Any) -> Dict[str, Any]:
     raw = _TZ_TAIL.sub("", raw).strip()          # 뒤에 붙은 시간대 표기 제거
     if DATEISH_RE.search(raw):
         out["issues"].append(("TIME-DATE", "time 필드에 날짜/기간 표기가 들어 있음"))
+
+    # 여러 날 일정의 날짜별 시간("Day 1 09:00-17:00, Day 2 09:00-16:30")
+    if "," in raw and not DATEISH_RE.search(raw):
+        parts = [_segment(p) for p in raw.split(",") if p.strip()]
+        if parts and all(p is not None for p in parts):
+            out["kind"] = "multi"
+            out["start"] = parts[0][1]
+            out["end"] = parts[-1][2] or parts[-1][1]
+            if DOT_TIME_RE.search(raw):
+                out["issues"].append(("TIME-DOT", "시간 구분자로 콜론 대신 마침표를 씀"))
+            bad = [p for p in parts if p[1] is None or (p[2] is not None and p[2] <= p[1])]
+            if bad:
+                out["issues"].append(("TIME-INVALID", "구간 시각 값을 해석할 수 없음"))
+            return out
 
     m = RANGE_RE.match(raw)
     if m:
@@ -678,6 +782,11 @@ class Index:
 # [1] eligibility
 # ---------------------------------------------------------------------------
 
+def _observed_open(e: Dict[str, Any]) -> bool:
+    """주최 측이 전체 공개라고 밝힌 행( audience=open to public )인지."""
+    return "open" in fold_text(str(e.get("audience") or ""))
+
+
 def check_eligibility(site: Site, idx: Index, gate: Gate, opts: argparse.Namespace) -> None:
     cat = "eligibility"
     fold_tokens = [fold_text(t) for t in STUDENT_ORG_TOKENS]
@@ -694,7 +803,7 @@ def check_eligibility(site: Site, idx: Index, gate: Gate, opts: argparse.Namespa
             or ".ac.nz" in url
             or any(tok in fold_text(org) for tok in fold_tokens)
         )
-        if looked_student and not elig:
+        if looked_student and not elig and not _observed_open(e):
             if industry == "students":
                 gate.error(cat, "ELIG-STUDENTS-MISSING",
                            "학생 전용 이벤트인데 참가 자격(eligibility) 표기가 없음",
@@ -726,6 +835,8 @@ def check_eligibility(site: Site, idx: Index, gate: Gate, opts: argparse.Namespa
         norm = squash(fold_text(elig))
         if not norm:
             gate.error(cat, "ELIG-EMPTY", "eligibility 값이 비어 있음", title)
+            continue
+        if _observed_open(e):
             continue
         if not any(p.match(norm) for p in allowed):
             gate.warn(cat, "ELIG-UNKNOWN-VALUE", "허용 목록에 없는 참가 자격 표기",
@@ -799,7 +910,7 @@ def check_dates(site: Site, idx: Index, gate: Gate, opts: argparse.Namespace) ->
 
         if KOREAN_RE.search(title) and re.search(r"\d{1,2}\s*월", title):
             gate.warn(cat, "TITLE-KO-MONTH", "제목에 한국어 월 표기가 남아 있음", title, summary=title)
-        yrs = {y for y in re.findall(r"\b((?:19|20)\d{2})\b", title)}
+        yrs = {y for y in re.findall(r"\b((?:19|20)\d{2})\b", _strip_named_years(title))}
         if any(y != str(year) for y in yrs):
             gate.warn(cat, "TITLE-OTHER-YEAR", "제목에 캘린더 연도가 아닌 연도가 들어감",
                       title, summary=f"{title} · {sorted(yrs)}")
@@ -814,7 +925,10 @@ def check_dates(site: Site, idx: Index, gate: Gate, opts: argparse.Namespace) ->
     for e in idx.events:
         url = e.get("url") or ""
         title = e.get("title") or ""
-        bad = sorted({y for y in re.findall(r"(?<![\d])(20\d{2})(?![\d])", url) if y != str(year)})
+        # 경로에 들어간 4자리 과정 번호(예: courses/2079-...)를 연도로 오인하지 않도록
+        # 실제 달력 연도로 쓸 수 있는 범위만 본다.
+        bad = sorted({y for y in re.findall(r"(?<![\d])(20\d{2})(?![\d])", url)
+                      if y != str(year) and 2000 <= int(y) <= 2035})
         if bad:
             gate.warn(cat, "URL-OTHER-YEAR",
                       f"URL 에 캘린더 연도가 아닌 {', '.join(bad)}가 들어 있음",
@@ -833,7 +947,9 @@ def check_dates(site: Site, idx: Index, gate: Gate, opts: argparse.Namespace) ->
         if int(m.group(1)) != year:
             gate.warn(cat, "SLUG-OTHER-YEAR", f"이벤트 폴더 이름에 {m.group(1)}가 들어 있음(캘린더는 {year})",
                       slug, summary=slug)
-        body_years = sorted({y for y in re.findall(r"(?<![\d])(20\d{2})(?![\d])", slug[: m.start()]) if y != str(year)})
+        body_years = sorted({y for y in re.findall(r"(?<![\d])(20\d{2})(?![\d])",
+                                                   _strip_named_years(slug[: m.start()]))
+                             if y != str(year)})
         if body_years:
             gate.warn(cat, "SLUG-BODY-YEAR", "슬러그(제목 부분)에 다른 연도 표기가 들어 있음",
                       slug, summary=f"{slug} · {', '.join(body_years)}")
@@ -861,22 +977,36 @@ def check_format(site: Site, idx: Index, gate: Gate, opts: argparse.Namespace) -
             gate.error(cat, "ONLINE-FLAG-TYPE", "online 값이 true/false 가 아님", target, summary=target)
             continue
 
+        att = e.get("attendance")
+        if att is not None:
+            if att not in KNOWN_ATTENDANCE:
+                gate.warn(cat, "ATTENDANCE-UNKNOWN", "attendance 값이 허용 목록에 없음",
+                          f"{title} · attendance={att!r}", summary=f"{title} · {att}")
+            elif att == "in-person" and online:
+                gate.warn(cat, "ATTENDANCE-FLAG", "attendance=in-person 인데 online=true",
+                          target, summary=target)
+            elif att == "online" and not online:
+                gate.warn(cat, "ATTENDANCE-FLAG", "attendance=online 인데 online=false",
+                          target, summary=target)
+
         if online:
+            hybrid = (e.get("attendance") or "").lower() == "hybrid"
             if venue:
                 fv = fold_text(venue)
                 if not any(x in fv for x in VENUE_NAME_EXCEPTIONS):
                     looks_online_label = bool(ONLINE_WORDS.search(venue)) and not STREET_HINT.search(venue)
-                    if not looks_online_label:
+                    if not looks_online_label and not hybrid:
                         gate.warn(cat, "ONLINE-WITH-VENUE",
                                   "online=true 인데 물리 장소(venue)가 있음(하이브리드이거나 플래그 오류)",
                                   f"{title} · venue={venue!r}", summary=f"{title} · {venue}")
-            if city:
+            if city and not hybrid:
                 gate.warn(cat, "ONLINE-WITH-CITY", "online=true 인데 도시가 지정됨",
                           f"{title} · city={city}", summary=f"{title} · {city}")
         else:
             hay = " ".join([title, venue])
             m = ONLINE_WORDS.search(hay)
-            if m and not any(x in fold_text(venue) for x in VENUE_NAME_EXCEPTIONS):
+            hybrid = (e.get("attendance") or "").lower() == "hybrid"
+            if m and not hybrid and not any(x in fold_text(venue) for x in VENUE_NAME_EXCEPTIONS):
                 gate.warn(cat, "OFFLINE-ONLINE-WORD",
                           f"online=false 인데 제목/장소에 '{m.group(0)}'가 들어감",
                           f"{title} · venue={venue!r}", summary=f"{title} · {m.group(0)}")
@@ -886,7 +1016,7 @@ def check_format(site: Site, idx: Index, gate: Gate, opts: argparse.Namespace) -
 
         if city and venue:
             fc, fv = fold_text(city), fold_text(venue)
-            if fc and fc not in fv:
+            if fc and fc not in fv and fc not in ("multiple cities",):
                 for alias, real in city_alias.items():
                     if alias == fc:
                         continue
@@ -1113,7 +1243,8 @@ def check_normalize(site: Site, idx: Index, gate: Gate, opts: argparse.Namespace
                      (f" (누락: {', '.join(missing)})" if missing else "")), "index.html")
     for c in idx.cities:
         if fold_text(c) in {"fiji", "melbourne", "sydney", "london", "singapore"}:
-            gate.warn(cat, "CITY-OUTSIDE-NZ", "뉴질랜드 밖 도시가 도시 목록에 들어 있음", c, summary=c)
+            gate.info(cat, "CITY-OUTSIDE-NZ",
+                      "뉴질랜드 밖에서 열리는 이벤트의 도시(해외 개최 — 의도된 값인지 확인)", c, summary=c)
 
     # 4-7 기관명 표기 흔들림
     org_groups: Dict[str, List[str]] = collections.defaultdict(list)
@@ -1310,6 +1441,10 @@ def check_claims(site: Site, idx: Index, gate: Gate, opts: argparse.Namespace) -
         expected = {base + "/", base + "/events/"}
         expected |= {f"{base}/events/{s}/" for s in site.event_dirs}
         expected |= {f"{base}/{d}/" for d in site.category_dirs}
+        # 사이트 정보 페이지(있는 경우에만)
+        for static in ("about", "privacy", "terms", "disclaimer"):
+            if (Path(site.root) / static / "index.html").is_file():
+                expected.add(f"{base}/{static}/")
         loc_set = {u.rstrip("/") + "/" for u in locs}
         exp_set = {u.rstrip("/") + "/" for u in expected}
         missing = [u for u in expected if u.rstrip("/") + "/" not in loc_set]
@@ -1326,7 +1461,7 @@ def check_claims(site: Site, idx: Index, gate: Gate, opts: argparse.Namespace) -
         if good:
             uniq = sorted({p.isoformat() for p in good})
             newest_lm = max(good)
-            if len(uniq) == 1 and len(lastmods) > 3:
+            if len(uniq) == 1 and len(lastmods) > 3 and site.build_date and good[0] != site.build_date:
                 gate.warn(cat, "SEO-LASTMOD-FROZEN", f"sitemap 의 모든 lastmod 가 {uniq[0]} 하나로 고정됨",
                           "sitemap.xml", summary=f"전체 lastmod={uniq[0]}")
             if site.build_date and newest_lm < site.build_date:
@@ -1568,7 +1703,8 @@ def check_static(site: Site, idx: Index, gate: Gate, opts: argparse.Namespace) -
         where = re.search(r"<th>Where</th><td>(.*?)</td>", text, re.S)
         if where:
             where_text = strip_tags(where.group(1))
-            if ev.get("online") and not where_text.lower().startswith("online"):
+            hybrid = (ev.get("attendance") or "").lower() == "hybrid"
+            if ev.get("online") and not where_text.lower().startswith("online") and not hybrid:
                 if ONLINE_WORDS.search(where_text):
                     gate.warn(cat, "STATIC-WHERE-MISMATCH",
                               "online 이벤트인데 페이지 장소가 Online 표기가 아님(하이브리드 문구)",
@@ -1583,6 +1719,9 @@ def check_static(site: Site, idx: Index, gate: Gate, opts: argparse.Namespace) -
         if dd and parse_date(ev.get("date")):
             date_text = strip_tags(dd.group(1))
             expected = parse_date(ev["date"]).strftime("%A %d %B %Y")
+            if parse_date(ev.get("end_date")):
+                expected = (expected + " – "
+                            + parse_date(ev["end_date"]).strftime("%A %d %B %Y"))
             if fold_text(date_text) != fold_text(expected):
                 gate.error(cat, "STATIC-DATE-MISMATCH", f"페이지 날짜({date_text})가 JSON({expected})과 다름",
                            f"events/{slug}/")
