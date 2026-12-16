@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NZ Pro Events//EN
+BEGIN:VTIMEZONE
+TZID:Pacific/Auckland
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+1200
+TZOFFSETTO:+1300
+TZNAME:NZDT
+DTSTART:19700927T020000
+RRULE:FREQ=YEARLY;BYMONTH=9;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+1300
+TZOFFSETTO:+1200
+TZNAME:NZST
+DTSTART:19700405T030000
+RRULE:FREQ=YEARLY;BYMONTH=4;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:the-double-edged-sword-of-ai-opportunity-cyber-risk-and-insurance-implications-2027-02-17@nzproevents.co.nz
+SUMMARY:The double-edged sword of AI: opportunity\, cyber risk and insurance implications
+DTSTART;TZID=Pacific/Auckland:20270217T100000
+DTEND;TZID=Pacific/Auckland:20270217T113000
+LOCATION:Scenic Hotel Marlborough\, 65 Alfred Street
+DESCRIPTION:Visit website: https://www.iod.org.nz/all-events/nelson-marlborough-branch-event/the-double-edged-sword-of-ai-opportunity-cyber-risk-and-insurance-implications-2
+END:VEVENT
+END:VCALENDAR

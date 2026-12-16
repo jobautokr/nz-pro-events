@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NZ Pro Events//EN
+BEGIN:VTIMEZONE
+TZID:Pacific/Auckland
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+1200
+TZOFFSETTO:+1300
+TZNAME:NZDT
+DTSTART:19700927T020000
+RRULE:FREQ=YEARLY;BYMONTH=9;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+1300
+TZOFFSETTO:+1200
+TZNAME:NZST
+DTSTART:19700405T030000
+RRULE:FREQ=YEARLY;BYMONTH=4;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:resilient-infrastructure-in-a-changing-climate-protecting-our-lifeline-infrastructure-netw-2027-03-23@nzproevents.co.nz
+SUMMARY:Resilient Infrastructure in a Changing Climate: Protecting our Lifeline Infrastructure Networks
+DTSTART;TZID=Pacific/Auckland:20270323T080000
+DTEND;TZID=Pacific/Auckland:20270323T180000
+LOCATION:Te Papa\, 55 Cable Street\, Te Aro
+DESCRIPTION:Visit website: https://portal.infrastructure.org.nz/all-events/events-details/?id=b2ec9b1b-62c7-44ea-9bac-ec7948c15b6a
+END:VEVENT
+END:VCALENDAR
