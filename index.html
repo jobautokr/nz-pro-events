@@ -834,7 +834,7 @@ img{max-width:100%}
     <section class="feedback" id="feedback" aria-labelledby="fbtitle">
       <div>
         <h2 id="fbtitle">Report / Submit a listing</h2>
-        <p>Missing an organisation, spotted a wrong date, or want your 2027 events added? Send it to <a href="mailto:loyd4484@gmail.com?subject=NZ%20Pro%20Events%20listing">loyd4484@gmail.com</a> — or write it here and we'll open your email app.</p>
+        <p>Missing an organisation, spotted a wrong date, or want your 2027 events added? Send it to <a href="mailto:info@nzproevents.co.nz?subject=NZ%20Pro%20Events%20listing">info@nzproevents.co.nz</a> — or write it here and we'll open your email app.</p>
       </div>
       <form class="fbform" id="fbform">
         <label for="fbmsg">Your message
@@ -870,7 +870,7 @@ img{max-width:100%}
     <div>
       <p class="foot-h">Contact</p>
       <ul class="foot-list">
-        <li><a href="mailto:loyd4484@gmail.com">loyd4484@gmail.com</a></li>
+        <li><a href="mailto:info@nzproevents.co.nz">info@nzproevents.co.nz</a></li>
         <li><button type="button" data-nav="report">Report a listing</button></li>
         <li><button type="button" data-nav="newsletter">Newsletter</button></li>
       </ul>
@@ -1836,8 +1836,8 @@ document.getElementById("fbform").addEventListener("submit",function(ev){
     return;
   }
   status.style.color="";
-  status.textContent="Opening your email app — press send there to deliver it to loyd4484@gmail.com.";
-  window.location.href="mailto:loyd4484@gmail.com?subject="+encodeURIComponent("NZ Pro Events feedback")+
+  status.textContent="Opening your email app — press send there to deliver it to info@nzproevents.co.nz.";
+  window.location.href="mailto:info@nzproevents.co.nz?subject="+encodeURIComponent("NZ Pro Events feedback")+
     "&body="+encodeURIComponent(msg+(email?"\n\nReply to: "+email:""));
 });
 
