@@ -72,11 +72,11 @@ window.va = window.va || function () { (window.vaq = window.vaq || []).push(argu
 <p class="meta">Know a New Zealand professional event that belongs on the 2027 calendar? Send us the details and we will check them against the organiser's own page before adding it.</p>
 <p>We list conferences, seminars, workshops, webinars, networking evenings and student events run by New Zealand professional bodies, chambers of commerce, universities and industry groups. Every listing links straight to the organiser's own page.</p>
 <h2>Event details</h2>
-<form class="subform" id="submitform" action="https://formsubmit.co/info@nzproevents.co.nz" method="POST">
-  <input type="hidden" name="_subject" value="NZ Pro Events: new event submission">
-  <input type="hidden" name="_template" value="table">
-  <input type="hidden" name="_captcha" value="false">
-  <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
+<form class="subform" id="submitform" action="https://api.web3forms.com/submit" method="POST">
+  <input type="hidden" name="access_key" value="4196a2d9-3820-465a-9aee-448dc0f19334">
+  <input type="hidden" name="subject" value="NZ Pro Events: new event submission">
+  <input type="hidden" name="from_name" value="NZ Pro Events website">
+  <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" aria-hidden="true">
   <div class="grid2">
     <div class="field">
       <label for="organisation">Organisation or organiser <span aria-hidden="true">*</span></label>
@@ -168,16 +168,16 @@ Details can change, so always confirm on the organiser's official page.
   form.addEventListener("submit",function(ev){
     ev.preventDefault();
     if(!form.reportValidity()) return;
-    if(form._honey && form._honey.value) return;
+    if(form.botcheck && form.botcheck.checked) return;
     var data={};
     new FormData(form).forEach(function(v,k){
-      if(k==="_honey") return;
+      if(k==="botcheck") return;
       data[k]=String(v).trim();
     });
     if(fallback) fallback.href=mailtoLink(data);
     btn.disabled=true; btn.textContent="Sending…";
     status.className="status"; status.textContent="Sending your event…";
-    fetch("https://formsubmit.co/ajax/info@nzproevents.co.nz",{
+    fetch("https://api.web3forms.com/submit",{
       method:"POST",
       headers:{"Content-Type":"application/json","Accept":"application/json"},
       body:JSON.stringify(data)

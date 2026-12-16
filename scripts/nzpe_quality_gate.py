@@ -937,7 +937,11 @@ def check_dates(site: Site, idx: Index, gate: Gate, opts: argparse.Namespace) ->
         bad = sorted({y for y in re.findall(r"(?<![\d])(20\d{2})(?![\d])", url)
                       if y != str(year) and 2000 <= int(y) <= 2035})
         if bad:
-            gate.warn(cat, "URL-OTHER-YEAR",
+            # Organiser URLs often carry the post/season year (2025-26 season pages,
+            # 2026 news posts) rather than the event year. Minho-nim decided on
+            # 2026-12-17 that these verified organiser URL patterns are INFO, not
+            # warnings, so real listing problems stand out.
+            gate.info(cat, "URL-OTHER-YEAR",
                       f"URL 에 캘린더 연도가 아닌 {', '.join(bad)}가 들어 있음",
                       f"{url} · {title}", summary=f"{url} · {', '.join(bad)}")
 
@@ -1174,15 +1178,17 @@ def check_normalize(site: Site, idx: Index, gate: Gate, opts: argparse.Namespace
                        f"{next(iter(titles))} · {', '.join(str(d) for d, _ in dup_pairs)}",
                        summary=f"{next(iter(titles))} · {sorted(str(d) for d, _ in dup_pairs)}")
         elif len(titles) == 1:
-            gate.warn(cat, "DUP-URL-SERIES",
+            # A recurring series on the organiser's page is normal (Minho-nim, 2026-12-17).
+            gate.info(cat, "DUP-URL-SERIES",
                       f"같은 제목·같은 URL 이 서로 다른 날짜에 {len(group)}회 반복(시리즈 또는 상세페이지 부재)",
                       f"{next(iter(titles))} · {key}", summary=f"{next(iter(titles))} · {len(group)}회")
         else:
-            gate.warn(cat, "DUP-URL-SHARED",
+            # Multiple events on one organiser page (calendar/listing URL) is normal.
+            gate.info(cat, "DUP-URL-SHARED",
                       f"서로 다른 이벤트 {len(group)}건이 같은 URL 사용(목록 페이지 URL 가능성)",
                       key, summary=f"{key} · {len(group)}건")
         if LISTING_URL_RE.search(key):
-            gate.warn(cat, "URL-LISTING-PAGE", "상세 페이지가 아니라 목록/캘린더 페이지 URL 로 보임",
+            gate.info(cat, "URL-LISTING-PAGE", "상세 페이지가 아니라 목록/캘린더 페이지 URL 로 보임",
                       key, summary=key)
 
     # 4-4 같은 날짜 + 유사 제목
