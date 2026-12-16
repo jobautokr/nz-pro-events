@@ -91,6 +91,10 @@ KNOWN_EXTRA_FIELDS = {
     # CPD credit the organiser states for this event on its own page
     # (drafts/cpd-verified.json). A number in cpd plus the unit it is counted in.
     "cpd", "cpd_unit",
+    # Free entry the organiser states on its own page
+    # (drafts/nzpe-free-verified.json). price_status=known + price_text=Free
+    # requires price_evidence; free/cost are accepted aliases.
+    "free", "cost",
 }
 
 # attendance — online 플래그가 "참석할 수 있는 방식"을 담게 되면서
@@ -1120,6 +1124,27 @@ def check_normalize(site: Site, idx: Index, gate: Gate, opts: argparse.Namespace
                 continue
             gate.warn(cat, "SCHEMA-UNKNOWN-KEY", f"스키마에 없는 필드: {key}", label, summary=f"{label} · {key}")
 
+    # 4-1b 가격/무료 표기 (주최 측 페이지에서 확인되고 근거가 남은 경우에만)
+    for n, e in enumerate(idx.events):
+        label = f"#{n} {e.get('title') or '(제목 없음)'}"
+        ps = e.get("price_status")
+        if ps is not None and ps not in ("known", "unknown"):
+            gate.warn(cat, "PRICE-STATUS-VALUE", "price_status 값이 known/unknown 이 아님",
+                      f"{label} · {ps!r}", summary=label)
+        if ps == "known":
+            txt = e.get("price_text") if isinstance(e.get("price_text"), str) else ""
+            if not txt.strip():
+                gate.error(cat, "PRICE-TEXT-MISSING", "price_status=known 인데 price_text 가 비어 있음",
+                           label, summary=label)
+            elif re.search(r"\bfree\b", txt, re.I) and not (
+                    isinstance(e.get("price_evidence"), str) and e["price_evidence"].strip()):
+                gate.error(cat, "PRICE-EVIDENCE-MISSING",
+                           "무료 표기(price_text=Free)인데 근거(price_evidence)가 없음",
+                           label, summary=label)
+        if e.get("free") is True and ps != "known":
+            gate.error(cat, "PRICE-FREE-NO-EVIDENCE",
+                       "free=true 인데 price_status=known 과 근거가 없음", label, summary=label)
+
     # 4-2 완전 중복 행
     seen: Dict[Tuple[str, ...], int] = collections.Counter()
     for e in idx.events:
@@ -1404,6 +1429,10 @@ def check_claims(site: Site, idx: Index, gate: Gate, opts: argparse.Namespace) -
         seo_check("events/index.html", site.pages["events/index.html"].text, "/events")
     for dirname, rel in site.category_dirs.items():
         seo_check(rel, site.pages[rel].text, "/" + dirname)
+    for static in ("about", "privacy", "terms", "disclaimer", "submit"):
+        rel = f"{static}/index.html"
+        if rel in site.pages:
+            seo_check(rel, site.pages[rel].text, "/" + static)
 
     # 이벤트 페이지 제목·canonical·중복 제목
     page_titles: Dict[str, List[str]] = collections.defaultdict(list)
@@ -1445,7 +1474,7 @@ def check_claims(site: Site, idx: Index, gate: Gate, opts: argparse.Namespace) -
         expected |= {f"{base}/events/{s}/" for s in site.event_dirs}
         expected |= {f"{base}/{d}/" for d in site.category_dirs}
         # 사이트 정보 페이지(있는 경우에만)
-        for static in ("about", "privacy", "terms", "disclaimer"):
+        for static in ("about", "privacy", "terms", "disclaimer", "submit"):
             if (Path(site.root) / static / "index.html").is_file():
                 expected.add(f"{base}/{static}/")
         loc_set = {u.rstrip("/") + "/" for u in locs}
@@ -1740,6 +1769,17 @@ def check_static(site: Site, idx: Index, gate: Gate, opts: argparse.Namespace) -
             if url_key(got) != url_key(want):
                 gate.warn(cat, "STATIC-OUTBOUND", "페이지 이동 버튼 URL 이 JSON 과 다름",
                           f"events/{slug}/", summary=f"{got} vs {want}")
+        is_free = (ev.get("price_status") == "known"
+                   and bool(re.search(r"\bfree\b", str(ev.get("price_text") or ""), re.I)))
+        has_free_badge = 'class="freetag"' in text
+        if is_free and not has_free_badge:
+            gate.error(cat, "STATIC-FREE-BADGE-MISSING",
+                       "무료로 확인된 이벤트인데 정적 페이지에 Free 배지가 없음",
+                       f"events/{slug}/", summary=f"events/{slug}/")
+        elif has_free_badge and not is_free:
+            gate.error(cat, "STATIC-FREE-BADGE-EXTRA",
+                       "무료로 표시되지 않은 이벤트인데 정적 페이지에 Free 배지가 있음",
+                       f"events/{slug}/", summary=f"events/{slug}/")
 
     if site.event_dirs:
         missing_pages = [e for e in idx.events if id(e) not in idx.event_slug]
