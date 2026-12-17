@@ -1739,7 +1739,7 @@ function emptyHtml(){
     return '<div class="empty"><b>No saved events yet</b>Tap the star on any event card to save it here.<br /><button type="button" data-clear="1">Show all events</button></div>';
   }
   if(state.savedOnly){
-    return '<div class="empty"><b>No saved events match these filters</b>Try removing a filter, or clear them all.<br /><button type="button" data-clear="1">Clear filters</button></div>';
+    return '<div class="empty"><b>No saved events match these filters</b>Try removing a filter, or show every saved event.<br /><button type="button" data-savedclear="1">Show all saved events</button></div>';
   }
   var buttons="";
   if(anyFilter()) buttons+='<button type="button" data-clear="1">Clear filters</button> ';
@@ -2272,11 +2272,27 @@ document.getElementById("feedtoggle").addEventListener("click",function(){
 });
 
 /* Saved toggle and bulk .ics */
+function resetOtherFiltersKeepSaved(){
+  state.type="all"; state.online=false; state.free=false; state.cpd=false; state.elig=""; state.city=""; state.q=""; state.mode="all"; state.track="all";
+  if(feedPrefs.on){ feedPrefs.on=false; saveFeed(); }
+  var qe=document.getElementById("q"); if(qe) qe.value="";
+  state.selDay=null;
+}
 document.getElementById("savedbtn").addEventListener("click",function(){
   state.savedOnly=!state.savedOnly;
   state.selDay=null;
-  if(state.savedOnly) state.view="list";
+  if(state.savedOnly){
+    /* Saved is a clean view of everything saved: other active filters are dropped. */
+    resetOtherFiltersKeepSaved();
+    state.view="list";
+  }
   render();
+});
+document.addEventListener("click",function(ev){
+  if(ev.target.closest("[data-savedclear]")){
+    resetOtherFiltersKeepSaved();
+    render();
+  }
 });
 document.getElementById("savedics").addEventListener("click",function(){
   var evs=savedEvents();
