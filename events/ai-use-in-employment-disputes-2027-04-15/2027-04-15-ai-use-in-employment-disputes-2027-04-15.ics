@@ -21,8 +21,8 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:ai-use-in-employment-disputes-2027-04-15@nzproevents.co.nz
 SUMMARY:AI Use in Employment Disputes
-DTSTART;TZID=Pacific/Auckland:20270415T010000
-DTEND;TZID=Pacific/Auckland:20270415T023000
+DTSTART;TZID=Pacific/Auckland:20270415T130000
+DTEND;TZID=Pacific/Auckland:20270415T143000
 LOCATION:Online
 DESCRIPTION:Visit website: https://www.thelawassociation.nz/event/ai-use-in-employment-disputes/
 END:VEVENT

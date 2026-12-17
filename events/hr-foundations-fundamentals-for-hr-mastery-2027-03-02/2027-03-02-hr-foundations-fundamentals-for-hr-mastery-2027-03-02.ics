@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:hr-foundations-fundamentals-for-hr-mastery-2027-03-02@nzproevents.co.nz
 SUMMARY:HR Foundations – Fundamentals for HR Mastery
 DTSTART;TZID=Pacific/Auckland:20270302T090000
-DTEND;TZID=Pacific/Auckland:20270302T040000
+DTEND;TZID=Pacific/Auckland:20270302T160000
 LOCATION:Online
 DESCRIPTION:Visit website: https://www.hrnz.org.nz/whats-on/event/s/hr-foundations---fundamentals-for-hr-mastery1304983321
 END:VEVENT

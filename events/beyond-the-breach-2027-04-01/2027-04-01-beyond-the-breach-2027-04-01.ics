@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:beyond-the-breach-2027-04-01@nzproevents.co.nz
 SUMMARY:Beyond the breach
 DTSTART;TZID=Pacific/Auckland:20270401T120000
-DTEND;TZID=Pacific/Auckland:20270401T020000
+DTEND;TZID=Pacific/Auckland:20270401T140000
 LOCATION:FMG Stadium Waikato\, Gate 5\, 128 Seddon Road\, Hamilton
 DESCRIPTION:Visit website: https://www.iod.org.nz/all-events/waikato-branch-event/beyond-the-breach-governance-and-leadership-lessons-for-directors
 END:VEVENT

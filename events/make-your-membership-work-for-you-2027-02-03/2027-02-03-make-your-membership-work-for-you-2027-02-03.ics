@@ -21,8 +21,8 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:make-your-membership-work-for-you-2027-02-03@nzproevents.co.nz
 SUMMARY:Make your membership work for you
-DTSTART;TZID=Pacific/Auckland:20270203T040000
-DTEND;TZID=Pacific/Auckland:20270203T050000
+DTSTART;TZID=Pacific/Auckland:20270203T160000
+DTEND;TZID=Pacific/Auckland:20270203T170000
 LOCATION:Online
 DESCRIPTION:Visit website: https://www.iod.org.nz/all-events/national/making-your-membership-work-for-you-1
 END:VEVENT

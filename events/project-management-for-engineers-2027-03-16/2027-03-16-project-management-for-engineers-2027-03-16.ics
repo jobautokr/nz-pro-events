@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:project-management-for-engineers-2027-03-16@nzproevents.co.nz
 SUMMARY:Project management for engineers
 DTSTART;TZID=Pacific/Auckland:20270316T100000
-DTEND;TZID=Pacific/Auckland:20270316T023000
+DTEND;TZID=Pacific/Auckland:20270316T143000
 LOCATION:Online
 DESCRIPTION:Visit website: https://pd.engineeringnz.org/w/ipenzc/courses/4511-project-management-for-engineers/9769
 END:VEVENT

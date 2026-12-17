@@ -21,8 +21,8 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:te-ara-whakamua-give-to-gain-2027-02-18@nzproevents.co.nz
 SUMMARY:Te Ara Whakamua: Give to Gain
-DTSTART;TZID=Pacific/Auckland:20270218T020000
-DTEND;TZID=Pacific/Auckland:20270218T070000
+DTSTART;TZID=Pacific/Auckland:20270218T140000
+DTEND;TZID=Pacific/Auckland:20270218T190000
 LOCATION:Tauranga
 DESCRIPTION:Visit website: https://www.iod.org.nz/all-events/bay-of-plenty-branch-event/te-ara-whakamua-give-to-gain
 END:VEVENT

@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:embedded-retaining-walls-2027-04-15@nzproevents.co.nz
 SUMMARY:Embedded Retaining Walls
 DTSTART;TZID=Pacific/Auckland:20270415T090000
-DTEND;TZID=Pacific/Auckland:20270415T043000
+DTEND;TZID=Pacific/Auckland:20270415T163000
 LOCATION:Auckland
 DESCRIPTION:Visit website: https://pd.engineeringnz.org/w/ipenzc/courses/2080-embedded-retaining-walls/9820
 END:VEVENT

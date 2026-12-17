@@ -21,8 +21,8 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:2027-law-graduate-recruitment-events-2027-03-01@nzproevents.co.nz
 SUMMARY:2027 Law Graduate Recruitment events
-DTSTART;TZID=Pacific/Auckland:20270301T050000
-DTEND;TZID=Pacific/Auckland:20270301T060000
+DTSTART;TZID=Pacific/Auckland:20270301T170000
+DTEND;TZID=Pacific/Auckland:20270301T180000
 LOCATION:Variety of venues and online sessions
 DESCRIPTION:Visit website: https://www.otago.ac.nz/careers/events-workshops end time not listed
 END:VEVENT

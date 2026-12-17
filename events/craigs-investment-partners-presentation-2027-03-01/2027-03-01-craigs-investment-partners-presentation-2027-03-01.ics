@@ -21,8 +21,8 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:craigs-investment-partners-presentation-2027-03-01@nzproevents.co.nz
 SUMMARY:Craigs Investment Partners Presentation
-DTSTART;TZID=Pacific/Auckland:20270301T030000
-DTEND;TZID=Pacific/Auckland:20270301T040000
+DTSTART;TZID=Pacific/Auckland:20270301T150000
+DTEND;TZID=Pacific/Auckland:20270301T160000
 LOCATION:Terrace Lounge\, Union Building\, University of Otago
 DESCRIPTION:Visit website: https://www.otago.ac.nz/careers/events-workshops
 END:VEVENT

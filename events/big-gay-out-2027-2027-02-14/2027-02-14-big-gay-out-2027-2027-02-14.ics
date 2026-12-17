@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:big-gay-out-2027-2027-02-14@nzproevents.co.nz
 SUMMARY:Big Gay Out 2027
 DTSTART;TZID=Pacific/Auckland:20270214T120000
-DTEND;TZID=Pacific/Auckland:20270214T070000
+DTEND;TZID=Pacific/Auckland:20270214T190000
 LOCATION:Coyle Park\, 528 Point Chevalier Road\, Point Chevalier
 DESCRIPTION:Visit website: https://gayexpress.co.nz/listing/big-gay-out-2027/
 END:VEVENT

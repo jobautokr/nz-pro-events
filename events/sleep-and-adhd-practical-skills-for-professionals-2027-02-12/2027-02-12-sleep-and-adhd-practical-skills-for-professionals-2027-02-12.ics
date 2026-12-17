@@ -21,8 +21,8 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:sleep-and-adhd-practical-skills-for-professionals-2027-02-12@nzproevents.co.nz
 SUMMARY:Sleep and ADHD: Practical skills for professionals
-DTSTART;TZID=Pacific/Auckland:20270212T010000
-DTEND;TZID=Pacific/Auckland:20270212T043000
+DTSTART;TZID=Pacific/Auckland:20270212T130000
+DTEND;TZID=Pacific/Auckland:20270212T163000
 LOCATION:Online
 DESCRIPTION:Visit website: https://nzps.gecco.co.nz/g/event-manager/view/269
 END:VEVENT

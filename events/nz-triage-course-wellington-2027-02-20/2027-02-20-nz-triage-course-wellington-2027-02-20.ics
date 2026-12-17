@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:nz-triage-course-wellington-2027-02-20@nzproevents.co.nz
 SUMMARY:NZ Triage Course - Wellington
 DTSTART;TZID=Pacific/Auckland:20270220T080000
-DTEND;TZID=Pacific/Auckland:20270220T043000
+DTEND;TZID=Pacific/Auckland:20270220T163000
 LOCATION:Simulation Suite\, Wellington Hospital\, Riddiford Street\, Newtown
 DESCRIPTION:Visit website: https://www.nzno.org.nz/get_involved/event_calendar/3401/nz-triage-course-wellington-february-2027-20-feb-2027
 END:VEVENT

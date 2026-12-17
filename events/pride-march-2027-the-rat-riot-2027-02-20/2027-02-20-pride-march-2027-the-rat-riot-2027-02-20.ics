@@ -21,8 +21,8 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:pride-march-2027-the-rat-riot-2027-02-20@nzproevents.co.nz
 SUMMARY:Pride March 2027: The RAT RIOT!
-DTSTART;TZID=Pacific/Auckland:20270220T010000
-DTEND;TZID=Pacific/Auckland:20270220T020000
+DTSTART;TZID=Pacific/Auckland:20270220T130000
+DTEND;TZID=Pacific/Auckland:20270220T140000
 LOCATION:Albert Park\, 33-43 Princes Street\, Auckland CBD
 DESCRIPTION:Visit website: https://www.aucklandpride.org.nz/shows/pride-march-2027-the-rat-riot/ end time not listed
 END:VEVENT

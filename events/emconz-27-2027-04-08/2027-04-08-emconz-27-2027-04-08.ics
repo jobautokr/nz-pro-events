@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:emconz-27-2027-04-08@nzproevents.co.nz
 SUMMARY:EMCONZ '27
 DTSTART;TZID=Pacific/Auckland:20270408T083000
-DTEND;TZID=Pacific/Auckland:20270408T050000
+DTEND;TZID=Pacific/Auckland:20270408T170000
 LOCATION:AUT Events Centre
 DESCRIPTION:Visit website: https://pd.engineeringnz.org/w/ipenzc/upcoming//page-2
 END:VEVENT

@@ -21,8 +21,8 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:macquarie-capital-group-employer-presentation-2027-03-03@nzproevents.co.nz
 SUMMARY:Macquarie Capital Group Employer Presentation
-DTSTART;TZID=Pacific/Auckland:20270303T050000
-DTEND;TZID=Pacific/Auckland:20270303T070000
+DTSTART;TZID=Pacific/Auckland:20270303T170000
+DTEND;TZID=Pacific/Auckland:20270303T190000
 LOCATION:Terrace Lounge\, Union Building\, University of Otago
 DESCRIPTION:Visit website: https://www.otago.ac.nz/careers/events-workshops
 END:VEVENT

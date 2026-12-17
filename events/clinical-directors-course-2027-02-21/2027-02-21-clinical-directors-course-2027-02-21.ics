@@ -21,8 +21,8 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:clinical-directors-course-2027-02-21@nzproevents.co.nz
 SUMMARY:Clinical Directors' Course
-DTSTART;TZID=Pacific/Auckland:20270221T050000
-DTEND;TZID=Pacific/Auckland:20270221T060000
+DTSTART;TZID=Pacific/Auckland:20270221T170000
+DTEND;TZID=Pacific/Auckland:20270221T180000
 LOCATION:Queenstown
 DESCRIPTION:Visit website: https://www.racp.edu.au/news-and-events/all-events/event-details?id=c5e6d8af-bbb2-61c2-b08b-ff01001c3177 end time not listed
 END:VEVENT

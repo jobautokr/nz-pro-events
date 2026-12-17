@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:foundation-standard-facilitator-training-course-phos-2027-02-18@nzproevents.co.nz
 SUMMARY:Foundation Standard Facilitator Training course - PHOs
 DTSTART;TZID=Pacific/Auckland:20270218T120000
-DTEND;TZID=Pacific/Auckland:20270218T010000
+DTEND;TZID=Pacific/Auckland:20270218T130000
 LOCATION:Online
 DESCRIPTION:Visit website: https://www.rnzcgp.org.nz/events/event/foundation-standard-facilitator-training-course-phos-fsfphoj27
 END:VEVENT

@@ -21,8 +21,8 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:legal-executives-conference-2027-2027-05-24@nzproevents.co.nz
 SUMMARY:Legal Executives Conference 2027
-DTSTART;TZID=Pacific/Auckland:20270524T083000
-DTEND;TZID=Pacific/Auckland:20270525T170000
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270526
 LOCATION:Pullman Hotel Auckland
 DESCRIPTION:Visit website: https://www.lawyerseducation.co.nz/shop/Conferences2027/27LEC
 END:VEVENT

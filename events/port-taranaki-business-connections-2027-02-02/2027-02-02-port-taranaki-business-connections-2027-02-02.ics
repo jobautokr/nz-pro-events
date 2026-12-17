@@ -21,8 +21,8 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:port-taranaki-business-connections-2027-02-02@nzproevents.co.nz
 SUMMARY:Port Taranaki Business Connections
-DTSTART;TZID=Pacific/Auckland:20270202T051500
-DTEND;TZID=Pacific/Auckland:20270202T070000
+DTSTART;TZID=Pacific/Auckland:20270202T171500
+DTEND;TZID=Pacific/Auckland:20270202T190000
 LOCATION:Port Taranaki\, 2-8 Bayly Road\, New Plymouth
 DESCRIPTION:Visit website: https://www.taranakichamber.co.nz/events-training/events/
 END:VEVENT

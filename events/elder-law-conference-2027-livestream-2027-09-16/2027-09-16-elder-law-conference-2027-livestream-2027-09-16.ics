@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:elder-law-conference-2027-livestream-2027-09-16@nzproevents.co.nz
 SUMMARY:Elder Law Conference 2027 (Livestream)
 DTSTART;TZID=Pacific/Auckland:20270916T123000
-DTEND;TZID=Pacific/Auckland:20270916T050000
+DTEND;TZID=Pacific/Auckland:20270916T170000
 LOCATION:Online
 DESCRIPTION:Visit website: https://www.thelawassociation.nz/event/elder-law-conference-2027-livestream/
 END:VEVENT

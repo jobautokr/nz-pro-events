@@ -21,8 +21,8 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:nz-hr-awards-ceremony-2027-2027-03-18@nzproevents.co.nz
 SUMMARY:NZ HR Awards Ceremony 2027
-DTSTART;TZID=Pacific/Auckland:20270318T053000
-DTEND;TZID=Pacific/Auckland:20270318T115900
+DTSTART;TZID=Pacific/Auckland:20270318T173000
+DTEND;TZID=Pacific/Auckland:20270318T235900
 LOCATION:New Zealand International Convention Centre\, 101 Hobson Street\, Auckland City
 DESCRIPTION:Visit website: https://www.hrnz.org.nz/whats-on/event/s/nz-hr-awards-ceremony-2027509872419
 END:VEVENT

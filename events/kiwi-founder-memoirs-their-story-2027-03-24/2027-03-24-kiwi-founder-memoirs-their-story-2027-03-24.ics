@@ -21,8 +21,8 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:kiwi-founder-memoirs-their-story-2027-03-24@nzproevents.co.nz
 SUMMARY:Kiwi Founder Memoirs: Their Story
-DTSTART;TZID=Pacific/Auckland:20270324T053000
-DTEND;TZID=Pacific/Auckland:20270324T073000
+DTSTART;TZID=Pacific/Auckland:20270324T173000
+DTEND;TZID=Pacific/Auckland:20270324T193000
 LOCATION:Auckland
 DESCRIPTION:Visit website: https://www.infinz.com/tools/events/details.aspx?SECT=Events_Calendar&ID=26314
 END:VEVENT

@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:ai-conference-2027-ai-and-the-future-of-legal-practice-livestream-2027-08-19@nzproevents.co.nz
 SUMMARY:AI Conference 2027 – AI and the Future of Legal Practice (Livestream)
 DTSTART;TZID=Pacific/Auckland:20270819T123000
-DTEND;TZID=Pacific/Auckland:20270819T050000
+DTEND;TZID=Pacific/Auckland:20270819T170000
 LOCATION:Online
 DESCRIPTION:Visit website: https://www.thelawassociation.nz/events/list/page/2/
 END:VEVENT

@@ -21,8 +21,8 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:sustainable-taranaki-business-connections-2027-06-01@nzproevents.co.nz
 SUMMARY:Sustainable Taranaki Business Connections
-DTSTART;TZID=Pacific/Auckland:20270601T051500
-DTEND;TZID=Pacific/Auckland:20270601T070000
+DTSTART;TZID=Pacific/Auckland:20270601T171500
+DTEND;TZID=Pacific/Auckland:20270601T190000
 LOCATION:New Plymouth
 DESCRIPTION:Visit website: https://www.taranakichamber.co.nz/events-training/events/
 END:VEVENT

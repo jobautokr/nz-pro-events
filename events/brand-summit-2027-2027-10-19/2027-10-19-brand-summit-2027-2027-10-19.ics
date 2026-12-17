@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:brand-summit-2027-2027-10-19@nzproevents.co.nz
 SUMMARY:Brand Summit 2027
 DTSTART;TZID=Pacific/Auckland:20271019T090000
-DTEND;TZID=Pacific/Auckland:20271019T050000
+DTEND;TZID=Pacific/Auckland:20271019T170000
 LOCATION:Grand Millennium Hotel
 DESCRIPTION:Visit website: https://marketing.org.nz/brand-summit-2027?id=66418364237
 END:VEVENT

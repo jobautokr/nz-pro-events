@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:pile-construction-and-verification-2027-04-14@nzproevents.co.nz
 SUMMARY:Pile construction and verification
 DTSTART;TZID=Pacific/Auckland:20270414T090000
-DTEND;TZID=Pacific/Auckland:20270414T043000
+DTEND;TZID=Pacific/Auckland:20270414T163000
 LOCATION:Auckland
 DESCRIPTION:Visit website: https://pd.engineeringnz.org/w/ipenzc/courses/5482-pile-construction-and-verification
 END:VEVENT

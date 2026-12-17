@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:newcomers-volunteer-expo-2027-2027-03-14@nzproevents.co.nz
 SUMMARY:Newcomers Volunteer Expo 2027
 DTSTART;TZID=Pacific/Auckland:20270314T110000
-DTEND;TZID=Pacific/Auckland:20270314T010000
+DTEND;TZID=Pacific/Auckland:20270314T130000
 LOCATION:Christchurch
 DESCRIPTION:Visit website: https://volcan.org.nz/vc_event/newcomers-volunteer-expo-2027/
 END:VEVENT

@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:estate-planning-conference-2027-in-person-2027-07-29@nzproevents.co.nz
 SUMMARY:Estate Planning Conference 2027 (In Person)
 DTSTART;TZID=Pacific/Auckland:20270729T123000
-DTEND;TZID=Pacific/Auckland:20270729T050000
+DTEND;TZID=Pacific/Auckland:20270729T170000
 LOCATION:Auckland
 DESCRIPTION:Visit website: https://www.thelawassociation.nz/event/estate-planning-conference-2027-in-person/
 END:VEVENT

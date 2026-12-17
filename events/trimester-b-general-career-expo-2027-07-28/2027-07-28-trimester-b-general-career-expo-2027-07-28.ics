@@ -21,8 +21,8 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:trimester-b-general-career-expo-2027-07-28@nzproevents.co.nz
 SUMMARY:Trimester B (General Career Expo)
-DTSTART;VALUE=DATE:20270728
-DTEND;VALUE=DATE:20270729
+DTSTART;TZID=Pacific/Auckland:20270728T110000
+DTEND;TZID=Pacific/Auckland:20270728T140000
 LOCATION:The Pā\, Hamilton Campus
 DESCRIPTION:Visit website: https://www.waikato.ac.nz/industry-partners/employers/
 END:VEVENT

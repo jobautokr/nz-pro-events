@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:tuputoa-leadership-wananga-2027-2027-02-16@nzproevents.co.nz
 SUMMARY:TupuToa Leadership Wananga 2027
 DTSTART;TZID=Pacific/Auckland:20270216T090000
-DTEND;TZID=Pacific/Auckland:20270216T073000
+DTEND;TZID=Pacific/Auckland:20270216T193000
 LOCATION:Te Mahurehure Cultural Marae\, 73 Premier Avenue\, Point Chevalier\, Auckland 1022
 DESCRIPTION:Visit website: https://events.humanitix.com/tuputoa-leadership-wananga-2027
 END:VEVENT

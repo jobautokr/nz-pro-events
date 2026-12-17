@@ -21,8 +21,8 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:auckland-focus-on-management-sig-2027-february-session-2027-02-11@nzproevents.co.nz
 SUMMARY:Auckland Focus on Management SIG 2027 - February session
-DTSTART;TZID=Pacific/Auckland:20270211T040000
-DTEND;TZID=Pacific/Auckland:20270211T060000
+DTSTART;TZID=Pacific/Auckland:20270211T160000
+DTEND;TZID=Pacific/Auckland:20270211T180000
 LOCATION:Online via Live Webinar
 DESCRIPTION:Visit website: https://events.charteredaccountantsanz.com/event/3066890d-d98d-4b8d-af5c-fef9d9a66eef/
 END:VEVENT

@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:self-compassion-for-everyone-2027-02-19@nzproevents.co.nz
 SUMMARY:Self-Compassion for Everyone
 DTSTART;TZID=Pacific/Auckland:20270219T120000
-DTEND;TZID=Pacific/Auckland:20270219T010000
+DTEND;TZID=Pacific/Auckland:20270219T130000
 LOCATION:Online
 DESCRIPTION:Visit website: https://nzps.gecco.co.nz/g/event-manager/view/263
 END:VEVENT

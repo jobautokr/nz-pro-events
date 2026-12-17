@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:out-in-the-city-wellington-pride-festival-2027-03-14@nzproevents.co.nz
 SUMMARY:Out in the City — Wellington Pride Festival
 DTSTART;TZID=Pacific/Auckland:20270314T100000
-DTEND;TZID=Pacific/Auckland:20270314T040000
+DTEND;TZID=Pacific/Auckland:20270314T160000
 LOCATION:Odlins Plaza\, 97 Jervois Quay\, Wellington
 DESCRIPTION:Visit website: https://www.wellingtonpridefestival.com/events/out-in-the-city-2027
 END:VEVENT

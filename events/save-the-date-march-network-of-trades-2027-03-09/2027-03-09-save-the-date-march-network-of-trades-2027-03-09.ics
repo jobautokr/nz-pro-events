@@ -21,8 +21,8 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:save-the-date-march-network-of-trades-2027-03-09@nzproevents.co.nz
 SUMMARY:Save the Date - March Network of Trades
-DTSTART;TZID=Pacific/Auckland:20270309T051500
-DTEND;TZID=Pacific/Auckland:20270309T070000
+DTSTART;TZID=Pacific/Auckland:20270309T171500
+DTEND;TZID=Pacific/Auckland:20270309T190000
 LOCATION:New Plymouth
 DESCRIPTION:Visit website: https://www.taranakichamber.co.nz/events-training/events/
 END:VEVENT

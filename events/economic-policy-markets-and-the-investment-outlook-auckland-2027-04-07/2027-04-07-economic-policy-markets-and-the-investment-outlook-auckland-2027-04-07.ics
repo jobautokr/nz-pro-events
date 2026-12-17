@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:economic-policy-markets-and-the-investment-outlook-auckland-2027-04-07@nzproevents.co.nz
 SUMMARY:Economic Policy\, Markets and the Investment Outlook – Auckland
 DTSTART;TZID=Pacific/Auckland:20270407T120000
-DTEND;TZID=Pacific/Auckland:20270407T020000
+DTEND;TZID=Pacific/Auckland:20270407T140000
 LOCATION:Auckland
 DESCRIPTION:Visit website: https://www.infinz.com/tools/events/details.aspx?SECT=Events_Calendar&ID=26320
 END:VEVENT

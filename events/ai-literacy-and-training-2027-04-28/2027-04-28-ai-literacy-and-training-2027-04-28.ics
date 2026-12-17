@@ -21,8 +21,8 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:ai-literacy-and-training-2027-04-28@nzproevents.co.nz
 SUMMARY:AI Literacy and Training
-DTSTART;TZID=Pacific/Auckland:20270428T010000
-DTEND;TZID=Pacific/Auckland:20270428T020000
+DTSTART;TZID=Pacific/Auckland:20270428T130000
+DTEND;TZID=Pacific/Auckland:20270428T140000
 LOCATION:Online
 DESCRIPTION:Visit website: https://www.thelawassociation.nz/event/ai-literacy-and-training/
 END:VEVENT

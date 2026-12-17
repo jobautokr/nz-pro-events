@@ -21,8 +21,8 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:the-25th-infinz-awards-2027-05-13@nzproevents.co.nz
 SUMMARY:The 25th INFINZ Awards
-DTSTART;TZID=Pacific/Auckland:20270513T053000
-DTEND;TZID=Pacific/Auckland:20270513T110000
+DTSTART;TZID=Pacific/Auckland:20270513T173000
+DTEND;TZID=Pacific/Auckland:20270513T230000
 LOCATION:New Zealand International Convention Centre
 DESCRIPTION:Visit website: https://www.infinz.com/tools/events/details.aspx?SECT=Events_Calendar&ID=26078
 END:VEVENT

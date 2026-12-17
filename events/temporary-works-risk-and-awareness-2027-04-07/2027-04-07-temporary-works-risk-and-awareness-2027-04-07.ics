@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:temporary-works-risk-and-awareness-2027-04-07@nzproevents.co.nz
 SUMMARY:Temporary Works: Risk and Awareness
 DTSTART;TZID=Pacific/Auckland:20270407T090000
-DTEND;TZID=Pacific/Auckland:20270407T043000
+DTEND;TZID=Pacific/Auckland:20270407T163000
 LOCATION:Queenstown
 DESCRIPTION:Visit website: https://pd.engineeringnz.org/w/ipenzc/courses/4545-temporary-works-risk-and-awareness/9855
 END:VEVENT

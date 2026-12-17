@@ -21,8 +21,8 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:iod-book-club-bad-blood-2027-03-03@nzproevents.co.nz
 SUMMARY:IoD Book Club: Bad Blood
-DTSTART;TZID=Pacific/Auckland:20270303T040000
-DTEND;TZID=Pacific/Auckland:20270303T060000
+DTSTART;TZID=Pacific/Auckland:20270303T160000
+DTEND;TZID=Pacific/Auckland:20270303T180000
 LOCATION:Stride Boardroom\, Level 12\, 34 Shortland St
 DESCRIPTION:Visit website: https://www.iod.org.nz/all-events/auckland-branch-event/iod-book-club-bad-blood
 END:VEVENT

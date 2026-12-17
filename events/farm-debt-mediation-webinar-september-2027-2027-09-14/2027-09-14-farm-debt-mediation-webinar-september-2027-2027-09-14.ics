@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:farm-debt-mediation-webinar-september-2027-2027-09-14@nzproevents.co.nz
 SUMMARY:Farm Debt Mediation Webinar | September 2027
 DTSTART;TZID=Pacific/Auckland:20270914T123000
-DTEND;TZID=Pacific/Auckland:20270914T013000
+DTEND;TZID=Pacific/Auckland:20270914T133000
 LOCATION:Online
 DESCRIPTION:Visit website: https://www.aminz.org.nz/events/farm-debt-mediation-webinar-september-2027
 END:VEVENT

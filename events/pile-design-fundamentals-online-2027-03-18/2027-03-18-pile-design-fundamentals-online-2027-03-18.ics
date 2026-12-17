@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:pile-design-fundamentals-online-2027-03-18@nzproevents.co.nz
 SUMMARY:Pile design fundamentals - online
 DTSTART;TZID=Pacific/Auckland:20270318T090000
-DTEND;TZID=Pacific/Auckland:20270318T043000
+DTEND;TZID=Pacific/Auckland:20270318T163000
 LOCATION:Online
 DESCRIPTION:Visit website: https://pd.engineeringnz.org/w/ipenzc/courses/5479-pile-design-fundamentals-online/9831
 END:VEVENT

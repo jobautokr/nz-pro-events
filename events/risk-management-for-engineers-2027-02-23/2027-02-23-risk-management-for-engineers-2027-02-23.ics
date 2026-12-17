@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:risk-management-for-engineers-2027-02-23@nzproevents.co.nz
 SUMMARY:Risk management for engineers
 DTSTART;TZID=Pacific/Auckland:20270223T100000
-DTEND;TZID=Pacific/Auckland:20270223T023000
+DTEND;TZID=Pacific/Auckland:20270223T143000
 LOCATION:Online
 DESCRIPTION:Visit website: https://pd.engineeringnz.org/w/ipenzc/courses/4512-risk-management-for-engineers/9754
 END:VEVENT

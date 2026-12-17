@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:building-science-summit-nz-2027-wellington-2027-03-10@nzproevents.co.nz
 SUMMARY:Building Science Summit NZ 2027 - Wellington
 DTSTART;TZID=Pacific/Auckland:20270310T080000
-DTEND;TZID=Pacific/Auckland:20270310T050000
+DTEND;TZID=Pacific/Auckland:20270310T170000
 LOCATION:Museum of New Zealand Te Papa Tongarewa\, 55 Cable Street
 DESCRIPTION:Visit website: https://allevents.in/wellington/building-science-summit-nz-2027-wellington/100002005655558767
 END:VEVENT

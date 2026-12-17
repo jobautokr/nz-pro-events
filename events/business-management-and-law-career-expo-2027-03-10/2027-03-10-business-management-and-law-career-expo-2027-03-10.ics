@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:business-management-and-law-career-expo-2027-03-10@nzproevents.co.nz
 SUMMARY:Business\, Management and Law Career Expo
 DTSTART;TZID=Pacific/Auckland:20270310T110000
-DTEND;TZID=Pacific/Auckland:20270310T020000
+DTEND;TZID=Pacific/Auckland:20270310T140000
 LOCATION:The Pā\, Hamilton Campus\, University of Waikato
 DESCRIPTION:Visit website: https://www.waikato.ac.nz/industry-partners/employers/
 END:VEVENT

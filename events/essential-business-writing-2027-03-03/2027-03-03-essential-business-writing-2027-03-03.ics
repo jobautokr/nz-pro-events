@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:essential-business-writing-2027-03-03@nzproevents.co.nz
 SUMMARY:Essential business writing
 DTSTART;TZID=Pacific/Auckland:20270303T090000
-DTEND;TZID=Pacific/Auckland:20270303T043000
+DTEND;TZID=Pacific/Auckland:20270303T163000
 LOCATION:Online
 DESCRIPTION:Visit website: https://pd.engineeringnz.org/w/ipenzc/courses/5540-essential-business-writing/9921
 END:VEVENT

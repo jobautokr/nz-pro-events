@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:investigations-in-the-workplace-2027-05-26@nzproevents.co.nz
 SUMMARY:Investigations in the Workplace
 DTSTART;TZID=Pacific/Auckland:20270526T090000
-DTEND;TZID=Pacific/Auckland:20270526T050000
+DTEND;TZID=Pacific/Auckland:20270526T170000
 LOCATION:Wellington
 DESCRIPTION:Visit website: https://www.hrnz.org.nz/whats-on/event/s/investigations-in-the-workplace2408680215
 END:VEVENT

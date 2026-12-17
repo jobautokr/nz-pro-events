@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:temporary-works-risk-and-awareness-2027-02-24@nzproevents.co.nz
 SUMMARY:Temporary Works: Risk and Awareness
 DTSTART;TZID=Pacific/Auckland:20270224T090000
-DTEND;TZID=Pacific/Auckland:20270224T043000
+DTEND;TZID=Pacific/Auckland:20270224T163000
 LOCATION:Harrison Grierson Auckland\, Level 4\, 96 St Georges Bay Road
 DESCRIPTION:Visit website: https://pd.engineeringnz.org/w/ipenzc/courses/4545-temporary-works-risk-and-awareness
 END:VEVENT

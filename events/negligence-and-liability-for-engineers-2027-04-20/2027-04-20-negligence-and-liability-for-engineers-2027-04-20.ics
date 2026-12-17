@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:negligence-and-liability-for-engineers-2027-04-20@nzproevents.co.nz
 SUMMARY:Negligence and Liability for Engineers
 DTSTART;TZID=Pacific/Auckland:20270420T090000
-DTEND;TZID=Pacific/Auckland:20270420T043000
+DTEND;TZID=Pacific/Auckland:20270420T163000
 LOCATION:Christchurch
 DESCRIPTION:Visit website: https://pd.engineeringnz.org/w/ipenzc/courses/4837-negligence-and-liability-for-engineers/9879
 END:VEVENT

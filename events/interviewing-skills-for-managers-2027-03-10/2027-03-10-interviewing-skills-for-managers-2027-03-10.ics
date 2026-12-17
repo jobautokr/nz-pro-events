@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:interviewing-skills-for-managers-2027-03-10@nzproevents.co.nz
 SUMMARY:Interviewing skills for managers
 DTSTART;TZID=Pacific/Auckland:20270310T090000
-DTEND;TZID=Pacific/Auckland:20270310T030000
+DTEND;TZID=Pacific/Auckland:20270310T150000
 LOCATION:Online
 DESCRIPTION:Visit website: https://pd.engineeringnz.org/w/ipenzc/courses/5545-interviewing-skills-for-managers/9926
 END:VEVENT

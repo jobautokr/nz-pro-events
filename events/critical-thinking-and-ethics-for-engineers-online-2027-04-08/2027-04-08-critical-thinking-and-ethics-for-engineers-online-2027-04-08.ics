@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:critical-thinking-and-ethics-for-engineers-online-2027-04-08@nzproevents.co.nz
 SUMMARY:Critical thinking and ethics for engineers (online)
 DTSTART;TZID=Pacific/Auckland:20270408T090000
-DTEND;TZID=Pacific/Auckland:20270408T043000
+DTEND;TZID=Pacific/Auckland:20270408T163000
 LOCATION:Online
 DESCRIPTION:Visit website: https://pd.engineeringnz.org/w/ipenzc/courses/5166-critical-thinking-and-ethics-for-engineers-online
 END:VEVENT

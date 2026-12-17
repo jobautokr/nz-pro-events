@@ -21,8 +21,8 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:buying-a-home-2027-05-04@nzproevents.co.nz
 SUMMARY:Buying a home
-DTSTART;TZID=Pacific/Auckland:20270504T120000
-DTEND;TZID=Pacific/Auckland:20270504T124500
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
 LOCATION:Online
 DESCRIPTION:Visit website: https://www.anz.co.nz/personal/home-loans-mortgages/calculators-tools/property-unlocked-webinars/
 END:VEVENT

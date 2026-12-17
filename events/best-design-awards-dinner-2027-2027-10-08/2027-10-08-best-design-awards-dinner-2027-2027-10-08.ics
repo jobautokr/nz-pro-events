@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:best-design-awards-dinner-2027-2027-10-08@nzproevents.co.nz
 SUMMARY:Best Design Awards Dinner 2027
 DTSTART;TZID=Pacific/Auckland:20271008T183000
-DTEND;TZID=Pacific/Auckland:20271008T003000
+DTEND;TZID=Pacific/Auckland:20271009T003000
 LOCATION:Viaduct Events Centre
 DESCRIPTION:Visit website: https://bestawards.co.nz/about/#blackpin
 END:VEVENT

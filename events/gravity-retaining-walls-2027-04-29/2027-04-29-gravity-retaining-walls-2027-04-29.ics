@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:gravity-retaining-walls-2027-04-29@nzproevents.co.nz
 SUMMARY:Gravity Retaining Walls
 DTSTART;TZID=Pacific/Auckland:20270429T090000
-DTEND;TZID=Pacific/Auckland:20270429T043000
+DTEND;TZID=Pacific/Auckland:20270429T163000
 LOCATION:Auckland
 DESCRIPTION:Visit website: https://pd.engineeringnz.org/w/ipenzc/courses/2079-gravity-retaining-walls
 END:VEVENT

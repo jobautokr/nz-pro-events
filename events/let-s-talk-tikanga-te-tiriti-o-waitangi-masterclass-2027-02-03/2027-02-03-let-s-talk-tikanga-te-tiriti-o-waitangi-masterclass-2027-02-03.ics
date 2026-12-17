@@ -21,8 +21,8 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:let-s-talk-tikanga-te-tiriti-o-waitangi-masterclass-2027-02-03@nzproevents.co.nz
 SUMMARY:Let's Talk Tikanga — Te Tiriti o Waitangi Masterclass
-DTSTART;TZID=Pacific/Auckland:20270203T010000
-DTEND;TZID=Pacific/Auckland:20270203T053000
+DTSTART;TZID=Pacific/Auckland:20270203T130000
+DTEND;TZID=Pacific/Auckland:20270203T173000
 LOCATION:Online
 DESCRIPTION:Visit website: https://www.reokorero.com/reokoreoforbusiness
 END:VEVENT

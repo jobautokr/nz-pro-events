@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:core-advanced-2027-05-01@nzproevents.co.nz
 SUMMARY:CORE Advanced
 DTSTART;TZID=Pacific/Auckland:20270501T083000
-DTEND;TZID=Pacific/Auckland:20270501T050000
+DTEND;TZID=Pacific/Auckland:20270501T170000
 LOCATION:The Victoria Hotel Dunedin\, 137 Saint Andrew Street\, Central Dunedin
 DESCRIPTION:Visit website: https://www.nzda.org.nz/education/courses-events/core-advanced-236
 END:VEVENT

@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:emerging-marketer-accelerator-2027-2027-03-04@nzproevents.co.nz
 SUMMARY:Emerging Marketer Accelerator 2027
 DTSTART;TZID=Pacific/Auckland:20270304T083000
-DTEND;TZID=Pacific/Auckland:20270304T050000
+DTEND;TZID=Pacific/Auckland:20270304T170000
 LOCATION:Marketing Association\, 69 St Georges Bay Road\, Parnell\, Auckland
 DESCRIPTION:Visit website: https://marketing.org.nz/emerging-marketer-accelerator
 END:VEVENT

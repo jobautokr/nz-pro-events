@@ -21,8 +21,8 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:trusts-conference-2027-2027-06-01@nzproevents.co.nz
 SUMMARY:Trusts Conference 2027
-DTSTART;TZID=Pacific/Auckland:20270601T090000
-DTEND;TZID=Pacific/Auckland:20270602T170000
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270603
 LOCATION:Museum of New Zealand Te Papa Tongarewa
 DESCRIPTION:Visit website: https://www.lawyerseducation.co.nz/shop/Conferences2027/27TCF.html
 END:VEVENT

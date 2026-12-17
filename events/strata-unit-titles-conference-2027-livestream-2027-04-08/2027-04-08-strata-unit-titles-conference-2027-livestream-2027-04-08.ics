@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:strata-unit-titles-conference-2027-livestream-2027-04-08@nzproevents.co.nz
 SUMMARY:Strata Unit Titles Conference 2027 (Livestream)
 DTSTART;TZID=Pacific/Auckland:20270408T123000
-DTEND;TZID=Pacific/Auckland:20270408T050000
+DTEND;TZID=Pacific/Auckland:20270408T170000
 LOCATION:Online
 DESCRIPTION:Visit website: https://www.thelawassociation.nz/events/list/page/2/
 END:VEVENT

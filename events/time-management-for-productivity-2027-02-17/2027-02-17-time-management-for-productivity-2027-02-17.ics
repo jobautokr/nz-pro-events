@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:time-management-for-productivity-2027-02-17@nzproevents.co.nz
 SUMMARY:Time management for productivity
 DTSTART;TZID=Pacific/Auckland:20270217T090000
-DTEND;TZID=Pacific/Auckland:20270217T033000
+DTEND;TZID=Pacific/Auckland:20270217T153000
 LOCATION:Online
 DESCRIPTION:Visit website: https://pd.engineeringnz.org/w/ipenzc/courses/5538-time-management-for-productivity/9919
 END:VEVENT

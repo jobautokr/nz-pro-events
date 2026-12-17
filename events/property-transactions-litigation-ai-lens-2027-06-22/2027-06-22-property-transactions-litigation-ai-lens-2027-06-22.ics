@@ -21,8 +21,8 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:property-transactions-litigation-ai-lens-2027-06-22@nzproevents.co.nz
 SUMMARY:Property Transactions – Litigation & AI Lens
-DTSTART;TZID=Pacific/Auckland:20270622T010000
-DTEND;TZID=Pacific/Auckland:20270622T023000
+DTSTART;TZID=Pacific/Auckland:20270622T130000
+DTEND;TZID=Pacific/Auckland:20270622T143000
 LOCATION:Online
 DESCRIPTION:Visit website: https://www.thelawassociation.nz/event/property-transactions-litigation-ai-lens/
 END:VEVENT

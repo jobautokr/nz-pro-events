@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:waitangi-waititi-2027-2027-02-06@nzproevents.co.nz
 SUMMARY:Waitangi @ Waititi 2027
 DTSTART;TZID=Pacific/Auckland:20270206T100000
-DTEND;TZID=Pacific/Auckland:20270206T040000
+DTEND;TZID=Pacific/Auckland:20270206T160000
 LOCATION:Parrs Park\, West Auckland
 DESCRIPTION:Visit website: https://www.waipareira.com/news-events/waitangi-waititi-2027
 END:VEVENT

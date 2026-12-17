@@ -21,8 +21,8 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:pepper-construction-network-of-trades-2027-02-09@nzproevents.co.nz
 SUMMARY:Pepper Construction Network of Trades
-DTSTART;TZID=Pacific/Auckland:20270209T051500
-DTEND;TZID=Pacific/Auckland:20270209T070000
+DTSTART;TZID=Pacific/Auckland:20270209T171500
+DTEND;TZID=Pacific/Auckland:20270209T190000
 LOCATION:New Plymouth
 DESCRIPTION:Visit website: https://www.taranakichamber.co.nz/events-training/events/
 END:VEVENT

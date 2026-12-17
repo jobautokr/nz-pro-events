@@ -21,8 +21,8 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:deloitte-dunedin-panel-presentation-and-site-visit-2027-03-02@nzproevents.co.nz
 SUMMARY:Deloitte Dunedin - Panel Presentation and Site Visit
-DTSTART;TZID=Pacific/Auckland:20270302T053000
-DTEND;TZID=Pacific/Auckland:20270302T070000
+DTSTART;TZID=Pacific/Auckland:20270302T173000
+DTEND;TZID=Pacific/Auckland:20270302T190000
 LOCATION:Level 13\, Otago House\, 481 Moray Place
 DESCRIPTION:Visit website: https://www.otago.ac.nz/careers/events-workshops
 END:VEVENT

@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:the-quiet-chaos-club-2027-02-13@nzproevents.co.nz
 SUMMARY:The Quiet Chaos Club
 DTSTART;TZID=Pacific/Auckland:20270213T113000
-DTEND;TZID=Pacific/Auckland:20270213T013000
+DTEND;TZID=Pacific/Auckland:20270213T133000
 LOCATION:Te Atatū Peninsula Community Hub\, 595 Te Atatū Road
 DESCRIPTION:Visit website: https://gayexpress.co.nz/listing/the-quiet-chaos-club/
 END:VEVENT

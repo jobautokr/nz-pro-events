@@ -21,8 +21,8 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:warranties-in-agreement-for-sale-purchase-2027-04-14@nzproevents.co.nz
 SUMMARY:Warranties in Agreement for Sale & Purchase
-DTSTART;TZID=Pacific/Auckland:20270414T010000
-DTEND;TZID=Pacific/Auckland:20270414T023000
+DTSTART;TZID=Pacific/Auckland:20270414T130000
+DTEND;TZID=Pacific/Auckland:20270414T143000
 LOCATION:Online
 DESCRIPTION:Visit website: https://www.thelawassociation.nz/event/warranties-in-agreement-for-sale-purchase/
 END:VEVENT

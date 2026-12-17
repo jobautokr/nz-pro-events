@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:finite-element-analysis-fea-2027-02-25@nzproevents.co.nz
 SUMMARY:Finite Element Analysis (FEA)
 DTSTART;TZID=Pacific/Auckland:20270225T090000
-DTEND;TZID=Pacific/Auckland:20270225T050000
+DTEND;TZID=Pacific/Auckland:20270225T170000
 LOCATION:Online
 DESCRIPTION:Visit website: https://pd.engineeringnz.org/w/ipenzc/courses/5150-finite-element-analysis-fea/9613
 END:VEVENT

@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:the-supervision-of-psychology-trainees-and-interns-2027-02-15@nzproevents.co.nz
 SUMMARY:The supervision of psychology trainees and interns
 DTSTART;TZID=Pacific/Auckland:20270215T090000
-DTEND;TZID=Pacific/Auckland:20270215T010000
+DTEND;TZID=Pacific/Auckland:20270215T130000
 LOCATION:Online
 DESCRIPTION:Visit website: https://nzps.gecco.co.nz/g/event-manager/view/271
 END:VEVENT

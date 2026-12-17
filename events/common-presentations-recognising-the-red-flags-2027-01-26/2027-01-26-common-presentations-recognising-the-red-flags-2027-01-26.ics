@@ -21,8 +21,8 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:common-presentations-recognising-the-red-flags-2027-01-26@nzproevents.co.nz
 SUMMARY:Common Presentations: Recognising the Red Flags
-DTSTART;TZID=Pacific/Auckland:20270126T070000
-DTEND;TZID=Pacific/Auckland:20270126T080000
+DTSTART;TZID=Pacific/Auckland:20270126T190000
+DTEND;TZID=Pacific/Auckland:20270126T200000
 LOCATION:Online
 DESCRIPTION:Visit website: https://www.rnzcgp.org.nz/events/event/common-presentations-recognising-the-red-flags-cme1301035
 END:VEVENT

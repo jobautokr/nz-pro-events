@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:aurora-climate-tech-summit-2027-2027-03-02@nzproevents.co.nz
 SUMMARY:Aurora Climate Tech Summit 2027
 DTSTART;TZID=Pacific/Auckland:20270302T091500
-DTEND;TZID=Pacific/Auckland:20270302T063000
+DTEND;TZID=Pacific/Auckland:20270302T183000
 LOCATION:Shed 6\, Wellington
 DESCRIPTION:Visit website: https://events.creativehq.co.nz/AuroraClimateTechSummit2027#/
 END:VEVENT

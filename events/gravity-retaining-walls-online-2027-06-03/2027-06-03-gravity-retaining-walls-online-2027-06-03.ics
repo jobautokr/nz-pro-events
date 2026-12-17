@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:gravity-retaining-walls-online-2027-06-03@nzproevents.co.nz
 SUMMARY:Gravity Retaining Walls - Online
 DTSTART;TZID=Pacific/Auckland:20270603T090000
-DTEND;TZID=Pacific/Auckland:20270603T043000
+DTEND;TZID=Pacific/Auckland:20270603T163000
 LOCATION:Online
 DESCRIPTION:Visit website: https://pd.engineeringnz.org/w/ipenzc/courses/4606-gravity-retaining-walls-online/9822
 END:VEVENT

@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:managing-conflict-bullying-harassment-2027-03-17@nzproevents.co.nz
 SUMMARY:Managing conflict\, bullying & harassment
 DTSTART;TZID=Pacific/Auckland:20270317T090000
-DTEND;TZID=Pacific/Auckland:20270317T033000
+DTEND;TZID=Pacific/Auckland:20270317T153000
 LOCATION:Online
 DESCRIPTION:Visit website: https://pd.engineeringnz.org/w/ipenzc/courses/5541-managing-conflict-bullying-harassment/9922
 END:VEVENT

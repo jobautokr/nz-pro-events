@@ -21,8 +21,8 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:volunteer-welcome-session-2-urban-ark-2027-02-11@nzproevents.co.nz
 SUMMARY:Volunteer Welcome Session 2 — Urban Ark
-DTSTART;TZID=Pacific/Auckland:20270211T070000
-DTEND;TZID=Pacific/Auckland:20270211T090000
+DTSTART;TZID=Pacific/Auckland:20270211T190000
+DTEND;TZID=Pacific/Auckland:20270211T210000
 LOCATION:Waiorea Community Recycling Centre\, 990 Great North Road\, Western Springs
 DESCRIPTION:Visit website: https://events.humanitix.com/volunteer-welcome-session-2
 END:VEVENT

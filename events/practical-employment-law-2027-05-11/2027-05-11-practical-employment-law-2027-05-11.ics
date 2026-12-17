@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:practical-employment-law-2027-05-11@nzproevents.co.nz
 SUMMARY:Practical Employment Law
 DTSTART;TZID=Pacific/Auckland:20270511T083000
-DTEND;TZID=Pacific/Auckland:20270511T050000
+DTEND;TZID=Pacific/Auckland:20270511T170000
 LOCATION:Christchurch
 DESCRIPTION:Visit website: https://www.hrnz.org.nz/
 END:VEVENT

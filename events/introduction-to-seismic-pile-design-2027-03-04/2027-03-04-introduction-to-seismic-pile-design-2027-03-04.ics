@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:introduction-to-seismic-pile-design-2027-03-04@nzproevents.co.nz
 SUMMARY:Introduction to seismic pile design
 DTSTART;TZID=Pacific/Auckland:20270304T090000
-DTEND;TZID=Pacific/Auckland:20270304T043000
+DTEND;TZID=Pacific/Auckland:20270304T163000
 LOCATION:Auckland
 DESCRIPTION:Visit website: https://pd.engineeringnz.org/w/ipenzc/courses/5480-introduction-to-seismic-pile-design/9832
 END:VEVENT

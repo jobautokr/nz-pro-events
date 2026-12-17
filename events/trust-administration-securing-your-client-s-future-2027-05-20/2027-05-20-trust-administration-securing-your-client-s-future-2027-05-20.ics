@@ -21,8 +21,8 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:trust-administration-securing-your-client-s-future-2027-05-20@nzproevents.co.nz
 SUMMARY:Trust Administration – Securing your Client's Future
-DTSTART;TZID=Pacific/Auckland:20270520T010000
-DTEND;TZID=Pacific/Auckland:20270520T020000
+DTSTART;TZID=Pacific/Auckland:20270520T130000
+DTEND;TZID=Pacific/Auckland:20270520T140000
 LOCATION:Online
 DESCRIPTION:Visit website: https://www.thelawassociation.nz/event/trust-administration-securing-your-clients-future/
 END:VEVENT

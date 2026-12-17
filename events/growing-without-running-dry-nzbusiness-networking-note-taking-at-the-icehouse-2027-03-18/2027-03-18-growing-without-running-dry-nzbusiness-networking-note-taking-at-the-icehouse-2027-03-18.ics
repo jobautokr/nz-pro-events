@@ -21,8 +21,8 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:growing-without-running-dry-nzbusiness-networking-note-taking-at-the-icehouse-2027-03-18@nzproevents.co.nz
 SUMMARY:Growing without running dry (NZBusiness Networking & Note-Taking at The Icehouse)
-DTSTART;TZID=Pacific/Auckland:20270318T050000
-DTEND;TZID=Pacific/Auckland:20270318T070000
+DTSTART;TZID=Pacific/Auckland:20270318T170000
+DTEND;TZID=Pacific/Auckland:20270318T190000
 LOCATION:The Icehouse\, Textile Centre\, Level 4\, 117 Saint Georges Bay Road\, Auckland 1052
 DESCRIPTION:Visit website: https://nzbusiness.co.nz/event/growing-without-running-dry
 END:VEVENT

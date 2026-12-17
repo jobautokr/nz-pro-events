@@ -21,8 +21,8 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:how-much-longer-2027-03-04@nzproevents.co.nz
 SUMMARY:How Much Longer?
-DTSTART;TZID=Pacific/Auckland:20270304T023000
-DTEND;TZID=Pacific/Auckland:20270304T033000
+DTSTART;TZID=Pacific/Auckland:20270304T143000
+DTEND;TZID=Pacific/Auckland:20270304T153000
 LOCATION:Online
 DESCRIPTION:Visit website: https://events.charteredaccountantsanz.com/event/3fed14e9-5471-4e53-b210-24dedeb99b8f/
 END:VEVENT

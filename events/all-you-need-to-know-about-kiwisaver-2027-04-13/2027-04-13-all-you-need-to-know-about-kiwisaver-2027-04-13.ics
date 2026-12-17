@@ -21,8 +21,8 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:all-you-need-to-know-about-kiwisaver-2027-04-13@nzproevents.co.nz
 SUMMARY:All you need to know about KiwiSaver
-DTSTART;TZID=Pacific/Auckland:20270413T120000
-DTEND;TZID=Pacific/Auckland:20270413T124500
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270414
 LOCATION:Online
 DESCRIPTION:Visit website: https://www.anz.co.nz/personal/home-loans-mortgages/calculators-tools/property-unlocked-webinars/
 END:VEVENT

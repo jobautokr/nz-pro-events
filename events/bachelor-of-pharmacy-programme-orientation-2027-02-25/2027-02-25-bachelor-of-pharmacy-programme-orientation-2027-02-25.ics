@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:bachelor-of-pharmacy-programme-orientation-2027-02-25@nzproevents.co.nz
 SUMMARY:Bachelor of Pharmacy Programme Orientation
 DTSTART;TZID=Pacific/Auckland:20270225T083000
-DTEND;TZID=Pacific/Auckland:20270225T023000
+DTEND;TZID=Pacific/Auckland:20270225T143000
 LOCATION:501-B09 Robb Lecture Theatre\, Grafton Campus
 DESCRIPTION:Visit website: https://www.auckland.ac.nz/en/study/applications-and-admissions/enrolment/choosing-your-courses/enrolling-in-clinical-programmes/enrolling-in-the-bachelor-of-pharmacy-2027.html
 END:VEVENT

@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:2027-business-law-careers-expo-2027-03-03@nzproevents.co.nz
 SUMMARY:2027 Business & Law Careers Expo
 DTSTART;TZID=Pacific/Auckland:20270303T110000
-DTEND;TZID=Pacific/Auckland:20270303T020000
+DTEND;TZID=Pacific/Auckland:20270303T140000
 LOCATION:Information Services Building\, The Link\, University of Otago
 DESCRIPTION:Visit website: https://www.otago.ac.nz/careers/events-workshops
 END:VEVENT

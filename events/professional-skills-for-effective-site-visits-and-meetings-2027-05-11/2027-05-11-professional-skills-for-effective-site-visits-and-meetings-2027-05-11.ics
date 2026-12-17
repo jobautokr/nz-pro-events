@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:professional-skills-for-effective-site-visits-and-meetings-2027-05-11@nzproevents.co.nz
 SUMMARY:Professional skills for effective site visits and meetings
 DTSTART;TZID=Pacific/Auckland:20270511T090000
-DTEND;TZID=Pacific/Auckland:20270511T043000
+DTEND;TZID=Pacific/Auckland:20270511T163000
 LOCATION:Auckland
 DESCRIPTION:Visit website: https://pd.engineeringnz.org/w/ipenzc/courses/4834-professional-skills-for-effective-site-visits-and-meetings
 END:VEVENT

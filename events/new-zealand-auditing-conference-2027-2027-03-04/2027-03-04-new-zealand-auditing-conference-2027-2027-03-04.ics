@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:new-zealand-auditing-conference-2027-2027-03-04@nzproevents.co.nz
 SUMMARY:New Zealand Auditing Conference 2027
 DTSTART;TZID=Pacific/Auckland:20270304T090000
-DTEND;TZID=Pacific/Auckland:20270304T060000
+DTEND;TZID=Pacific/Auckland:20270304T180000
 LOCATION:Naumi Hotel Auckland Airport\, 153 Kirkbride Road\, Māngere
 DESCRIPTION:Visit website: https://www.auditassistant.com/audit-assistant-conference
 END:VEVENT

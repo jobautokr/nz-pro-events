@@ -21,8 +21,8 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:techtuesday-february-27-2027-02-02@nzproevents.co.nz
 SUMMARY:TechTuesday - February '27
-DTSTART;TZID=Pacific/Auckland:20270202T050000
-DTEND;TZID=Pacific/Auckland:20270202T073000
+DTSTART;TZID=Pacific/Auckland:20270202T170000
+DTEND;TZID=Pacific/Auckland:20270202T193000
 LOCATION:Christchurch
 DESCRIPTION:Visit website: https://www.startupjobs.nz/events/6976-techtuesday-february-27
 END:VEVENT

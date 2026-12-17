@@ -21,8 +21,8 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:govett-quilliam-business-connections-2027-03-02@nzproevents.co.nz
 SUMMARY:Govett Quilliam Business Connections
-DTSTART;TZID=Pacific/Auckland:20270302T051500
-DTEND;TZID=Pacific/Auckland:20270302T070000
+DTSTART;TZID=Pacific/Auckland:20270302T171500
+DTEND;TZID=Pacific/Auckland:20270302T190000
 LOCATION:New Plymouth
 DESCRIPTION:Visit website: https://www.taranakichamber.co.nz/events-training/events/
 END:VEVENT

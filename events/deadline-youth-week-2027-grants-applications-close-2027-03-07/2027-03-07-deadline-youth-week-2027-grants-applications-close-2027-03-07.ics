@@ -21,8 +21,8 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:deadline-youth-week-2027-grants-applications-close-2027-03-07@nzproevents.co.nz
 SUMMARY:[Deadline] Youth Week 2027 Grants applications close
-DTSTART;TZID=Pacific/Auckland:20270307T050000
-DTEND;TZID=Pacific/Auckland:20270307T060000
+DTSTART;TZID=Pacific/Auckland:20270307T170000
+DTEND;TZID=Pacific/Auckland:20270307T180000
 LOCATION:Online
 DESCRIPTION:Visit website: https://www.arataiohi.org.nz/youth-week/grants end time not listed
 END:VEVENT

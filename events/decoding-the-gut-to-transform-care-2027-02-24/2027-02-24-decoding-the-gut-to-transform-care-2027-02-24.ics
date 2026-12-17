@@ -21,8 +21,8 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:decoding-the-gut-to-transform-care-2027-02-24@nzproevents.co.nz
 SUMMARY:Decoding The Gut to Transform Care
-DTSTART;TZID=Pacific/Auckland:20270224T053000
-DTEND;TZID=Pacific/Auckland:20270224T083000
+DTSTART;TZID=Pacific/Auckland:20270224T173000
+DTEND;TZID=Pacific/Auckland:20270224T203000
 LOCATION:Rydges Latimer Hotel\, 30 Latimer Square
 DESCRIPTION:Visit website: https://www.rnzcgp.org.nz/events/event/decoding-the-gut-to-transform-care-240227
 END:VEVENT

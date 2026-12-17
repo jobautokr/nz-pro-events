@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:embedded-retaining-walls-2027-06-16@nzproevents.co.nz
 SUMMARY:Embedded Retaining Walls
 DTSTART;TZID=Pacific/Auckland:20270616T090000
-DTEND;TZID=Pacific/Auckland:20270616T043000
+DTEND;TZID=Pacific/Auckland:20270616T163000
 LOCATION:Jacobs - Auckland\, 12-16 Nicholls Lane\, Parnell
 DESCRIPTION:Visit website: https://pd.engineeringnz.org/w/ipenzc/courses/2080-embedded-retaining-walls/9881
 END:VEVENT

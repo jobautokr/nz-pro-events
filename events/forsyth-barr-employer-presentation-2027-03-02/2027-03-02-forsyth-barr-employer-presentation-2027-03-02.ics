@@ -21,8 +21,8 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:forsyth-barr-employer-presentation-2027-03-02@nzproevents.co.nz
 SUMMARY:Forsyth Barr Employer Presentation
-DTSTART;TZID=Pacific/Auckland:20270302T030000
-DTEND;TZID=Pacific/Auckland:20270302T050000
+DTSTART;TZID=Pacific/Auckland:20270302T150000
+DTEND;TZID=Pacific/Auckland:20270302T170000
 LOCATION:Terrace Lounge\, Union Building\, University of Otago
 DESCRIPTION:Visit website: https://www.otago.ac.nz/careers/events-workshops
 END:VEVENT

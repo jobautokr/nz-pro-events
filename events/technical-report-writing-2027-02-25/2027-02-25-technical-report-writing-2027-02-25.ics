@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:technical-report-writing-2027-02-25@nzproevents.co.nz
 SUMMARY:Technical report writing
 DTSTART;TZID=Pacific/Auckland:20270225T090000
-DTEND;TZID=Pacific/Auckland:20270225T033000
+DTEND;TZID=Pacific/Auckland:20270225T153000
 LOCATION:Online
 DESCRIPTION:Visit website: https://pd.engineeringnz.org/w/ipenzc/courses/5539-technical-report-writing/9920
 END:VEVENT

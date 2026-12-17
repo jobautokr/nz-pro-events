@@ -21,8 +21,8 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:iod-after-5-connect-hawkes-bay-2027-02-17@nzproevents.co.nz
 SUMMARY:IoD After 5 Connect - Hawkes Bay
-DTSTART;TZID=Pacific/Auckland:20270217T053000
-DTEND;TZID=Pacific/Auckland:20270217T063000
+DTSTART;TZID=Pacific/Auckland:20270217T173000
+DTEND;TZID=Pacific/Auckland:20270217T183000
 LOCATION:Brave Brewery\, 205 Queen Street East
 DESCRIPTION:Visit website: https://www.iod.org.nz/all-events/wellington-branch-event/iod-connect-hawkes-bay
 END:VEVENT

@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:taiopenga-rapuara-careers-fair-business-careers-fair-2027-2027-03-04@nzproevents.co.nz
 SUMMARY:Taiopenga Rapuara | Careers Fair - Business Careers Fair 2027
 DTSTART;TZID=Pacific/Auckland:20270304T103000
-DTEND;TZID=Pacific/Auckland:20270304T020000
+DTEND;TZID=Pacific/Auckland:20270304T140000
 LOCATION:Rātā building\, Ilam campus\, University of Canterbury
 DESCRIPTION:Visit website: https://www.canterbury.ac.nz/life/jobs-and-careers/information-for-employers/career-fairs-and-expos
 END:VEVENT

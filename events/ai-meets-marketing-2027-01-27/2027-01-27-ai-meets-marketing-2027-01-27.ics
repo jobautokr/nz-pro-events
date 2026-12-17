@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:ai-meets-marketing-2027-01-27@nzproevents.co.nz
 SUMMARY:AI Meets Marketing
 DTSTART;TZID=Pacific/Auckland:20270127T090000
-DTEND;TZID=Pacific/Auckland:20270127T040000
+DTEND;TZID=Pacific/Auckland:20270127T160000
 LOCATION:Marketing Association\, 69 St Georges Bay Road\, Parnell
 DESCRIPTION:Visit website: https://marketing.org.nz/ai-marketing/traininghub?id=65959731506
 END:VEVENT

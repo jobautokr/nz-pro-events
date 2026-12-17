@@ -21,8 +21,8 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:save-the-date-june-network-of-trades-2027-06-08@nzproevents.co.nz
 SUMMARY:Save the Date - June Network of Trades
-DTSTART;TZID=Pacific/Auckland:20270608T051500
-DTEND;TZID=Pacific/Auckland:20270608T070000
+DTSTART;TZID=Pacific/Auckland:20270608T171500
+DTEND;TZID=Pacific/Auckland:20270608T190000
 LOCATION:New Plymouth
 DESCRIPTION:Visit website: https://www.taranakichamber.co.nz/events-training/events/
 END:VEVENT

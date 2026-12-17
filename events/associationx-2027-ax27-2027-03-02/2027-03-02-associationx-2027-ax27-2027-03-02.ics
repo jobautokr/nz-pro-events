@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:associationx-2027-ax27-2027-03-02@nzproevents.co.nz
 SUMMARY:associationX 2027 (ax27)
 DTSTART;TZID=Pacific/Auckland:20270302T093000
-DTEND;TZID=Pacific/Auckland:20270302T043000
+DTEND;TZID=Pacific/Auckland:20270302T163000
 LOCATION:Tākina Wellington Convention & Exhibition Centre
 DESCRIPTION:Visit website: https://nzsae.org.nz/ax
 END:VEVENT

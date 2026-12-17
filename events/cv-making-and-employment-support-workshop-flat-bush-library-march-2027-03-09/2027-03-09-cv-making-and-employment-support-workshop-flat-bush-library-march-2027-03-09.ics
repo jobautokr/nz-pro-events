@@ -21,8 +21,8 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:cv-making-and-employment-support-workshop-flat-bush-library-march-2027-03-09@nzproevents.co.nz
 SUMMARY:CV Making and Employment Support Workshop — Flat Bush Library (March)
-DTSTART;TZID=Pacific/Auckland:20270309T013000
-DTEND;TZID=Pacific/Auckland:20270309T023000
+DTSTART;TZID=Pacific/Auckland:20270309T133000
+DTEND;TZID=Pacific/Auckland:20270309T143000
 LOCATION:Flat Bush Library\, 5 William Ralph Road\, Flat Bush
 DESCRIPTION:Visit website: https://ourauckland.aucklandcouncil.govt.nz/events/2026/09/cv-making-and-employment-support-workshop/
 END:VEVENT

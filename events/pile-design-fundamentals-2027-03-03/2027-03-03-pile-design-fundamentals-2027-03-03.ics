@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:pile-design-fundamentals-2027-03-03@nzproevents.co.nz
 SUMMARY:Pile design fundamentals
 DTSTART;TZID=Pacific/Auckland:20270303T090000
-DTEND;TZID=Pacific/Auckland:20270303T043000
+DTEND;TZID=Pacific/Auckland:20270303T163000
 LOCATION:Beca - Auckland\, 124 Halsey Street\, Wynyard Quarter
 DESCRIPTION:Visit website: https://pd.engineeringnz.org/w/ipenzc/courses/5477-pile-design-fundamentals/9829
 END:VEVENT

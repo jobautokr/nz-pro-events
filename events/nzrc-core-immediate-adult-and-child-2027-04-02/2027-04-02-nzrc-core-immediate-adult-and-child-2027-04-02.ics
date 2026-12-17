@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:nzrc-core-immediate-adult-and-child-2027-04-02@nzproevents.co.nz
 SUMMARY:NZRC CORE Immediate Adult and Child
 DTSTART;TZID=Pacific/Auckland:20270402T083000
-DTEND;TZID=Pacific/Auckland:20270402T020000
+DTEND;TZID=Pacific/Auckland:20270402T140000
 LOCATION:Carnmore Hotel Lower Hutt
 DESCRIPTION:Visit website: https://www.nzda.org.nz/education/courses-events/nzrc-core-immediate-adult-and-child-23
 END:VEVENT

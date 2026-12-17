@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:college-and-section-orientation-workshop-march-2027-2027-03-02@nzproevents.co.nz
 SUMMARY:College and Section Orientation workshop - March 2027
 DTSTART;TZID=Pacific/Auckland:20270302T090000
-DTEND;TZID=Pacific/Auckland:20270302T050000
+DTEND;TZID=Pacific/Auckland:20270302T170000
 LOCATION:Harbourside Function Centre\, 4 Taranaki Street
 DESCRIPTION:Visit website: https://www.nzno.org.nz/get_involved/event_calendar/3433/college-and-section-orientation-workshop-march-2027-2-mar-2027
 END:VEVENT

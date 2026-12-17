@@ -21,8 +21,8 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:wellington-next-directors-programme-2027-session-1-2027-06-02@nzproevents.co.nz
 SUMMARY:Wellington Next Directors Programme 2027 - Session 1
-DTSTART;TZID=Pacific/Auckland:20270602T010000
-DTEND;TZID=Pacific/Auckland:20270602T050000
+DTSTART;TZID=Pacific/Auckland:20270602T130000
+DTEND;TZID=Pacific/Auckland:20270602T170000
 LOCATION:Wellington CBD
 DESCRIPTION:Visit website: https://www.infinz.com/Site/what_we_are_offering/learningandevelopment/courses/next-directors-wgtn/
 END:VEVENT

@@ -21,8 +21,8 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:bnz-auckland-lantern-festival-2027-2027-02-18@nzproevents.co.nz
 SUMMARY:BNZ Auckland Lantern Festival 2027
-DTSTART;TZID=Pacific/Auckland:20270218T050000
-DTEND;TZID=Pacific/Auckland:20270218T103000
+DTSTART;TZID=Pacific/Auckland:20270218T170000
+DTEND;TZID=Pacific/Auckland:20270218T223000
 LOCATION:Manukau Sports Bowl\, 1 Te Irirangi Drive\, Manukau
 DESCRIPTION:Visit website: https://www.scoop.co.nz/stories/CU2612/S00050/bnz-auckland-lantern-festival-returns-to-celebrate-the-year-of-the-goat.htm
 END:VEVENT

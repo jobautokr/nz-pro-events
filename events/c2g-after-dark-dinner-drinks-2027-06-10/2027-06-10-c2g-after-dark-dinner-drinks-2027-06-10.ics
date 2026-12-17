@@ -21,8 +21,8 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:c2g-after-dark-dinner-drinks-2027-06-10@nzproevents.co.nz
 SUMMARY:C2G After Dark Dinner & Drinks
-DTSTART;TZID=Pacific/Auckland:20270610T060000
-DTEND;TZID=Pacific/Auckland:20270610T103000
+DTSTART;TZID=Pacific/Auckland:20270610T180000
+DTEND;TZID=Pacific/Auckland:20270610T223000
 LOCATION:Cordis Auckland\, 83 Symonds Street
 DESCRIPTION:Visit website: https://www.thelawassociation.nz/event/c2g-2027-after-dark-dinner-drinks/
 END:VEVENT

@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:nzrc-core-advanced-2027-05-20@nzproevents.co.nz
 SUMMARY:NZRC CORE Advanced
 DTSTART;TZID=Pacific/Auckland:20270520T083000
-DTEND;TZID=Pacific/Auckland:20270520T050000
+DTEND;TZID=Pacific/Auckland:20270520T170000
 LOCATION:Havelock North Function Centre\, 30 Te Mata Road\, Havelock North
 DESCRIPTION:Visit website: https://www.nzda.org.nz/education/courses-events/nzrc-core-advanced-61
 END:VEVENT

@@ -21,8 +21,8 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:pride-youth-ball-wellington-pride-festival-2027-03-20@nzproevents.co.nz
 SUMMARY:Pride Youth Ball — Wellington Pride Festival
-DTSTART;TZID=Pacific/Auckland:20270320T063000
-DTEND;TZID=Pacific/Auckland:20270320T103000
+DTSTART;TZID=Pacific/Auckland:20270320T183000
+DTEND;TZID=Pacific/Auckland:20270320T223000
 LOCATION:Wellington
 DESCRIPTION:Visit website: https://gayexpress.co.nz/aotearoa-pride-guide/?festival=wellington
 END:VEVENT

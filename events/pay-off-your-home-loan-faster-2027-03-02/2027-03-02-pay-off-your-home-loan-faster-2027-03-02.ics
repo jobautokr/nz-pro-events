@@ -21,8 +21,8 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:pay-off-your-home-loan-faster-2027-03-02@nzproevents.co.nz
 SUMMARY:Pay off your home loan faster
-DTSTART;TZID=Pacific/Auckland:20270302T120000
-DTEND;TZID=Pacific/Auckland:20270302T124500
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
 LOCATION:Online
 DESCRIPTION:Visit website: https://www.anz.co.nz/banking-with-anz/financial-wellbeing/webinars/
 END:VEVENT

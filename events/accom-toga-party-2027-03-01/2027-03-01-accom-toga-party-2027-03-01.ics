@@ -21,8 +21,8 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:accom-toga-party-2027-03-01@nzproevents.co.nz
 SUMMARY:Accom Toga Party
-DTSTART;TZID=Pacific/Auckland:20270301T070000
-DTEND;TZID=Pacific/Auckland:20270301T100000
+DTSTART;TZID=Pacific/Auckland:20270301T190000
+DTEND;TZID=Pacific/Auckland:20270301T220000
 LOCATION:University of Auckland City Campus main stage
 DESCRIPTION:Visit website: https://ausa.org.nz/eventspartnerships/partnerships/
 END:VEVENT

@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:nzno-nursing-research-section-golden-jubilee-research-forum-2027-03-12@nzproevents.co.nz
 SUMMARY:NZNO Nursing Research Section Golden Jubilee Research Forum
 DTSTART;TZID=Pacific/Auckland:20270312T090000
-DTEND;TZID=Pacific/Auckland:20270312T030000
+DTEND;TZID=Pacific/Auckland:20270312T150000
 LOCATION:UCOL
 DESCRIPTION:Visit website: https://nz.linkedin.com/company/nznonrs/
 END:VEVENT

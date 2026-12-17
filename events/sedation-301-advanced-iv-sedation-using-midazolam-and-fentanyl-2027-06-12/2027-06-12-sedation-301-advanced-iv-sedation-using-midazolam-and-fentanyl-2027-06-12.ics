@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:sedation-301-advanced-iv-sedation-using-midazolam-and-fentanyl-2027-06-12@nzproevents.co.nz
 SUMMARY:Sedation 301 Advanced IV sedation using Midazolam and Fentanyl
 DTSTART;TZID=Pacific/Auckland:20270612T080000
-DTEND;TZID=Pacific/Auckland:20270612T050000
+DTEND;TZID=Pacific/Auckland:20270612T170000
 LOCATION:Dental Artistry\, 38 Broadway\, Newmarket\, Auckland
 DESCRIPTION:Visit website: https://www.nzda.org.nz/education/courses-events/sedation-301-advanced-iv-sedation-using-midazolam-and-fentanyl-3
 END:VEVENT

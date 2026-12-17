@@ -21,8 +21,8 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:ubs-investment-banking-2027-2028-summer-internship-presentation-2027-03-01@nzproevents.co.nz
 SUMMARY:UBS Investment Banking 2027/2028 Summer Internship Presentation
-DTSTART;TZID=Pacific/Auckland:20270301T060000
-DTEND;TZID=Pacific/Auckland:20270301T080000
+DTSTART;TZID=Pacific/Auckland:20270301T180000
+DTEND;TZID=Pacific/Auckland:20270301T200000
 LOCATION:Terrace Lounge\, Union Building\, University of Otago
 DESCRIPTION:Visit website: https://www.otago.ac.nz/careers/events-workshops
 END:VEVENT

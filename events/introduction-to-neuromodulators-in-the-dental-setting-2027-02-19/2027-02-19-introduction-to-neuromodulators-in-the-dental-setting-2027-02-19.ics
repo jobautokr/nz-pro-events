@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:introduction-to-neuromodulators-in-the-dental-setting-2027-02-19@nzproevents.co.nz
 SUMMARY:Introduction to Neuromodulators in the Dental Setting
 DTSTART;TZID=Pacific/Auckland:20270219T090000
-DTEND;TZID=Pacific/Auckland:20270219T010000
+DTEND;TZID=Pacific/Auckland:20270219T130000
 LOCATION:Dental Artistry Academy\, 38 Broadway\, Newmarket
 DESCRIPTION:Visit website: https://www.nzda.org.nz/education/courses-events/this-is-an-introductory-course-for-dentists-looking-to-incorporate-neuro
 END:VEVENT

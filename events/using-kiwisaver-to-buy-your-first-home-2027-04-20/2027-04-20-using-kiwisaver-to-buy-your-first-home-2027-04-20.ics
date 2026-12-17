@@ -21,8 +21,8 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:using-kiwisaver-to-buy-your-first-home-2027-04-20@nzproevents.co.nz
 SUMMARY:Using KiwiSaver to buy your first home
-DTSTART;TZID=Pacific/Auckland:20270420T120000
-DTEND;TZID=Pacific/Auckland:20270420T124500
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
 LOCATION:Online
 DESCRIPTION:Visit website: https://www.anz.co.nz/personal/home-loans-mortgages/calculators-tools/property-unlocked-webinars/
 END:VEVENT

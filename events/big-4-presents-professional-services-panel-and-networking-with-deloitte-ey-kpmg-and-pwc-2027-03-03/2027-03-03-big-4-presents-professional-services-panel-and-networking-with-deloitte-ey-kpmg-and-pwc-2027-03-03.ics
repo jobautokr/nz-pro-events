@@ -21,8 +21,8 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:big-4-presents-professional-services-panel-and-networking-with-deloitte-ey-kpmg-and-pwc-2027-03-03@nzproevents.co.nz
 SUMMARY:Big 4 Presents: Professional Services - Panel and Networking with Deloitte\, EY\, KPMG and PwC
-DTSTART;TZID=Pacific/Auckland:20270303T050000
-DTEND;TZID=Pacific/Auckland:20270303T070000
+DTSTART;TZID=Pacific/Auckland:20270303T170000
+DTEND;TZID=Pacific/Auckland:20270303T190000
 LOCATION:Terrace Lounge\, Union Building\, University of Otago
 DESCRIPTION:Visit website: https://www.otago.ac.nz/careers/events-workshops
 END:VEVENT

@@ -21,8 +21,8 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:beneath-the-burnout-childhood-patterns-and-the-exhausted-and-burnt-out-psychologist-2027-03-25@nzproevents.co.nz
 SUMMARY:Beneath the Burnout: Childhood patterns and the exhausted and burnt-out psychologist
-DTSTART;TZID=Pacific/Auckland:20270325T060000
-DTEND;TZID=Pacific/Auckland:20270325T083000
+DTSTART;TZID=Pacific/Auckland:20270325T180000
+DTEND;TZID=Pacific/Auckland:20270325T203000
 LOCATION:Online
 DESCRIPTION:Visit website: https://nzps.gecco.co.nz/g/event-manager/view/267
 END:VEVENT

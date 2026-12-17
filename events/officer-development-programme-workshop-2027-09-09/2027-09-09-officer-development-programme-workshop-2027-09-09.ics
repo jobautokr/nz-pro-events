@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:officer-development-programme-workshop-2027-09-09@nzproevents.co.nz
 SUMMARY:Officer Development Programme Workshop
 DTSTART;TZID=Pacific/Auckland:20270909T083000
-DTEND;TZID=Pacific/Auckland:20270909T010000
+DTEND;TZID=Pacific/Auckland:20270909T130000
 LOCATION:Pastoral House
 DESCRIPTION:Visit website: https://www.iod.org.nz/governance-courses/boardroom-training/270805btdits
 END:VEVENT

@@ -21,8 +21,8 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:engineering-tech-science-and-health-career-expo-2027-05-12@nzproevents.co.nz
 SUMMARY:Engineering\, Tech\, Science and Health Career Expo
-DTSTART;VALUE=DATE:20270512
-DTEND;VALUE=DATE:20270513
+DTSTART;TZID=Pacific/Auckland:20270512T110000
+DTEND;TZID=Pacific/Auckland:20270512T140000
 LOCATION:The Pā\, Hamilton Campus
 DESCRIPTION:Visit website: https://www.waikato.ac.nz/industry-partners/employers/
 END:VEVENT

@@ -21,8 +21,8 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:the-uncommons-session-q1-2027-2027-03-25@nzproevents.co.nz
 SUMMARY:The Uncommons Session | Q1 2027
-DTSTART;TZID=Pacific/Auckland:20270325T040000
-DTEND;TZID=Pacific/Auckland:20270325T060000
+DTSTART;TZID=Pacific/Auckland:20270325T160000
+DTEND;TZID=Pacific/Auckland:20270325T180000
 LOCATION:Vesbar\, AUT City Campus\, 55 Wellesley Street East
 DESCRIPTION:Visit website: https://events.humanitix.com/the-uncommons-session-q1-2027
 END:VEVENT

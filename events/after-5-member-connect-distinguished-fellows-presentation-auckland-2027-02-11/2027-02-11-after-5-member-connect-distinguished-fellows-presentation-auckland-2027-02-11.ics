@@ -21,8 +21,8 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:after-5-member-connect-distinguished-fellows-presentation-auckland-2027-02-11@nzproevents.co.nz
 SUMMARY:After 5 Member Connect & Distinguished Fellows Presentation – Auckland
-DTSTART;TZID=Pacific/Auckland:20270211T050000
-DTEND;TZID=Pacific/Auckland:20270211T070000
+DTSTART;TZID=Pacific/Auckland:20270211T170000
+DTEND;TZID=Pacific/Auckland:20270211T190000
 LOCATION:Auckland
 DESCRIPTION:Visit website: https://www.iod.org.nz/all-events/auckland-branch-event/after-5-member-connect-and-distinguished-fellows-presentation-auckland
 END:VEVENT

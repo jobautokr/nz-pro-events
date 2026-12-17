@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:the-worthies-conference-2027-2027-03-04@nzproevents.co.nz
 SUMMARY:The Worthies Conference 2027
 DTSTART;TZID=Pacific/Auckland:20270304T090000
-DTEND;TZID=Pacific/Auckland:20270304T070000
+DTEND;TZID=Pacific/Auckland:20270304T190000
 LOCATION:Wellington
 DESCRIPTION:Visit website: https://www.theworthiesawards.com/conference
 END:VEVENT

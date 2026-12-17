@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:nz-triage-course-wellington-2027-06-19@nzproevents.co.nz
 SUMMARY:NZ Triage Course - Wellington
 DTSTART;TZID=Pacific/Auckland:20270619T080000
-DTEND;TZID=Pacific/Auckland:20270619T043000
+DTEND;TZID=Pacific/Auckland:20270619T163000
 LOCATION:Simulation Suite\, Level 9\, Clinical Support Block\, Wellington Hospital\, Riddiford Street\, Newtown\, Wellington
 DESCRIPTION:Visit website: https://www.nzno.org.nz/groups/colleges_sections/colleges/college_of_emergency_nurses/courses
 END:VEVENT

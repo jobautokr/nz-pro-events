@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:ykia-national-ai-conference-nz-2027-2027-02-12@nzproevents.co.nz
 SUMMARY:YKIA National AI Conference NZ 2027
 DTSTART;TZID=Pacific/Auckland:20270212T083000
-DTEND;TZID=Pacific/Auckland:20270212T050000
+DTEND;TZID=Pacific/Auckland:20270212T170000
 LOCATION:Novotel Auckland Airport\, 35 Tom Pearce Drive
 DESCRIPTION:Visit website: https://www.youngkiwisai.nz/conference
 END:VEVENT

@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:tauranga-career-expo-2027-03-16@nzproevents.co.nz
 SUMMARY:Tauranga Career Expo
 DTSTART;TZID=Pacific/Auckland:20270316T110000
-DTEND;TZID=Pacific/Auckland:20270316T013000
+DTEND;TZID=Pacific/Auckland:20270316T133000
 LOCATION:Level 1 Foyer\, Tauranga Campus\, University of Waikato
 DESCRIPTION:Visit website: https://www.waikato.ac.nz/industry-partners/employers/
 END:VEVENT

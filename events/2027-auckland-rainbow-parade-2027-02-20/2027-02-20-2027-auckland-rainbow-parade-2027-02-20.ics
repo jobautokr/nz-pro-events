@@ -21,8 +21,8 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:2027-auckland-rainbow-parade-2027-02-20@nzproevents.co.nz
 SUMMARY:2027 Auckland Rainbow Parade
-DTSTART;TZID=Pacific/Auckland:20270220T073000
-DTEND;TZID=Pacific/Auckland:20270220T083000
+DTSTART;TZID=Pacific/Auckland:20270220T193000
+DTEND;TZID=Pacific/Auckland:20270220T203000
 LOCATION:Ponsonby Road\, Ponsonby
 DESCRIPTION:Visit website: https://gayexpress.co.nz/aotearoa-pride-guide/ end time not listed
 END:VEVENT

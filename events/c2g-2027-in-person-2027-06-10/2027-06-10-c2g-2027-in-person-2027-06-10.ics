@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:c2g-2027-in-person-2027-06-10@nzproevents.co.nz
 SUMMARY:C2G 2027 (In Person)
 DTSTART;TZID=Pacific/Auckland:20270610T083000
-DTEND;TZID=Pacific/Auckland:20270610T051500
+DTEND;TZID=Pacific/Auckland:20270610T171500
 LOCATION:Cordis Auckland\, 83 Symonds Street
 DESCRIPTION:Visit website: https://www.thelawassociation.nz/event/c2g-2027-in-person/
 END:VEVENT

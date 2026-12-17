@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:midday-masterclass-know-your-customer-2027-02-25@nzproevents.co.nz
 SUMMARY:Midday Masterclass - Know Your Customer
 DTSTART;TZID=Pacific/Auckland:20270225T120000
-DTEND;TZID=Pacific/Auckland:20270225T010000
+DTEND;TZID=Pacific/Auckland:20270225T130000
 LOCATION:KPMG Building\, Level 10\, 85 Alexandra Street\, Hamilton
 DESCRIPTION:Visit website: https://business.waikatochamber.co.nz/events/details/midday-masterclass-know-your-customer-6720
 END:VEVENT

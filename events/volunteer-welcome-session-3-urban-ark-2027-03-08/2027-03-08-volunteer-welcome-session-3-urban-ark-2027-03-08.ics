@@ -21,8 +21,8 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:volunteer-welcome-session-3-urban-ark-2027-03-08@nzproevents.co.nz
 SUMMARY:Volunteer Welcome Session 3 — Urban Ark
-DTSTART;TZID=Pacific/Auckland:20270308T070000
-DTEND;TZID=Pacific/Auckland:20270308T090000
+DTSTART;TZID=Pacific/Auckland:20270308T190000
+DTEND;TZID=Pacific/Auckland:20270308T210000
 LOCATION:Mt Eden Village Centre\, 449 Mount Eden Road\, Mount Eden
 DESCRIPTION:Visit website: https://events.humanitix.com/volunteer-welcome-session-3
 END:VEVENT

@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:property-disputes-conference-2027-livestream-2027-05-13@nzproevents.co.nz
 SUMMARY:Property Disputes Conference 2027 (Livestream)
 DTSTART;TZID=Pacific/Auckland:20270513T123000
-DTEND;TZID=Pacific/Auckland:20270513T050000
+DTEND;TZID=Pacific/Auckland:20270513T170000
 LOCATION:Online
 DESCRIPTION:Visit website: https://www.thelawassociation.nz/event/property-disputes-conference-2027-livestream/
 END:VEVENT

@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:commerce-and-law-careers-expo-2027-03-08@nzproevents.co.nz
 SUMMARY:Commerce and Law Careers Expo
 DTSTART;TZID=Pacific/Auckland:20270308T110000
-DTEND;TZID=Pacific/Auckland:20270308T020000
+DTEND;TZID=Pacific/Auckland:20270308T140000
 LOCATION:Rutherford House\, Pipitea campus\, Victoria University of Wellington
 DESCRIPTION:Visit website: https://www.wgtn.ac.nz/careers/events/career-expos
 END:VEVENT

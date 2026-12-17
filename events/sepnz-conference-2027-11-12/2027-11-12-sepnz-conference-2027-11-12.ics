@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:sepnz-conference-2027-11-12@nzproevents.co.nz
 SUMMARY:SEPNZ Conference
 DTSTART;TZID=Pacific/Auckland:20271112T090000
-DTEND;TZID=Pacific/Auckland:20271113T050000
+DTEND;TZID=Pacific/Auckland:20271113T170000
 LOCATION:Tauranga
 DESCRIPTION:Visit website: https://pnz.org.nz/Event?Action=View&Event_id=4598
 END:VEVENT

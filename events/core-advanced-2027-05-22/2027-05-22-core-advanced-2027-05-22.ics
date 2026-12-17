@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:core-advanced-2027-05-22@nzproevents.co.nz
 SUMMARY:CORE Advanced
 DTSTART;TZID=Pacific/Auckland:20270522T083000
-DTEND;TZID=Pacific/Auckland:20270522T050000
+DTEND;TZID=Pacific/Auckland:20270522T170000
 LOCATION:Distinction Palmerston North Hotel & Conference Centre\, 175 Cuba Street\, Palmerston North Central
 DESCRIPTION:Visit website: https://www.nzda.org.nz/education/courses-events/core-advanced-237
 END:VEVENT

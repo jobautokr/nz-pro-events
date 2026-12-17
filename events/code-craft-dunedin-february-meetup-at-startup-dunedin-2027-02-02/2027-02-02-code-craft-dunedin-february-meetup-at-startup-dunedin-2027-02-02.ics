@@ -21,8 +21,8 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:code-craft-dunedin-february-meetup-at-startup-dunedin-2027-02-02@nzproevents.co.nz
 SUMMARY:Code Craft Dunedin - February Meetup (at Startup Dunedin)
-DTSTART;TZID=Pacific/Auckland:20270202T053000
-DTEND;TZID=Pacific/Auckland:20270202T070000
+DTSTART;TZID=Pacific/Auckland:20270202T173000
+DTEND;TZID=Pacific/Auckland:20270202T190000
 LOCATION:The Startup Space\, Cnr Leith Bank St and Forth St\, Dunedin
 DESCRIPTION:Visit website: https://www.meetup.com/code-craft-dunedin/
 END:VEVENT

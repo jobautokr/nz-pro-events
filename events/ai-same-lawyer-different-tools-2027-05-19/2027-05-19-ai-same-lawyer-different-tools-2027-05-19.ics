@@ -21,8 +21,8 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:ai-same-lawyer-different-tools-2027-05-19@nzproevents.co.nz
 SUMMARY:AI – Same Lawyer\, Different Tools
-DTSTART;TZID=Pacific/Auckland:20270519T010000
-DTEND;TZID=Pacific/Auckland:20270519T020000
+DTSTART;TZID=Pacific/Auckland:20270519T130000
+DTEND;TZID=Pacific/Auckland:20270519T140000
 LOCATION:Online
 DESCRIPTION:Visit website: https://www.thelawassociation.nz/event/ai-same-lawyer-different-tools/
 END:VEVENT

@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:taranaki-disability-transition-expo-2027-2027-03-05@nzproevents.co.nz
 SUMMARY:Taranaki Disability Transition Expo 2027
 DTSTART;TZID=Pacific/Auckland:20270305T100000
-DTEND;TZID=Pacific/Auckland:20270305T030000
+DTEND;TZID=Pacific/Auckland:20270305T150000
 LOCATION:TSB Stadium\, 1 Rogan Street\, New Plymouth Central
 DESCRIPTION:Visit website: https://firstport.co.nz/item/event/taranaki-disability-transition-expo-2027
 END:VEVENT
