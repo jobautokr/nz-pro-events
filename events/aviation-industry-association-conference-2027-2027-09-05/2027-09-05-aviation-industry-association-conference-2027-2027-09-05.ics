@@ -22,8 +22,8 @@ BEGIN:VEVENT
 UID:aviation-industry-association-conference-2027-2027-09-05@nzproevents.co.nz
 SUMMARY:Aviation Industry Association Conference 2027
 DTSTART;VALUE=DATE:20270905
-DTEND;VALUE=DATE:20270906
+DTEND;VALUE=DATE:20270908
 LOCATION:Claudelands Events Centre
-DESCRIPTION:Visit website: https://www.prgmtc.tech/event-scout/events/aviation-industry-association-annual-conference-2026
+DESCRIPTION:Visit website: https://aianz.org.nz/conferences-and-workshops/annual-conference/
 END:VEVENT
 END:VCALENDAR
