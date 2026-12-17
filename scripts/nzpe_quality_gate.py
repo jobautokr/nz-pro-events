@@ -10,7 +10,8 @@ nzpe_quality_gate.py — NZ Pro Events 전수 품질 검증 게이트
   [1] eligibility  참가 자격/대상 제한 누락 (학생·대학 전용, 회원/초청 전용)
   [2] dates        날짜/연도 모순 (캘린더 연도 이탈, 종료일 역전, 비정상 시간 포맷)
   [3] format       온라인/오프라인 모순 (online 플래그 vs 장소, 도시/베뉴 불일치)
-  [4] normalize    정규화·중복·오타 (URL·제목 중복, 마오리 장음, 허용 목록 이탈)
+  [4] normalize    정규화·중복·오타 (URL·제목 중복, 마오리 장음, 허용 목록 이탈,
+                   산업 트랙(TRACKS) 누락·중복 배정)
   [5] claims       하드코딩 수치 & SEO 불일치 (건수 표기, canonical/OG, sitemap lastmod)
   [6] urls         URL/링크 이상 (빈 URL, 스테이징 도메인, 추적 파라미터, 비-HTTPS, 깨진 링크)
   [7] static       정적 페이지 일관성 (index.html JSON vs events/·카테고리 HTML)
@@ -57,7 +58,7 @@ import zipfile
 from dataclasses import dataclass, field
 from typing import Any, Dict, List, Optional, Sequence, Tuple
 
-VERSION = "1.0.0"
+VERSION = "1.1.0"
 GATE_NAME = "nzpe_quality_gate"
 
 CATEGORY_TITLES = {
@@ -1106,6 +1107,19 @@ def extract_js_object_keys(html_text: str, var_name: str) -> Optional[List[str]]
     return keys
 
 
+def extract_js_tracks(html_text: str) -> Optional[Dict[str, List[str]]]:
+    """index.html 의 `var TRACKS = { ... }` 에서 트랙별 industry 목록을 뽑는다."""
+    m = re.search(r"(?:var|const|let)\s+TRACKS\s*=\s*\{", html_text)
+    if not m:
+        return None
+    end = html_text.find("\n};", m.start())
+    blob = html_text[m.start(): end if end > 0 else len(html_text)]
+    out: Dict[str, List[str]] = {}
+    for tm in re.finditer(r'"?([A-Za-z][A-Za-z0-9-]*)"?\s*:\s*\{[^{}]*?inds\s*:\s*\[([^\]]*)\]', blob):
+        out[tm.group(1)] = re.findall(r'"([^"]+)"', tm.group(2))
+    return out or None
+
+
 def check_normalize(site: Site, idx: Index, gate: Gate, opts: argparse.Namespace) -> None:
     cat = "normalize"
 
@@ -1282,6 +1296,34 @@ def check_normalize(site: Site, idx: Index, gate: Gate, opts: argparse.Namespace
         if fold_text(c) in {"fiji", "melbourne", "sydney", "london", "singapore"}:
             gate.info(cat, "CITY-OUTSIDE-NZ",
                       "뉴질랜드 밖에서 열리는 이벤트의 도시(해외 개최 — 의도된 값인지 확인)", c, summary=c)
+
+    # 산업 트랙(TRACKS): 모든 industry 가 정확히 한 트랙에 들어야 트랙 필터가 산업을 빠뜨리지 않는다.
+    tracks = extract_js_tracks(site.index_html)
+    if tracks is None:
+        gate.info(cat, "IND-TRACK-ABSENT", "index.html 에 TRACKS 산업 트랙 정의가 없음", "index.html")
+    else:
+        in_tracks: Dict[str, List[str]] = collections.defaultdict(list)
+        for tname, keys in tracks.items():
+            for k in keys:
+                in_tracks[k].append(tname)
+        for k, tnames in sorted(in_tracks.items()):
+            if len(tnames) > 1:
+                gate.error(cat, "IND-TRACK-DUP",
+                           "같은 industry 가 둘 이상의 트랙에 들어감(트랙 건수 합계가 전체와 어긋남)",
+                           f"{k} → {', '.join(tnames)}", summary=f"{k} → {', '.join(tnames)}")
+        known = set(label_keys or [])
+        for k in sorted(set(idx.industries) - set(in_tracks)):
+            n = sum(1 for e in idx.events if e.get("industry") == k)
+            gate.error(cat, "IND-TRACK-MISSING",
+                       "어느 트랙에도 속하지 않는 industry 값(트랙 필터에서 빠짐)",
+                       k, summary=f"{k} · {n}건", events=n)
+        for k in sorted(set(in_tracks) - known):
+            gate.warn(cat, "IND-TRACK-STALE",
+                      "TRACKS 가 가리키는 industry 키가 INDUSTRIES 맵에 없음(오래된 트랙 키)",
+                      f"{k} → {', '.join(in_tracks[k])}", summary=f"{k} → {', '.join(in_tracks[k])}")
+        gate.info(cat, "IND-TRACK-COVERAGE",
+                  f"산업 트랙 {len(tracks)}개가 산업 {len(in_tracks)}개를 덮음 / 데이터 산업 {len(idx.industries)}개",
+                  "index.html")
 
     # 4-7 기관명 표기 흔들림
     org_groups: Dict[str, List[str]] = collections.defaultdict(list)
