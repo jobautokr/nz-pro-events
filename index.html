@@ -204,15 +204,16 @@ img{max-width:100%}
 .toolbar-inner{max-width:1264px;margin:0 auto;padding:10px 24px 11px}
 .trow{display:flex;align-items:center;gap:10px}
 .trow + .trow{margin-top:9px}
-.trow.mainrow{flex-wrap:wrap}
-.trow.filterstrip{flex-wrap:wrap;gap:8px 10px}
+.trow.mainrow{flex-wrap:wrap;gap:7px}
 .field{
   display:flex;align-items:center;gap:8px;height:40px;padding:0 10px 0 12px;
   background:#fff;border:1px solid var(--line);border-radius:9px;flex:0 1 auto;min-width:0;
 }
 .field > span{font-size:11px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:#8492a6;white-space:nowrap}
+.trow.mainrow .field > span{display:none}
+.trow.mainrow .field{padding-left:10px}
 .field select{
-  border:0;background:transparent;font-size:14.5px;font-weight:550;padding:0 18px 0 0;max-width:220px;
+  border:0;background:transparent;font-size:14.5px;font-weight:550;padding:0 18px 0 0;min-width:104px;max-width:220px;
   appearance:none;-webkit-appearance:none;cursor:pointer;
   background-image:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%235b6b81' stroke-width='2.6' stroke-linecap='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
   background-repeat:no-repeat;background-position:right 0 center;
@@ -235,7 +236,7 @@ img{max-width:100%}
   border:1px solid var(--line);border-radius:12px;box-shadow:0 14px 34px rgba(15,36,56,.18);
   width:360px;max-width:calc(100vw - 32px);
 }
-#cityfield .mpop{left:auto;right:0}
+#cityfield .mpop,#filterfield .mpop{left:auto;right:0}
 .mpop-head{display:flex;align-items:center;gap:6px;padding:10px 12px;border-bottom:1px solid var(--line-soft)}
 .mpop-title{font-size:11px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:#8492a6;margin-right:auto}
 .mpop-act{border:1px solid var(--line);background:#fff;border-radius:7px;font-size:12px;font-weight:600;padding:4px 9px;color:#33465c;cursor:pointer;white-space:nowrap}
@@ -250,6 +251,18 @@ img{max-width:100%}
 .mchk input{accent-color:var(--navy);width:15px;height:15px;flex:none;margin:0}
 .mchk .n{margin-left:auto;font-size:11.5px;color:#8b98a9;font-variant-numeric:tabular-nums}
 .mchk.on{background:#eef4fb;font-weight:600}
+.filterbtn{gap:6px;font-size:13px;font-weight:650;color:#33465c;padding:0 16px 0 0}
+.filterbtn .fcount{display:inline-flex;align-items:center;justify-content:center;min-width:17px;height:17px;border-radius:999px;background:var(--navy);color:#fff;font-size:10.5px;font-weight:700;padding:0 4px}
+.fctext{display:grid;gap:1px;line-height:1.25}
+.fctext b{font-size:13px;font-weight:600;color:#22344a}
+.fctext em{font-size:11.5px;font-style:normal;color:#7d8b9d;font-weight:500}
+.fcond{padding:7px 6px;align-items:flex-start}
+.fcond input{margin-top:2px}
+.fcond.on{background:#eef4fb}
+.fcond.on .fctext b{color:var(--navy)}
+.feedbtn[aria-pressed="true"]{background:var(--gold-wash);border-color:#e3cd9f;color:var(--gold-ink)}
+.pillbtn:disabled{opacity:.45;cursor:default}
+.pillbtn:disabled:hover{border-color:var(--line);background:inherit}
 .mtrack{font-weight:700;font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:#4b5d73;margin-top:2px}
 .mtrack i{width:7px;height:7px;border-radius:50%;background:var(--c,#64748b);flex:none}
 .mtrack input{width:15px;height:15px}
@@ -284,6 +297,7 @@ img{max-width:100%}
 .fchip.zero{opacity:.5}
 .fchip.zero[aria-pressed="true"]{opacity:1}
 .toggles{display:flex;align-items:center;flex-wrap:wrap;gap:6px;flex:none;margin-left:0}
+.trow.mainrow .savedtoggle,.trow.mainrow .pillbtn,.trow.mainrow #clear{margin-left:0}
 .toggle{
   display:inline-flex;align-items:center;gap:6px;min-height:32px;padding:0 11px;border-radius:7px;
   border:1px solid var(--line);background:#fff;font-size:13px;font-weight:550;color:#33465c;white-space:nowrap;
@@ -890,6 +904,13 @@ img{max-width:100%}
   .trow{flex-wrap:wrap;gap:7px}
   .trow + .trow{margin-top:7px}
   .field{flex:1 1 calc(50% - 4px);height:40px;padding:0 8px 0 10px;min-width:0}
+  .trow.mainrow .field,.trow.mainrow .field.mdwrap{flex:1 1 calc(25% - 6px);padding:0 4px 0 8px;height:38px}
+  .trow.mainrow .msel{font-size:12.5px;padding-right:13px}
+  .trow.mainrow .msel .msellbl{max-width:58px}
+  .trow.mainrow .field select{font-size:12.5px;min-width:0;padding-right:13px}
+  .trow.mainrow .filterbtn{font-size:12px;padding-right:12px}
+  .trow.mainrow .seg{flex:0 0 auto}
+  .trow.mainrow .savedtoggle,.trow.mainrow .pillbtn{min-height:32px;font-size:12px;padding:0 9px}
   .field select{max-width:100%;font-size:13.5px;padding-right:16px}
   .msel{max-width:100%;font-size:13.5px;padding-right:16px}
   .msel .msellbl{max-width:120px}
@@ -897,10 +918,12 @@ img{max-width:100%}
   .field > span{display:none}
   .seg{flex:0 0 auto;padding:2px}
   .seg button{min-height:32px;padding:0 11px;font-size:12.5px}
-  .seg button svg{display:none}
-  .trow.filterstrip{flex-wrap:wrap;overflow:visible;gap:7px}
-  .toggles{flex:1 1 100%;width:auto;justify-content:flex-start;flex-wrap:wrap;padding-left:0;margin-left:0;border-left:0}
-  .filterbar-actions{flex:1 1 100%;margin-left:0}
+  .trow.mainrow .seg button{padding:0 9px}
+  .trow.mainrow .seg button svg{display:block;width:15px;height:15px}
+  .trow.mainrow .seglbl{display:none}
+  .trow.mainrow .savedtext,.trow.mainrow .copytext,.trow.mainrow .fset{display:none}
+  .trow.mainrow .savedtoggle,.trow.mainrow .pillbtn{gap:4px}
+  .trow.mainrow .savedtoggle,.trow.mainrow .pillbtn,.trow.mainrow #clear{flex:0 0 auto}
   .toggle{min-height:30px;font-size:12px;padding:0 9px}
   .fchip{min-height:30px;font-size:12px;padding:0 9px}
   .clearbtn{font-size:12px}
@@ -1112,31 +1135,36 @@ window.va = window.va || function () { (window.vaq = window.vaq || []).push(argu
         <div class="seg" role="group" aria-label="View">
           <button type="button" id="vcal" aria-pressed="true">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>
-            Calendar</button>
+            <span class="seglbl">Calendar</span></button>
           <button type="button" id="vlist" aria-pressed="false">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3.5 6h.01M3.5 12h.01M3.5 18h.01"/></svg>
-            List</button>
+            <span class="seglbl">List</span></button>
         </div>
-      </div>
-      <div class="trow filterstrip">
-        <div class="toggles">
-          <button type="button" class="toggle" id="tfree" aria-pressed="false" title="Only events the organiser states are free to attend">Free only</button>
-          <button type="button" class="toggle" id="tonline" aria-pressed="false">Online only</button>
-          <button type="button" class="toggle" id="tcpd" aria-pressed="false" title="Only events the organiser states carry CPD credit">CPD</button>
-          <button type="button" class="toggle" id="tstudents" aria-pressed="false">Students</button>
-          <button type="button" class="toggle" id="tmembers" aria-pressed="false">Members</button>
-          <button type="button" class="clearbtn hidden" id="clear">Clear</button>
+        <div class="field mdwrap" id="filterfield">
+          <button type="button" class="msel filterbtn" id="filterbtn" aria-haspopup="true" aria-expanded="false" aria-controls="filterpop"><span class="msellbl" id="filterlabel">Filters</span><span class="fcount hidden" id="filtercount">0</span></button>
+          <div class="mpop hidden" id="filterpop" role="group" aria-label="More filters">
+            <div class="mpop-head">
+              <span class="mpop-title">More filters</span>
+              <button type="button" class="mpop-act" data-mpopclear="cond">Clear</button>
+            </div>
+            <div class="mpop-body" id="condopts">
+              <label class="mchk fcond"><input type="checkbox" data-mcond="free" /><span class="fctext"><b>Free events only</b><em>No ticket price, as stated by the organiser</em></span></label>
+              <label class="mchk fcond"><input type="checkbox" data-mcond="online" /><span class="fctext"><b>Online or webinar only</b><em>Attend from anywhere</em></span></label>
+              <label class="mchk fcond"><input type="checkbox" data-mcond="cpd" /><span class="fctext"><b>CPD points eligible</b><em>Credit stated by the organiser</em></span></label>
+              <label class="mchk fcond"><input type="checkbox" data-mcond="students" /><span class="fctext"><b>Open to students and grads</b><em>Student price or student audience</em></span></label>
+              <label class="mchk fcond"><input type="checkbox" data-mcond="members" /><span class="fctext"><b>Members only</b><em>Requires a body's membership</em></span></label>
+            </div>
+          </div>
         </div>
-        <div class="filterbar-actions">
-          <button type="button" class="pillbtn savedtoggle" id="savedbtn" aria-pressed="false" title="Show only events you saved on this device">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8L3.6 9.7l5.8-.8z"/></svg>
-            <span class="savedlbl">Saved (<span id="savedcount">0</span>)</span>
-          </button>
-          <button type="button" class="pillbtn gold" id="feedtoggle" aria-pressed="false" title="Turn your saved My Feed filters on or off">My Feed <span class="n" id="feedcount">0</span></button>
-          <button type="button" class="pillbtn" id="feededit" title="Choose tracks, industries, cities and conditions for My Feed">Edit feed</button>
-          <button type="button" class="pillbtn hidden" id="savedics" title="Download all saved events as one calendar file">Download .ics</button>
-          <button type="button" class="pillbtn" id="copylink" title="Copy a link that restores your saved events and My Feed on another device">Copy my link</button>
-        </div>
+        <button type="button" class="toggle savedtoggle" id="savedbtn" aria-pressed="false" title="Show only events you saved on this device">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8L3.6 9.7l5.8-.8z"/></svg>
+          <span class="savedlbl"><span class="savedtext">Saved </span>(<span id="savedcount">0</span>)</span>
+        </button>
+        <button type="button" class="pillbtn gold feedbtn" id="feedtoggle" aria-pressed="false" title="Set up filters you can switch on in one tap">Set up My Feed</button>
+        <button type="button" class="pillbtn hidden feedbtn" id="feededit" title="Change the filters in My Feed">Edit</button>
+        <button type="button" class="pillbtn hidden" id="savedics" title="Download all saved events as one calendar file">Download .ics</button>
+        <button type="button" class="pillbtn" id="copylink" title="Copy a link that restores your saved events and My Feed on another device">Copy<span class="copytext"> link</span></button>
+        <button type="button" class="clearbtn hidden" id="clear">Clear</button>
       </div>
     </div>
   </div>
@@ -1750,6 +1778,7 @@ function matches(e,ignoreMonth,ignoreType){
   if(state.cities.length && state.cities.indexOf(e.city)<0) return false;
   if(state.q){
     var hay=(e.title+" "+e.org+" "+(e.city||"")+" "+(e.venue||"")+" "+ind(e).label+" "+
+      (e.note||"")+" "+(e.eligibility||"")+" "+
       e.tags.map(function(id){return TYPE_BY_ID[id].label;}).join(" ")+" "+
       (e.elig?e.elig.label:"")).toLowerCase();
     if(hay.indexOf(state.q)<0) return false;
@@ -2024,25 +2053,44 @@ function renderTypeChips(){
     }
   });
 }
+function searchMatches(){
+  /* a keyword search looks through the whole year, not just the month on screen */
+  return EVENTS.filter(function(e){return matches(e,true,false);});
+}
 function renderNextUp(list){
+  var searching=!!state.q;
+  var all=searching?searchMatches():null;
   var active=anyFilter();
-  var pool=active?list:EVENTS.filter(function(e){return e.month===state.month;});
+  var pool=searching?all:(active?list:EVENTS.filter(function(e){return e.month===state.month;}));
   var items=pool.slice(0,2);
-  document.getElementById("nextlabel").textContent=active
-    ? ("Matching · "+list.length+(list.length===1?" event":" events"))
+  var n=searching?all.length:list.length;
+  document.getElementById("nextlabel").textContent=(searching||active)
+    ? ("Matching · "+n+(n===1?" event":" events")+(searching?" in all months":""))
     : ("Next up in "+MONTHS[state.month].name);
   document.getElementById("nextup").innerHTML=items.map(function(e){
     return '<li><button type="button" data-id="'+e.id+'"><span class="nd">'+
       esc(new Date(2027,e.month-1,e.day).toLocaleDateString("en-NZ",{day:"numeric",month:"short"}))+
       '</span><span class="nt">'+esc(e.title)+'</span></button></li>';
   }).join("")||('<li style="color:var(--muted);font-size:13px;padding:4px 0">'+
-    (active?"No events match this search in "+MONTHS[state.month].name+". Try another month or clear a filter.":"Nothing scheduled — try another month.")+'</li>');
+    (searching?"No event matches “"+esc(state.q)+"” anywhere in 2027. Check the spelling or try a broader word.":
+     active?"No events match these filters in "+MONTHS[state.month].name+". Try another month or clear a filter.":"Nothing scheduled — try another month.")+'</li>');
   var see=document.getElementById("nextseeall");
-  if(see) see.classList.toggle("hidden",!active);
+  if(see) see.classList.toggle("hidden",!(searching||active));
   var panel=document.querySelector(".hero-panel");
   if(panel) panel.classList.toggle("filtering",active);
 }
+function jumpToFirstMatch(){
+  if(!state.q) return false;
+  var hits=searchMatches();
+  if(!hits.length) return false;
+  if(hits.some(function(e){return e.month===state.month;})) return false;
+  var month=hits[0].month;
+  state.month=month; state.selDay=hits[0].day;
+  render();
+  return true;
+}
 function scrollToResults(){
+  jumpToFirstMatch();
   var t=document.getElementById("browse");
   if(!t) return;
   var reduce=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -2110,17 +2158,20 @@ function render(){
   document.getElementById("monthSel").value=String(state.month);
   document.getElementById("vcal").setAttribute("aria-pressed",String(state.view==="cal"));
   document.getElementById("vlist").setAttribute("aria-pressed",String(state.view==="list"));
-  document.getElementById("tonline").setAttribute("aria-pressed",String(state.online));
-  document.getElementById("tfree").setAttribute("aria-pressed",String(state.free));
-  document.getElementById("tcpd").setAttribute("aria-pressed",String(state.cpd));
-  document.getElementById("tstudents").setAttribute("aria-pressed",String(state.elig.indexOf("student")>=0));
-  document.getElementById("tmembers").setAttribute("aria-pressed",String(state.elig.indexOf("member")>=0));
+  syncConditions();
   document.getElementById("clear").classList.toggle("hidden",!anyFilter());
   document.getElementById("savedbtn").setAttribute("aria-pressed",String(state.savedOnly));
   document.getElementById("savedcount").textContent=savedList.length;
   document.getElementById("savedics").classList.toggle("hidden",savedList.length===0);
+  var feedN=feedRules(feedPrefs);
   document.getElementById("feedtoggle").setAttribute("aria-pressed",String(feedOnNow()));
-  document.getElementById("feedcount").textContent=feedRules(feedPrefs);
+  document.getElementById("feedtoggle").innerHTML=feedN?("My Feed (<span id=\"feedcount\">"+feedN+"</span>)"):'<span class="fset">Set up </span>My Feed';
+  document.getElementById("feedtoggle").title=feedN?(feedOnNow()?"My Feed is on — press to switch it off":"Press to apply your saved My Feed filters"):"Choose a few filters once, then switch them on in one tap";
+  document.getElementById("feededit").classList.toggle("hidden",!feedN);
+  var copy=document.getElementById("copylink");
+  var shareable=savedList.length>0||feedN>0;
+  copy.disabled=!shareable;
+  copy.title=shareable?"Copy a link that restores your saved events and My Feed on another device":"Save an event or set up My Feed first — there is nothing to put in a link yet";
   document.getElementById("calview").classList.toggle("hidden",state.view!=="cal");
   document.getElementById("listview").classList.toggle("hidden",state.view!=="list");
   document.getElementById("calmonth").textContent=MONTHS[state.month].name+" 2027";
@@ -2129,7 +2180,9 @@ function render(){
   if(monthNext) monthNext.disabled=(state.month>=12);
   document.getElementById("panelmonth").textContent=state.savedOnly
     ? "Saved "+list.length
-    : MONTHS[state.month].name+" "+list.length+" events";
+    : state.q
+      ? searchMatches().length+" in all months"
+      : MONTHS[state.month].name+" "+list.length+" events";
   renderFilterBar();
   renderTypeChips();
   renderNextUp(list);
@@ -2519,7 +2572,13 @@ function showShareNotice(imported,added){
   });
   document.getElementById("sharenoticedismiss").addEventListener("click",function(){ el.classList.add("hidden"); });
 }
-document.getElementById("copylink").addEventListener("click",copyMyLink);
+document.getElementById("copylink").addEventListener("click",function(){
+  if(savedList.length===0&&feedRules(feedPrefs)===0){
+    toast("Save an event or set up My Feed first, then this link can carry them to another device.");
+    return;
+  }
+  copyMyLink();
+});
 function initPersonal(){
   loadSaved();
   loadFeed();
@@ -2907,7 +2966,7 @@ document.addEventListener("keydown",function(ev){
     return;
   }
   if(ev.key!=="Escape") return;
-  if(document.querySelector("#indpop:not(.hidden), #citypop:not(.hidden), #typepop:not(.hidden)")){ closePops(); return; }
+  if(document.querySelector("#indpop:not(.hidden), #citypop:not(.hidden), #typepop:not(.hidden), #filterpop:not(.hidden)")){ closePops(); return; }
   if(overlay.classList.contains("open")) closeSheet();
   else if(document.querySelector(".overlay.open")) closeAllOverlays();
   else if(document.getElementById("navtoggle").getAttribute("aria-expanded")==="true") closeNav();
@@ -3015,14 +3074,31 @@ document.getElementById("monthSel").addEventListener("change",function(){
   state.month=+this.value; state.selDay=null; render();
 });
 function closePops(){
-  ["indpop","citypop","typepop"].forEach(function(id){var p=document.getElementById(id); if(p) p.classList.add("hidden");});
-  ["indbtn","citybtn","typebtn"].forEach(function(id){var b=document.getElementById(id); if(b) b.setAttribute("aria-expanded","false");});
+  ["indpop","citypop","typepop","filterpop"].forEach(function(id){var p=document.getElementById(id); if(p) p.classList.add("hidden");});
+  ["indbtn","citybtn","typebtn","filterbtn"].forEach(function(id){var b=document.getElementById(id); if(b) b.setAttribute("aria-expanded","false");});
 }
 function togglePop(btnId,popId){
   var pop=document.getElementById(popId), btn=document.getElementById(btnId);
   var willOpen=pop.classList.contains("hidden");
   closePops();
-  if(willOpen){ pop.classList.remove("hidden"); btn.setAttribute("aria-expanded","true"); }
+  if(!willOpen) return;
+  pop.classList.remove("hidden");
+  btn.setAttribute("aria-expanded","true");
+  /* keep the panel inside the window whichever edge its field sits near */
+  var field=pop.parentElement.getBoundingClientRect();
+  pop.style.right="auto"; pop.style.left="0px";
+  var pw=pop.getBoundingClientRect().width, vw=document.documentElement.clientWidth;
+  var left=Math.min(Math.max(field.left,8),Math.max(8,vw-8-pw));
+  pop.style.left=Math.round(left-field.left)+"px";
+  /* and keep the list itself scrollable when the panel would run past the fold */
+  var body=pop.querySelector(".mpop-body");
+  if(body){
+    body.style.maxHeight="";
+    var pr=pop.getBoundingClientRect();
+    var avail=window.innerHeight-pr.top-12;
+    var chrome=pop.offsetHeight-body.offsetHeight;
+    if(pr.bottom>window.innerHeight-8) body.style.maxHeight=Math.max(150,avail-chrome)+"px";
+  }
 }
 document.getElementById("indbtn").addEventListener("click",function(ev){ ev.stopPropagation(); togglePop("indbtn","indpop"); });
 document.getElementById("citybtn").addEventListener("click",function(ev){ ev.stopPropagation(); togglePop("citybtn","citypop"); });
@@ -3063,8 +3139,12 @@ document.getElementById("typepop").addEventListener("click",function(ev){
   if(!ev.target.closest("[data-mpopall],[data-mpopclear]")) return;
   state.types=[]; state.selDay=null; render();
 });
+document.getElementById("filterpop").addEventListener("click",function(ev){
+  if(!ev.target.closest("[data-mpopclear]")) return;
+  state.free=false; state.online=false; state.cpd=false; state.elig=[]; state.selDay=null; render();
+});
 document.addEventListener("click",function(ev){
-  if(!ev.target.closest("#indfield") && !ev.target.closest("#cityfield") && !ev.target.closest("#typefield")) closePops();
+  if(!ev.target.closest("#indfield") && !ev.target.closest("#cityfield") && !ev.target.closest("#typefield") && !ev.target.closest("#filterfield")) closePops();
 });
 document.getElementById("monthprev").addEventListener("click",function(){
   if(state.month>1){ state.month--; state.selDay=null; render(); }
@@ -3075,21 +3155,32 @@ document.getElementById("monthnext").addEventListener("click",function(){
 document.getElementById("vcal").addEventListener("click",function(){state.view="cal";render();});
 document.getElementById("vlist").addEventListener("click",function(){state.view="list";render();});
 
-document.getElementById("tonline").addEventListener("click",function(){
-  state.online=!state.online; state.selDay=null; render();
+document.getElementById("condopts").addEventListener("change",function(ev){
+  var cb=ev.target.closest("input[data-mcond]"); if(!cb) return;
+  var k=cb.getAttribute("data-mcond");
+  if(k==="free") state.free=cb.checked;
+  else if(k==="online") state.online=cb.checked;
+  else if(k==="cpd") state.cpd=cb.checked;
+  else if(k==="students"){ state.elig=state.elig.filter(function(x){return x!=="student";}); if(cb.checked) state.elig.push("student"); }
+  else if(k==="members"){ state.elig=state.elig.filter(function(x){return x!=="member";}); if(cb.checked) state.elig.push("member"); }
+  state.selDay=null; render();
 });
-document.getElementById("tcpd").addEventListener("click",function(){
-  state.cpd=!state.cpd; state.selDay=null; render();
-});
-document.getElementById("tfree").addEventListener("click",function(){
-  state.free=!state.free; state.selDay=null; render();
-});
-document.getElementById("tstudents").addEventListener("click",function(){
-  toggleArr(state.elig,"student"); state.selDay=null; render();
-});
-document.getElementById("tmembers").addEventListener("click",function(){
-  toggleArr(state.elig,"member"); state.selDay=null; render();
-});
+document.getElementById("filterbtn").addEventListener("click",function(ev){ ev.stopPropagation(); togglePop("filterbtn","filterpop"); });
+function syncConditions(){
+  document.querySelectorAll("#condopts input[data-mcond]").forEach(function(cb){
+    var k=cb.getAttribute("data-mcond");
+    var on=k==="free"?state.free:k==="online"?state.online:k==="cpd"?state.cpd:
+           k==="students"?state.elig.indexOf("student")>=0:k==="members"?state.elig.indexOf("member")>=0:false;
+    cb.checked=on;
+    if(cb.parentElement) cb.parentElement.classList.toggle("on",on);
+  });
+  var n=(state.free?1:0)+(state.online?1:0)+(state.cpd?1:0)+state.elig.length;
+  var lbl=document.getElementById("filterlabel"), badge=document.getElementById("filtercount");
+  if(lbl) lbl.textContent=n?"More filters":"Filters";
+  if(badge){ badge.textContent=n; badge.classList.toggle("hidden",!n); }
+  var fb=document.getElementById("filterbtn");
+  if(fb) fb.setAttribute("aria-pressed",String(!!n));
+}
 function clearFilters(){
   state.types=[]; state.online=false; state.free=false; state.cpd=false; state.elig=[]; state.cities=[]; state.q=""; state.inds=[]; state.tracks=[]; state.savedOnly=false; state.selDay=null;
   if(feedPrefs.on){ feedPrefs.on=false; saveFeed(); }
