@@ -250,6 +250,14 @@ img{max-width:100%}
 .mchk input{accent-color:var(--navy);width:15px;height:15px;flex:none;margin:0}
 .mchk .n{margin-left:auto;font-size:11.5px;color:#8b98a9;font-variant-numeric:tabular-nums}
 .mchk.on{background:#eef4fb;font-weight:600}
+.mtrack{font-weight:700;font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:#4b5d73;margin-top:2px}
+.mtrack i{width:7px;height:7px;border-radius:50%;background:var(--c,#64748b);flex:none}
+.mtrack input{width:15px;height:15px}
+.mtrack.partial{background:#f5f8fc}
+.minds{padding-left:22px;border-left:1px solid var(--line-soft);margin-left:9px}
+.mind{font-size:13px;padding:5px 6px}
+.mind.implied{color:#6b7c92}
+.mind input:disabled{cursor:default}
 .resultline{
   margin:0 0 0 auto;font-size:13.5px;font-weight:600;color:var(--muted);
   white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:34ch;
@@ -275,22 +283,6 @@ img{max-width:100%}
 .fchip[aria-pressed="true"] .n{color:rgba(255,255,255,.7)}
 .fchip.zero{opacity:.5}
 .fchip.zero[aria-pressed="true"]{opacity:1}
-.trackrow{gap:7px}
-.tracktag{font-size:11px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:#8492a6;white-space:nowrap;flex:none}
-.trackchips{
-  display:flex;align-items:center;flex-wrap:wrap;gap:6px 5px;overflow:visible;
-  padding:1px 0;flex:1 1 auto;min-width:0;
-}
-.tchip{
-  display:inline-flex;align-items:center;gap:4px;min-height:30px;padding:0 8px;border-radius:999px;
-  border:1px solid var(--line);background:#fff;font-size:12px;font-weight:550;color:#33465c;
-  white-space:nowrap;flex:none;
-}
-.tchip .tdot{width:5px;height:5px;border-radius:50%;background:var(--c,#8492a6);flex:none}
-.tchip .n{font-size:10.5px;font-weight:600;color:#8b98a9;font-variant-numeric:tabular-nums}
-.tchip[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:#fff}
-.tchip[aria-pressed="true"] .n{color:rgba(255,255,255,.7)}
-.tchip[aria-pressed="true"] .tdot{background:#fff;opacity:.9}
 .toggles{display:flex;align-items:center;flex-wrap:wrap;gap:6px;flex:none;margin-left:0}
 .toggle{
   display:inline-flex;align-items:center;gap:6px;min-height:32px;padding:0 11px;border-radius:7px;
@@ -311,6 +303,9 @@ img{max-width:100%}
 }
 .calhead{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding:2px 4px 10px}
 .calmonthnav{display:inline-flex;align-items:center;gap:8px}
+/* the month name changes width ("May 2027" vs "September 2027"), so the label is
+   held at the widest one and centred: the arrows never shift under the pointer. */
+.calmonthnav #calmonth{display:inline-block;width:152px;text-align:center}
 .mnav{width:30px;height:30px;display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--line);background:#fff;border-radius:8px;color:var(--navy);font-size:19px;line-height:1;padding:0 0 2px}
 .mnav:hover:not(:disabled){background:#f1f5fa;border-color:#c5d1e0}
 .mnav:disabled{opacity:.35;cursor:default}
@@ -386,11 +381,13 @@ img{max-width:100%}
   font-size:17px;line-height:1.38;font-weight:600;margin:0;letter-spacing:-.008em;color:var(--navy);
   text-wrap:pretty;
 }
-.cardtitle{border:0;background:none;padding:0;text-align:left;width:100%;font:inherit;color:inherit;letter-spacing:inherit;font-weight:600}
+.cardtitle{display:inline;cursor:pointer;border:0;background:none;padding:0;text-align:left;font:inherit;color:inherit;letter-spacing:inherit;font-weight:600}
+.cardtitle:focus-visible{outline:2px solid var(--focus);outline-offset:2px;border-radius:3px}
 .cardtitle:hover{text-decoration:underline;text-underline-offset:3px}
 .orgline{
   display:inline-flex;align-items:center;gap:6px;border:0;background:none;padding:0;
-  font-size:13px;font-weight:550;color:var(--muted);text-align:left;max-width:100%;
+  font-size:13px;font-weight:550;color:var(--muted);text-align:left;
+  align-self:flex-start;width:-moz-fit-content;width:fit-content;max-width:100%;
 }
 .orgline span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .orgline .chev{font-size:15px;line-height:1;color:#a9b6c7;flex:none}
@@ -465,15 +462,9 @@ img{max-width:100%}
 .nlstatus{margin:0;font-size:13px;font-weight:600;color:#f3e2bd;min-height:0}
 .nlstatus:empty{display:none}
 
-/* ============ feedback ============ */
-.feedback{
-  margin-top:20px;background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);
-  padding:28px 32px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:32px;
-  box-shadow:var(--shadow);scroll-margin-top:190px;
-}
-.feedback h2{font-family:var(--serif);font-size:24px;font-weight:600;margin:0 0 8px;letter-spacing:-.01em}
-.feedback p{margin:0;color:var(--muted);font-size:14.5px;line-height:1.55;max-width:44ch}
-.feedback a{font-weight:600;color:var(--navy)}
+/* ============ write to us ============ */
+.organisers p a{font-weight:600;color:var(--navy)}
+.contrib-side{display:grid;gap:14px;align-content:start}
 .fbform{display:grid;gap:10px}
 .fbform label{display:grid;gap:6px;font-size:12.5px;font-weight:650;color:#3c4d63}
 .fbform textarea,.fbform input[type="email"]{
@@ -501,6 +492,7 @@ img{max-width:100%}
 .foot-list{list-style:none;margin:0;padding:0;display:grid;gap:7px}
 .foot-list button,.foot-list a{
   border:0;background:none;padding:0;font-size:13.5px;font-weight:500;color:#33465c;text-align:left;text-decoration:none;
+  justify-self:start;width:-moz-fit-content;width:fit-content;
 }
 .foot-list button:hover,.foot-list a:hover{color:var(--navy);text-decoration:underline;text-underline-offset:3px}
 .foot-legal{
@@ -586,7 +578,7 @@ img{max-width:100%}
 #sheet .closebtn{position:absolute;top:12px;right:14px;margin:0}
 .sheet h2{font-family:var(--serif);font-size:22px;line-height:1.24;font-weight:600;letter-spacing:-.01em;margin:10px 0 6px}
 .sheetorgrow{margin:0 0 16px}
-.orgbtn{display:inline-flex;align-items:center;gap:8px;border:0;background:none;padding:0;text-align:left;max-width:100%}
+.orgbtn{display:inline-flex;align-items:center;gap:8px;border:0;background:none;padding:0;text-align:left;width:-moz-fit-content;width:fit-content;max-width:100%}
 .orgbtn .org{font-size:13.5px;font-weight:600;color:var(--muted)}
 .orgbtn .chev{color:#a9b6c7;font-size:15px;line-height:1}
 .orgbtn:hover .org{color:var(--navy);text-decoration:underline;text-underline-offset:3px}
@@ -712,6 +704,7 @@ img{max-width:100%}
 
 /* ============ for organisers ============ */
 .organisers{
+  scroll-margin-top:96px;
   margin-top:44px;background:var(--card);border:1px solid var(--line);border-top:3px solid var(--gold);
   border-radius:var(--r-lg);padding:24px 30px 26px;box-shadow:var(--shadow);
   display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,.86fr);gap:30px;align-items:center;
@@ -905,11 +898,6 @@ img{max-width:100%}
   .seg{flex:0 0 auto;padding:2px}
   .seg button{min-height:32px;padding:0 11px;font-size:12.5px}
   .seg button svg{display:none}
-  .trow.trackrow{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding-bottom:2px}
-  .trow.trackrow::-webkit-scrollbar{display:none}
-  .trow.trackrow .trackchips{overflow:visible;flex:none;flex-wrap:nowrap;gap:5px}
-  .tchip{min-height:28px;font-size:12px;padding:0 10px}
-  .tracktag{display:none}
   .trow.filterstrip{flex-wrap:wrap;overflow:visible;gap:7px}
   .toggles{flex:1 1 100%;width:auto;justify-content:flex-start;flex-wrap:wrap;padding-left:0;margin-left:0;border-left:0}
   .filterbar-actions{flex:1 1 100%;margin-left:0}
@@ -922,6 +910,7 @@ img{max-width:100%}
   .calwrap{padding:10px 8px 8px;border-radius:12px}
   .calhead{padding:1px 6px 7px;flex-wrap:wrap;gap:2px}
   .calhead h2{font-size:16px}
+  .calmonthnav #calmonth{width:124px}
   .calhead p{font-size:11px;text-align:left;width:100%}
   .dow{gap:2px;padding-bottom:4px}
   .dow span{font-size:9px}
@@ -959,9 +948,7 @@ img{max-width:100%}
   .newsletter p{font-size:13.5px}
   .nlrow{flex-direction:column}
   .nlbtn{width:100%}
-  .feedback{grid-template-columns:1fr;padding:20px 18px;gap:16px;border-radius:12px}
-  .feedback h2{font-size:20px}
-  .feedback p{font-size:13.5px}
+  .contrib-side{gap:12px}
   .foot-inner{grid-template-columns:1fr 1fr;padding:24px 16px 16px;gap:20px}
   .foot-inner > div:first-child{grid-column:1/-1}
   .foot-legal{padding:12px 16px 22px;font-size:11px}
@@ -1084,10 +1071,6 @@ window.va = window.va || function () { (window.vaq = window.vaq || []).push(argu
 
   <div class="toolbar" id="browse">
     <div class="toolbar-inner">
-      <div class="trow trackrow">
-        <span class="tracktag" id="tracktag">Track</span>
-        <div class="trackchips" id="trackchips" role="group" aria-label="Industry track"></div>
-      </div>
       <div class="trow mainrow">
         <div class="field mdwrap" id="indfield">
           <span>Industry</span>
@@ -1188,20 +1171,34 @@ window.va = window.va || function () { (window.vaq = window.vaq || []).push(argu
   </div>
 
   <div class="container" id="bandrow">
-    <section class="organisers" id="organisers" aria-labelledby="fororgtitle">
+    <section class="organisers contrib" id="feedback" aria-labelledby="fororgtitle">
       <div>
-        <p class="eyebrow">For organisers</p>
-        <h2 id="fororgtitle">List your events</h2>
+        <p class="eyebrow">For organisers &amp; contributors</p>
+        <h2 id="fororgtitle">Submit or update a listing</h2>
         <p>Associations, chambers of commerce, universities and event teams: send us your event calendar and we will add it to the directory, with the date, venue and registration link people need. Every listing links straight to the organiser's own page.</p>
+        <p>Spotted a wrong date, a changed venue or a missing organisation? Write it here and we will open your email app, or send it straight to <a href="mailto:info@nzproevents.co.nz?subject=NZ%20Pro%20Events%20listing">info@nzproevents.co.nz</a>.</p>
         <p class="org-note">Submissions are checked against the organiser's own page before they are listed.</p>
         <p class="org-proof" id="orgproof"></p>
       </div>
-      <div class="org-actions">
-        <a class="org-primary" href="/submit/">Submit an event</a>
-        <button type="button" class="org-secondary" data-mail="fix">Report a correction</button>
-        <a class="org-link" href="/about/">How listings work</a>
+      <div class="contrib-side">
+        <form class="fbform" id="fbform">
+          <label for="fbmsg">Your message
+            <textarea id="fbmsg" placeholder="What should we add, fix or improve?" required></textarea>
+          </label>
+          <label for="fbemail">Your email <span style="color:var(--muted);font-weight:500">(optional, if you want a reply)</span>
+            <input type="email" id="fbemail" placeholder="you@example.com" autocomplete="email" inputmode="email" />
+          </label>
+          <button type="submit" class="fbbtn">Send feedback</button>
+          <p class="fbstatus" id="fbstatus" aria-live="polite"></p>
+        </form>
+        <div class="org-actions">
+          <a class="org-primary" href="/submit/">Submit an event</a>
+          <button type="button" class="org-secondary" data-mail="fix">Report a correction</button>
+          <a class="org-link" href="/about/">How listings work</a>
+        </div>
       </div>
     </section>
+
 
     <section class="band" id="newsletterband" aria-labelledby="nltitle" style="scroll-margin-top:150px">
       <div class="newsletter">
@@ -1227,22 +1224,7 @@ window.va = window.va || function () { (window.vaq = window.vaq || []).push(argu
       </div>
     </section>
 
-    <section class="feedback" id="feedback" aria-labelledby="fbtitle">
-      <div>
-        <h2 id="fbtitle">Report / Submit a listing</h2>
-        <p>Want your events added? <a href="/submit/">Use the Submit an event form</a>. Spotted a wrong date or a missing organisation? Send it to <a href="mailto:info@nzproevents.co.nz?subject=NZ%20Pro%20Events%20listing">info@nzproevents.co.nz</a>, or write it here and we'll open your email app.</p>
-      </div>
-      <form class="fbform" id="fbform">
-        <label for="fbmsg">Your message
-          <textarea id="fbmsg" placeholder="What should we add, fix or improve?" required></textarea>
-        </label>
-        <label for="fbemail">Your email <span style="color:var(--muted);font-weight:500">(optional, if you want a reply)</span>
-          <input type="email" id="fbemail" placeholder="you@example.com" autocomplete="email" inputmode="email" />
-        </label>
-        <button type="submit" class="fbbtn">Send feedback</button>
-        <p class="fbstatus" id="fbstatus" aria-live="polite"></p>
-      </form>
-    </section>
+
   </div>
 
   <section id="orgview" class="container orgview hidden" aria-label="Organisation events"></section>
@@ -1758,8 +1740,8 @@ function matches(e,ignoreMonth,ignoreType){
     if(!isSaved(e)) return false;
     if(state.view!=="list" && !ignoreMonth && e.month!==state.month) return false;
   }else if(!ignoreMonth && e.month!==state.month) return false;
-  if(state.tracks.length && state.tracks.indexOf(TRACK_OF[e.industry])<0) return false;
-  if(state.inds.length && state.inds.indexOf(e.industry)<0) return false;
+  var allowed=industryScope();
+  if(allowed && allowed.indexOf(e.industry)<0) return false;
   if(!ignoreType && state.types.length && !state.types.some(function(id){return e.tags.indexOf(id)>=0;})) return false;
   if(state.online && !e.online) return false;
   if(state.free && !e.free) return false;
@@ -1774,6 +1756,15 @@ function matches(e,ignoreMonth,ignoreType){
   }
   if(!matchesFeed(e)) return false;
   return true;
+}
+/* tracks and single industries combine into one allowed set: picking a track or
+   some of its industries widens the same filter rather than narrowing each other. */
+function industryScope(){
+  if(!state.tracks.length && !state.inds.length) return null;
+  var set={};
+  state.tracks.forEach(function(t){(TRACKS[t]?TRACKS[t].inds:[]).forEach(function(k){set[k]=1;});});
+  state.inds.forEach(function(k){set[k]=1;});
+  return Object.keys(set);
 }
 function filtered(){return EVENTS.filter(function(e){return matches(e,false,false);});}
 function anyFilter(){return state.types.length>0||state.online||state.free||state.cpd||state.elig.length>0||state.cities.length>0||state.q||state.inds.length>0||state.tracks.length>0||state.savedOnly||feedOnNow();}
@@ -1819,7 +1810,7 @@ function cardHtml(e,opts){
     dateBlock+
     '<div class="cardbody">'+
       '<span class="industry" style="--c:'+i.color+'"><i></i>'+esc(i.label)+'</span>'+
-      '<h3><button type="button" class="cardtitle" aria-label="'+esc(e.title)+' — view details">'+esc(e.title)+'</button></h3>'+
+      '<h3><span class="cardtitle" role="button" tabindex="0" data-open="'+e.id+'" aria-label="'+esc(e.title)+' — view details">'+esc(e.title)+'</span></h3>'+
       orgRow+
       '<span class="metaline"><span>'+clockSvg+esc(timeLabel(e))+'</span>'+
         '<span>'+(e.online?screenSvg:pinSvg)+esc(placeLabel(e))+'</span></span>'+
@@ -1971,27 +1962,20 @@ function openOrganiserMail(kind){
     TRACK_ORDER.map(function(t){
       var keys=indsInTrack(t);
       if(!keys.length) return "";
-      return '<div class="mgroup"><div class="mgroup-h" style="--c:'+TRACKS[t].color+'"><i aria-hidden="true"></i>'+esc(TRACKS[t].label)+'</div>'+
-        keys.map(function(k){
-          return '<label class="mchk"><input type="checkbox" data-mind="'+esc(k)+'" /><span>'+esc(INDUSTRIES[k].label)+'</span><span class="n">'+IND_COUNTS[k]+'</span></label>';
-        }).join("")+'</div>';
+      return '<div class="mgroup">'+
+        '<label class="mchk mtrack" style="--c:'+TRACKS[t].color+'"><input type="checkbox" data-mtrack="'+esc(t)+'" /><i aria-hidden="true"></i><span>'+esc(TRACKS[t].label)+'</span><span class="n">'+TRACK_COUNTS[t]+'</span></label>'+
+        '<div class="minds">'+keys.map(function(k){
+          return '<label class="mchk mind"><input type="checkbox" data-mind="'+esc(k)+'" /><span>'+esc(INDUSTRIES[k].label)+'</span><span class="n">'+IND_COUNTS[k]+'</span></label>';
+        }).join("")+'</div></div>';
     }).join("")+
-    (IND_UNTRACKED.length?'<div class="mgroup"><div class="mgroup-h"><i aria-hidden="true"></i>Other industries</div>'+
-      IND_UNTRACKED.map(function(k){
-        return '<label class="mchk"><input type="checkbox" data-mind="'+esc(k)+'" /><span>'+esc(INDUSTRIES[k].label)+'</span><span class="n">'+IND_COUNTS[k]+'</span></label>';
-      }).join("")+'</div>':"");
+    (IND_UNTRACKED.length?'<div class="mgroup">'+
+      '<div class="mgroup-h"><i aria-hidden="true"></i>Other industries</div>'+
+      '<div class="minds">'+IND_UNTRACKED.map(function(k){
+        return '<label class="mchk mind"><input type="checkbox" data-mind="'+esc(k)+'" /><span>'+esc(INDUSTRIES[k].label)+'</span><span class="n">'+IND_COUNTS[k]+'</span></label>';
+      }).join("")+'</div></div>':"");
   document.getElementById("cityopts").innerHTML=CITIES.map(function(c){
     return '<label class="mchk"><input type="checkbox" data-mcity="'+esc(c)+'" /><span>'+esc(c)+'</span><span class="n">'+CITY_COUNTS[c]+'</span></label>';
   }).join("");
-
-  document.getElementById("trackchips").innerHTML=
-    '<button type="button" class="tchip" data-track="all" aria-pressed="false">'+
-      '<span>All industries</span><span class="n">'+EVENTS.length+'</span></button>'+
-    TRACK_ORDER.map(function(t){
-      return '<button type="button" class="tchip" style="--c:'+TRACKS[t].color+'" data-track="'+esc(t)+'" aria-pressed="false">'+
-        '<i class="tdot" aria-hidden="true"></i><span>'+esc(TRACKS[t].label)+'</span>'+
-        '<span class="n">'+TRACK_COUNTS[t]+'</span></button>';
-    }).join("");
 
   document.getElementById("monthSel").innerHTML=MONTH_NAMES.map(function(name,i){
     var m=i+1;
@@ -2067,11 +2051,36 @@ function scrollToResults(){
 
 function syncMultiSelects(){
   var il=document.getElementById("indlabel"), cl=document.getElementById("citylabel");
-  if(il) il.textContent=state.inds.length===0?"All industries":(state.inds.length===1?(INDUSTRIES[state.inds[0]]?INDUSTRIES[state.inds[0]].label:state.inds[0]):state.inds.length+" selected");
+  var indN=state.inds.length, trN=state.tracks.length, picked=indN+trN;
+  if(il){
+    if(picked===0) il.textContent="All industries";
+    else if(picked>1) il.textContent=picked+" selected";
+    else if(trN===1) il.textContent=TRACKS[state.tracks[0]]?TRACKS[state.tracks[0]].label:state.tracks[0];
+    else il.textContent=INDUSTRIES[state.inds[0]]?INDUSTRIES[state.inds[0]].label:state.inds[0];
+  }
   if(cl) cl.textContent=state.cities.length===0?"All locations":(state.cities.length===1?state.cities[0]:state.cities.length+" selected");
   document.querySelectorAll("#indopts input[data-mind]").forEach(function(cb){
-    var k=cb.getAttribute("data-mind"), on=state.inds.indexOf(k)>=0;
-    cb.checked=on; if(cb.parentElement) cb.parentElement.classList.toggle("on",on);
+    var k=cb.getAttribute("data-mind");
+    var inTrack=state.tracks.indexOf(TRACK_OF[k])>=0;
+    var on=state.inds.indexOf(k)>=0;
+    /* a whole track already covers every industry in it, so the children show
+       as ticked and locked until that track is switched off */
+    cb.checked=on||inTrack;
+    cb.disabled=inTrack;
+    if(cb.parentElement){
+      cb.parentElement.classList.toggle("on",on||inTrack);
+      cb.parentElement.classList.toggle("implied",inTrack&&!on);
+    }
+  });
+  document.querySelectorAll("#indopts input[data-mtrack]").forEach(function(cb){
+    var t=cb.getAttribute("data-mtrack");
+    var keys=(TRACKS[t]?TRACKS[t].inds:[]);
+    var whole=state.tracks.indexOf(t)>=0;
+    var some=keys.filter(function(k){return state.inds.indexOf(k)>=0;}).length;
+    cb.checked=whole;
+    cb.indeterminate=!whole && some>0;
+    var lab=cb.parentElement;
+    if(lab){ lab.classList.toggle("on",whole); lab.classList.toggle("partial",!whole&&some>0); }
   });
   document.querySelectorAll("#cityopts input[data-mcity]").forEach(function(cb){
     var c=cb.getAttribute("data-mcity"), on=state.cities.indexOf(c)>=0;
@@ -2080,7 +2089,7 @@ function syncMultiSelects(){
   var tl=document.getElementById("typelabel");
   if(tl) tl.textContent=state.types.length===0?"All types":(state.types.length===1?(TYPE_BY_ID[state.types[0]]?TYPE_BY_ID[state.types[0]].label:state.types[0]):state.types.length+" selected");
   var ib=document.getElementById("indbtn"), cb2=document.getElementById("citybtn"), tb=document.getElementById("typebtn");
-  if(ib) ib.title=state.inds.length?state.inds.map(function(k){return INDUSTRIES[k]?INDUSTRIES[k].label:k;}).join(", "):"All industries";
+  if(ib) ib.title=(state.tracks.map(function(t){return TRACKS[t]?TRACKS[t].label+" track":t;}).concat(state.inds.map(function(k){return INDUSTRIES[k]?INDUSTRIES[k].label:k;}))).join(", ")||"All industries";
   if(cb2) cb2.title=state.cities.length?state.cities.join(", "):"All locations";
   if(tb) tb.title=state.types.length?state.types.map(function(id){return TYPE_BY_ID[id]?TYPE_BY_ID[id].label:id;}).join(", "):"All types";
 }
@@ -2142,10 +2151,6 @@ function render(){
   document.getElementById("resultline").textContent=parts.join("  ·  ")+"  ·  "+
     (state.view==="cal"?"tap a day for its events":"tap a card for details");
 
-  document.querySelectorAll("#trackchips .tchip").forEach(function(b){
-    var t=b.getAttribute("data-track");
-    b.setAttribute("aria-pressed",String(t==="all"?state.tracks.length===0:state.tracks.indexOf(t)>=0));
-  });
   document.querySelectorAll(".pick").forEach(function(b){
     var mode=b.getAttribute("data-mode");
     var sel=mode==="all"?state.inds.length===0:state.inds.indexOf(mode)>=0;
@@ -2895,6 +2900,12 @@ pickerOverlay.addEventListener("click",function(ev){ if(ev.target===pickerOverla
 cityOverlay.addEventListener("click",function(ev){ if(ev.target===cityOverlay) closeAllOverlays(); });
 dirOverlay.addEventListener("click",function(ev){ if(ev.target===dirOverlay) closeDir(); });
 document.addEventListener("keydown",function(ev){
+  var t=ev.target&&ev.target.closest?ev.target.closest(".cardtitle[data-open]"):null;
+  if(t && (ev.key==="Enter"||ev.key===" "||ev.key==="Spacebar")){
+    ev.preventDefault();
+    openSheet(byId[+t.getAttribute("data-open")]);
+    return;
+  }
   if(ev.key!=="Escape") return;
   if(document.querySelector("#indpop:not(.hidden), #citypop:not(.hidden), #typepop:not(.hidden)")){ closePops(); return; }
   if(overlay.classList.contains("open")) closeSheet();
@@ -3003,15 +3014,6 @@ document.addEventListener("click",function(ev){
 document.getElementById("monthSel").addEventListener("change",function(){
   state.month=+this.value; state.selDay=null; render();
 });
-document.getElementById("trackchips").addEventListener("click",function(ev){
-  var btn=ev.target.closest(".tchip");
-  if(!btn) return;
-  var t=btn.getAttribute("data-track");
-  if(t==="all") state.tracks=[];
-  else toggleArr(state.tracks,t);
-  state.selDay=null;
-  render();
-});
 function closePops(){
   ["indpop","citypop","typepop"].forEach(function(id){var p=document.getElementById(id); if(p) p.classList.add("hidden");});
   ["indbtn","citybtn","typebtn"].forEach(function(id){var b=document.getElementById(id); if(b) b.setAttribute("aria-expanded","false");});
@@ -3026,6 +3028,18 @@ document.getElementById("indbtn").addEventListener("click",function(ev){ ev.stop
 document.getElementById("citybtn").addEventListener("click",function(ev){ ev.stopPropagation(); togglePop("citybtn","citypop"); });
 document.getElementById("typebtn").addEventListener("click",function(ev){ ev.stopPropagation(); togglePop("typebtn","typepop"); });
 document.getElementById("indopts").addEventListener("change",function(ev){
+  var tr=ev.target.closest("input[data-mtrack]");
+  if(tr){
+    var t=tr.getAttribute("data-mtrack");
+    if(tr.checked){
+      if(state.tracks.indexOf(t)<0) state.tracks.push(t);
+      var keys=(TRACKS[t]?TRACKS[t].inds:[]);
+      state.inds=state.inds.filter(function(k){return keys.indexOf(k)<0;});
+    }else{
+      state.tracks=state.tracks.filter(function(x){return x!==t;});
+    }
+    state.selDay=null; render(); return;
+  }
   var cb=ev.target.closest("input[data-mind]"); if(!cb) return;
   toggleArr(state.inds,cb.getAttribute("data-mind")); state.selDay=null; render();
 });
