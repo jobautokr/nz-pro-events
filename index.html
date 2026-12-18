@@ -432,7 +432,6 @@ img{max-width:100%}
   color:#0f6652;background:#e7f5ef;border:1px solid #bfe1d3;border-radius:4px;padding:2.5px 7px;
 }
 .sheethead .cpdtag,.sheethead .freetag{margin-right:2px}
-.legend{margin:16px 2px 0;font-size:12px;color:#7d8b9d;display:flex;flex-wrap:wrap;align-items:center;gap:8px;line-height:1.7}
 .empty{
   background:var(--card);border:1px dashed #c9d4e2;border-radius:var(--r-md);padding:34px 20px;
   text-align:center;color:var(--muted);
@@ -601,6 +600,8 @@ img{max-width:100%}
 .row dt{flex:0 0 74px;color:var(--muted);font-weight:550}
 .row dd{margin:0;font-weight:550}
 .row dd .subdetail{display:block;color:var(--muted);font-weight:500;font-size:12.5px;margin-top:2px}
+.row dd a.mapslink{text-decoration:underline;text-underline-offset:3px;text-decoration-color:#b9c6d8}
+.row dd a.mapslink:hover{color:var(--navy);text-decoration-color:var(--navy)}
 .actions{display:grid;gap:8px}
 .btn{
   display:flex;align-items:center;justify-content:center;gap:8px;min-height:46px;border-radius:9px;
@@ -963,7 +964,6 @@ img{max-width:100%}
   .cardbody{gap:7px}
   .metaline{font-size:12px}
   .card .industry{font-size:10px}
-  .legend{font-size:11px;margin-top:10px}
 
   .band{margin-top:26px}
   .newsletter{grid-template-columns:1fr;padding:22px 18px;border-radius:12px;gap:16px}
@@ -1189,11 +1189,6 @@ window.va = window.va || function () { (window.vaq = window.vaq || []).push(argu
         <div class="grid" id="grid"></div>
       </div>
       <div id="daysection"></div>
-      <p class="legend">
-        <span class="elig member" style="display:inline-flex;vertical-align:middle">Members only</span>
-        <span class="elig student" style="display:inline-flex;vertical-align:middle">UoA students only</span>
-        <span id="legendnote"></span>
-      </p>
     </section>
     <section id="listview" class="hidden" aria-label="Event list"></section>
   </div>
@@ -1603,15 +1598,6 @@ function keyHash(s){
 }
 var byKey={}, byHash={};
 EVENTS.forEach(function(e){var k=eventKey(e); byKey[k]=e; byHash[keyHash(k)]=e;});
-(function legend(){
-  var mem=EVENTS.filter(function(e){return e.elig&&e.elig.kind==="member";});
-  var checked=mem.filter(function(e){return e.elig.checked;}).length;
-  var stu=EVENTS.filter(function(e){return e.elig&&e.elig.kind==="student";}).length;
-  document.getElementById("legendnote").textContent=
-    "show participation limits: "+mem.length+" member, invitation or role-restricted listings ("+checked+
-    " confirmed on the organiser's own page, the rest read from the listing title) and "+stu+
-    " student events. Confirm eligibility with the organiser before you register.";
-})();
 var byId={}; EVENTS.forEach(function(e){byId[e.id]=e;});
 var ORGS={};
 EVENTS.forEach(function(e){(ORGS[e.org]=ORGS[e.org]||[]).push(e);});
@@ -2853,14 +2839,19 @@ function reminderTag(e,days){
   var slug=e.title.toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"").slice(0,36);
   return "reminder-"+e.date+"-"+days+"d-"+slug;
 }
+function mapsUrl(e){var v=String(e.venue||'').trim();if(!v||/online|virtual events|virtual sessions|virtual or|hybrid|nationwide|variety of venues|mix of|not confirmed|to be confirmed|to be announced|\btbc\b|\btba\b/i.test(v))return '';if(e.online&&e.attendance!=='hybrid')return '';var q=v;if(e.city&&v.toLowerCase().indexOf(String(e.city).toLowerCase())<0)q+=', '+e.city;if(v.toLowerCase().indexOf('new zealand')<0)q+=', New Zealand';return 'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q);}
+function mapsLink(e,inner){var u=mapsUrl(e);return u?'<a class="mapslink" href="'+escRaw(u)+'" target="_blank" rel="noopener" aria-label="Open '+escRaw(e.venue)+' in Google Maps" title="Open in Google Maps">'+inner+'</a>':inner;}
 function openSheet(e){
   current=e; lastFocus=document.activeElement;
   var i=ind(e);
-  var where=e.online
-    ? "Online"+(e.venue&&e.venue!=="Online"?' <span class="subdetail">'+esc(e.venue)+'</span>':"")
-    : e.city
-      ? esc(e.city)+(e.venue?' <span class="subdetail">'+esc(e.venue)+'</span>':"")
-      : esc(e.venue||"Location not confirmed");
+  var where=mapsUrl(e)
+    ? mapsLink(e,(e.city?esc(e.city):esc(e.venue))+(e.city&&e.venue?' <span class="subdetail">'+esc(e.venue)+'</span>':""))
+      +(e.attendance==="hybrid"?' <span class="subdetail">Also online</span>':"")
+    : e.online
+      ? "Online"+(e.venue&&e.venue!=="Online"?' <span class="subdetail">'+esc(e.venue)+'</span>':"")
+      : e.city
+        ? esc(e.city)+(e.venue?' <span class="subdetail">'+esc(e.venue)+'</span>':"")
+        : esc(e.venue||"Location not confirmed");
   document.getElementById("sheetbody").innerHTML=
     '<div class="sheethead">'+
       '<span class="industry" style="--c:'+i.color+'"><i></i>'+esc(i.label)+'</span>'+
