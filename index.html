@@ -177,10 +177,6 @@ img{max-width:100%}
 }
 .searchfield input::placeholder{color:#93a1b3}
 .searchfield input:focus{border-color:var(--navy);outline:none;box-shadow:0 0 0 3px rgba(15,36,56,.08)}
-.panel-next{border-top:1px solid var(--line-soft);padding-top:10px}
-.panel-next .plabel{
-  margin:0 0 6px;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);
-}
 .nextlist{list-style:none;margin:0;padding:0;display:grid;gap:2px}
 .nextlist button{
   display:grid;grid-template-columns:38px minmax(0,1fr);gap:8px;align-items:baseline;width:100%;
@@ -190,8 +186,6 @@ img{max-width:100%}
 .nextlist .nd{font-size:12px;font-weight:700;color:var(--gold-ink);white-space:nowrap;font-variant-numeric:tabular-nums}
 .nextlist .nt{font-size:13.5px;font-weight:550;line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .panel-foot{margin:0;font-size:11.5px;color:#8b98a9;display:flex;align-items:center;gap:6px}
-.nextseeall{display:inline-flex;align-items:center;gap:4px;margin:8px 0 0;padding:0;border:0;background:none;font:inherit;font-size:12.5px;font-weight:650;color:var(--gold-ink);text-decoration:underline;text-underline-offset:2px;cursor:pointer}
-.nextseeall:hover{color:var(--navy)}
 
 /* ============ toolbar ============ */
 #browse{scroll-margin-top:72px}
@@ -222,6 +216,11 @@ img{max-width:100%}
 .field:focus-within{border-color:var(--navy);box-shadow:0 0 0 3px rgba(15,36,56,.07)}
 .field.grow{flex:1 1 auto}
 .field.mdwrap{position:relative}
+.tbsearch{flex:1 1 100%;min-width:0;gap:8px;cursor:text}
+.tbsearch svg{flex:none;color:#8492a6;pointer-events:none}
+.tbsearch input{flex:1 1 auto;min-width:0;height:100%;border:0;background:transparent;outline:none;padding:0;font-size:14px;color:var(--ink)}
+.tbsearch input::placeholder{color:#93a1b3}
+.tbsearch input::-webkit-search-cancel-button{cursor:pointer}
 .msel{
   display:inline-flex;align-items:center;min-width:0;border:0;background:transparent;
   font-size:14.5px;font-weight:550;color:inherit;padding:0 18px 0 0;cursor:pointer;white-space:nowrap;
@@ -894,8 +893,7 @@ img{max-width:100%}
   .hero-panel{padding:12px;gap:8px;border-radius:10px}
   .panel-label{font-size:10px}
   .panel-label span{font-size:10px}
-  .panel-next,.panel-foot{display:none}
-  .hero-panel.filtering .panel-next{display:block}
+  .panel-foot{display:none}
   .searchfield input{height:42px;font-size:14.5px}
 
   /* toolbar: two field rows + one horizontally scrolling filter strip */
@@ -907,6 +905,8 @@ img{max-width:100%}
   .field{flex:1 1 calc(50% - 4px);height:40px;padding:0 8px 0 10px;min-width:0}
   .trow.mainrow .field.mdwrap{flex:1 1 calc(21% - 6px);padding:0 4px 0 8px;height:38px}
   .trow.mainrow .field:not(.mdwrap){flex:1 1 calc(37% - 6px);padding:0 4px 0 8px;height:38px}
+  .trow.searchrow .tbsearch{flex:1 1 100%;padding:0 10px;height:40px}
+  .trow.searchrow .tbsearch input{font-size:14px}
   .trow.mainrow .msel{font-size:12.5px;padding-right:13px}
   .trow.mainrow .msel .msellbl{max-width:58px}
   .trow.mainrow .field select{font-size:12.5px;min-width:0;padding-right:13px}
@@ -1059,17 +1059,8 @@ window.va = window.va || function () { (window.vaq = window.vaq || []).push(argu
         <ul class="hero-stats" id="herstats"></ul>
       </div>
       <div class="hero-panel">
-        <p class="panel-label">Search the calendar <span id="panelmonth"></span></p>
-        <label class="searchfield">
-          <span class="sr">Search events, organisers and places</span>
-          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-          <input type="search" id="q" placeholder="Keyword, organiser or city…" autocomplete="off" />
-        </label>
-        <div class="panel-next">
-          <p class="plabel" id="nextlabel">Next up</p>
-          <ul class="nextlist" id="nextup"></ul>
-          <button type="button" class="nextseeall hidden" id="nextseeall">See all in calendar &darr;</button>
-        </div>
+        <p class="panel-label">Next up <span id="panelmonth"></span></p>
+        <ul class="nextlist" id="nextup"></ul>
         <p class="panel-foot">
           <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7.5v5l3.5 2"/></svg>
           Listings checked 18 December 2026
@@ -1095,6 +1086,12 @@ window.va = window.va || function () { (window.vaq = window.vaq || []).push(argu
 
   <div class="toolbar" id="browse">
     <div class="toolbar-inner">
+      <div class="trow searchrow">
+        <label class="field tbsearch">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <input type="search" id="q" placeholder="Search events, organisers, cities..." autocomplete="off" aria-label="Search events, organisers, cities" />
+        </label>
+      </div>
       <div class="trow mainrow">
         <div class="field mdwrap" id="indfield">
           <span>Industry</span>
@@ -2045,43 +2042,29 @@ function searchMatches(){
   return EVENTS.filter(function(e){return matches(e,true,false);});
 }
 function renderNextUp(list){
-  var searching=!!state.q;
-  var all=searching?searchMatches():null;
-  var active=anyFilter();
-  var pool=searching?all:(active?list:EVENTS.filter(function(e){return e.month===state.month;}));
-  var items=pool.slice(0,2);
-  var n=searching?all.length:list.length;
-  document.getElementById("nextlabel").textContent=(searching||active)
-    ? ("Matching · "+n+(n===1?" event":" events")+(searching?" in all months":""))
-    : ("Next up in "+MONTHS[state.month].name);
+  var items=list.slice(0,2);
   document.getElementById("nextup").innerHTML=items.map(function(e){
     return '<li><button type="button" data-id="'+e.id+'"><span class="nd">'+
       esc(new Date(2027,e.month-1,e.day).toLocaleDateString("en-NZ",{day:"numeric",month:"short"}))+
       '</span><span class="nt">'+esc(e.title)+'</span></button></li>';
   }).join("")||('<li style="color:var(--muted);font-size:13px;padding:4px 0">'+
-    (searching?"No event matches “"+esc(state.q)+"” anywhere in 2027. Check the spelling or try a broader word.":
-     active?"No events match these filters in "+MONTHS[state.month].name+". Try another month or clear a filter.":"Nothing scheduled — try another month.")+'</li>');
-  var see=document.getElementById("nextseeall");
-  if(see) see.classList.toggle("hidden",!(searching||active));
-  var panel=document.querySelector(".hero-panel");
-  if(panel) panel.classList.toggle("filtering",active);
+    (anyFilter()?"No events match these filters in "+MONTHS[state.month].name+". Try another month or clear a filter.":
+     "Nothing scheduled in "+MONTHS[state.month].name+". Try another month.")+'</li>');
 }
 function jumpToFirstMatch(){
+  /* a keyword search looks through the whole year: when the month on screen has
+     no hit but another month does, move to the nearest matching month */
   if(!state.q) return false;
   var hits=searchMatches();
   if(!hits.length) return false;
   if(hits.some(function(e){return e.month===state.month;})) return false;
-  var month=hits[0].month;
-  state.month=month; state.selDay=hits[0].day;
-  render();
+  var best=hits[0], bestDist=Math.abs(best.month-state.month);
+  hits.forEach(function(e){
+    var d=Math.abs(e.month-state.month);
+    if(d<bestDist||(d===bestDist&&e.month>best.month)){ best=e; bestDist=d; }
+  });
+  state.month=best.month; state.selDay=best.day;
   return true;
-}
-function scrollToResults(){
-  jumpToFirstMatch();
-  var t=document.getElementById("browse");
-  if(!t) return;
-  var reduce=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  t.scrollIntoView({behavior:reduce?"auto":"smooth",block:"start"});
 }
 
 function syncMultiSelects(){
@@ -2168,9 +2151,7 @@ function render(){
   if(monthNext) monthNext.disabled=(state.month>=12);
   document.getElementById("panelmonth").textContent=state.savedOnly
     ? "Saved "+list.length
-    : state.q
-      ? searchMatches().length+" in all months"
-      : MONTHS[state.month].name+" "+list.length+" events";
+    : MONTHS[state.month].name+" · "+list.length+(list.length===1?" event":" events");
   renderFilterBar();
   renderTypeChips();
   renderNextUp(list);
@@ -3037,7 +3018,6 @@ document.addEventListener("click",function(ev){
   }
   var nextBtn=ev.target.closest("#nextup [data-id]");
   if(nextBtn){ openSheet(byId[+nextBtn.getAttribute("data-id")]); return; }
-  if(ev.target.closest("#nextseeall")){ scrollToResults(); return; }
   var dayBtn=ev.target.closest(".day.has");
   if(dayBtn){ state.selDay=+dayBtn.getAttribute("data-day"); render(); return; }
   if(ev.target.closest("[data-clear]")){ clearFilters(); return; }
@@ -3197,19 +3177,19 @@ function clearFilters(){
   render();
 }
 document.getElementById("clear").addEventListener("click",clearFilters);
-document.getElementById("q").addEventListener("input",function(){
-  state.q=this.value.trim().toLowerCase();
+function applySearchInput(el){
+  state.q=el.value.trim().toLowerCase();
   state.selDay=null;
+  jumpToFirstMatch();
   render();
-});
+}
+document.getElementById("q").addEventListener("input",function(){ applySearchInput(this); });
+document.getElementById("q").addEventListener("search",function(){ applySearchInput(this); });
 document.getElementById("q").addEventListener("keydown",function(ev){
   if(ev.key!=="Enter"||ev.isComposing) return;
   ev.preventDefault();
-  state.q=this.value.trim().toLowerCase();
-  state.selDay=null;
-  render();
+  applySearchInput(this);
   this.blur();
-  scrollToResults();
 });
 document.getElementById("horizonprev").addEventListener("click",function(){
   if(horizonPage>0){ horizonPage--; drawHorizon(); }
