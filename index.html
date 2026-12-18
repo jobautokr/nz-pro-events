@@ -2098,13 +2098,14 @@ function syncMultiSelects(){
     var k=cb.getAttribute("data-mind");
     var inTrack=state.tracks.indexOf(TRACK_OF[k])>=0;
     var on=state.inds.indexOf(k)>=0;
-    /* a whole track already covers every industry in it, so the children show
-       as ticked and locked until that track is switched off */
+    /* a whole track covers every industry in it, so the children show as
+       ticked, but they stay enabled: unticking one expands the track into
+       the remaining industries instead of forcing the whole track off */
     cb.checked=on||inTrack;
-    cb.disabled=inTrack;
+    cb.disabled=false;
     if(cb.parentElement){
       cb.parentElement.classList.toggle("on",on||inTrack);
-      cb.parentElement.classList.toggle("implied",inTrack&&!on);
+      cb.parentElement.classList.toggle("implied",false);
     }
   });
   document.querySelectorAll("#indopts input[data-mtrack]").forEach(function(cb){
@@ -3109,7 +3110,23 @@ document.getElementById("indopts").addEventListener("change",function(ev){
     state.selDay=null; render(); return;
   }
   var cb=ev.target.closest("input[data-mind]"); if(!cb) return;
-  toggleArr(state.inds,cb.getAttribute("data-mind")); state.selDay=null; render();
+  var k=cb.getAttribute("data-mind"), trk=TRACK_OF[k];
+  if(trk && state.tracks.indexOf(trk)>=0){
+    state.tracks=state.tracks.filter(function(x){return x!==trk;});
+    indsInTrack(trk).forEach(function(x){
+      if(x!==k && state.inds.indexOf(x)<0) state.inds.push(x);
+    });
+  }else{
+    toggleArr(state.inds,k);
+    if(trk){
+      var keys=indsInTrack(trk);
+      if(keys.length && keys.every(function(x){return state.inds.indexOf(x)>=0;})){
+        state.inds=state.inds.filter(function(x){return keys.indexOf(x)<0;});
+        if(state.tracks.indexOf(trk)<0) state.tracks.push(trk);
+      }
+    }
+  }
+  state.selDay=null; render();
 });
 document.getElementById("cityopts").addEventListener("change",function(ev){
   var cb=ev.target.closest("input[data-mcity]"); if(!cb) return;
@@ -3121,7 +3138,7 @@ document.getElementById("typeopts").addEventListener("change",function(ev){
 });
 document.getElementById("indpop").addEventListener("click",function(ev){
   if(!ev.target.closest("[data-mpopall],[data-mpopclear]")) return;
-  state.inds=[]; state.selDay=null; render();
+  state.inds=[]; state.tracks=[]; state.selDay=null; render();
 });
 document.getElementById("citypop").addEventListener("click",function(ev){
   if(!ev.target.closest("[data-mpopall],[data-mpopclear]")) return;
