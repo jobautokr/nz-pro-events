@@ -138,8 +138,7 @@ img{max-width:100%}
 .hero{margin-top:16px}
 .hero-card{
   position:relative;background:var(--navy);color:#fff;border-radius:16px;
-  padding:26px 32px 24px;display:grid;grid-template-columns:minmax(0,1.42fr) minmax(330px,.58fr);gap:38px;
-  overflow:hidden;
+  padding:30px 32px 28px;overflow:hidden;
 }
 .hero-card::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:var(--gold);opacity:.9}
 .eyebrow{
@@ -158,17 +157,8 @@ img{max-width:100%}
 .hero-stats li:last-child{border-right:0;margin-right:0;padding-right:0}
 .hero-stats b{font-size:19px;font-weight:650;letter-spacing:-.01em;font-variant-numeric:tabular-nums}
 .hero-stats span{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:rgba(255,255,255,.6);font-weight:600}
-
-.hero-panel{
-  background:#fff;border-radius:12px;padding:14px 16px;color:var(--ink);
-  display:flex;flex-direction:column;gap:10px;align-self:start;
-  box-shadow:0 10px 30px rgba(4,14,26,.22);
-}
-.panel-label{
-  display:flex;align-items:center;justify-content:space-between;gap:10px;
-  margin:0;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);
-}
-.panel-label span{font-weight:600;letter-spacing:.04em;text-transform:none;color:#8b98a9;font-size:11.5px}
+.hero-checked{margin:18px 0 0;font-size:12px;color:rgba(255,255,255,.55);display:flex;align-items:center;gap:6px}
+.hero-checked svg{flex:none;opacity:.8}
 .searchfield{position:relative;display:block}
 .searchfield svg{position:absolute;left:12px;top:50%;transform:translateY(-50%);color:#8492a6;pointer-events:none}
 .searchfield input{
@@ -177,15 +167,6 @@ img{max-width:100%}
 }
 .searchfield input::placeholder{color:#93a1b3}
 .searchfield input:focus{border-color:var(--navy);outline:none;box-shadow:0 0 0 3px rgba(15,36,56,.08)}
-.nextlist{list-style:none;margin:0;padding:0;display:grid;gap:2px}
-.nextlist button{
-  display:grid;grid-template-columns:38px minmax(0,1fr);gap:8px;align-items:baseline;width:100%;
-  text-align:left;border:0;background:none;border-radius:6px;padding:5px 7px;margin:0 -7px;
-}
-.nextlist button:hover{background:#f4f7fb}
-.nextlist .nd{font-size:12px;font-weight:700;color:var(--gold-ink);white-space:nowrap;font-variant-numeric:tabular-nums}
-.nextlist .nt{font-size:13.5px;font-weight:550;line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.panel-foot{margin:0;font-size:11.5px;color:#8b98a9;display:flex;align-items:center;gap:6px}
 
 /* ============ toolbar ============ */
 #browse{scroll-margin-top:72px}
@@ -199,6 +180,7 @@ img{max-width:100%}
 .trow{display:flex;align-items:center;gap:10px}
 .trow + .trow{margin-top:9px}
 .trow.mainrow{flex-wrap:wrap;gap:7px}
+.trow-actions{display:contents}
 .field{
   display:flex;align-items:center;gap:8px;height:40px;padding:0 10px 0 12px;
   background:#fff;border:1px solid var(--line);border-radius:9px;flex:0 1 auto;min-width:0;
@@ -840,7 +822,7 @@ img{max-width:100%}
 
 /* ============ responsive ============ */
 @media (max-width:1120px){
-  .hero-card{grid-template-columns:minmax(0,1.3fr) minmax(300px,.7fr);gap:28px;padding:24px 26px}
+  .hero-card{padding:24px 26px}
   .hero h1{font-size:clamp(28px,3.1vw,38px)}
   .brand{gap:10px}
 }
@@ -879,27 +861,23 @@ img{max-width:100%}
 
   /* hero: copy + search only, so the calendar reaches the first screen */
   .hero{margin-top:12px}
-  .hero-card{padding:18px 18px 16px;border-radius:12px;gap:16px;grid-template-columns:minmax(0,1fr)}
+  .hero-card{padding:20px 18px 18px;border-radius:12px}
   .hero-card::before{height:2px}
   .eyebrow{font-size:10px;letter-spacing:.13em;margin:0 0 8px}
   .eyebrow::before{width:14px}
   .hero h1{font-size:clamp(25px,7.2vw,30px);line-height:1.08;margin:0 0 8px}
   .lede{font-size:13px;line-height:1.45;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
-  .hero-stats{margin-top:14px;flex-wrap:nowrap}
+  .hero-stats{margin-top:16px;flex-wrap:wrap;row-gap:9px}
   .hero-stats li{padding-right:12px;margin-right:12px}
-  .hero-stats li:nth-child(3),.hero-stats li:nth-child(4){display:none}
   .hero-stats b{font-size:15px}
   .hero-stats span{font-size:10px}
-  .hero-panel{padding:12px;gap:8px;border-radius:10px}
-  .panel-label{font-size:10px}
-  .panel-label span{font-size:10px}
-  .panel-foot{display:none}
+  .hero-checked{margin-top:14px;font-size:11px}
   .searchfield input{height:42px;font-size:14.5px}
 
   /* toolbar: two field rows + one horizontally scrolling filter strip */
   #browse{scroll-margin-top:64px}
   .toolbar{position:static;margin-top:12px;background:transparent;border-bottom:0}
-  .toolbar-inner{padding:0}
+  .toolbar-inner{padding:0 16px}
   .trow{flex-wrap:wrap;gap:7px}
   .trow + .trow{margin-top:7px}
   .field{flex:1 1 calc(50% - 4px);height:40px;padding:0 8px 0 10px;min-width:0}
@@ -923,7 +901,7 @@ img{max-width:100%}
   .trow.mainrow .seg button{padding:0 9px}
   .trow.mainrow .seg button svg{display:block;width:15px;height:15px}
   .trow.mainrow .seglbl{display:none}
-  .trow.mainrow .savedtext,.trow.mainrow .copytext,.trow.mainrow .fset{display:none}
+  .trow.mainrow .savedtext,.trow.mainrow .fset{display:none}
   .trow.mainrow .savedtoggle,.trow.mainrow .pillbtn{gap:4px}
   .trow.mainrow .savedtoggle,.trow.mainrow .pillbtn,.trow.mainrow #clear{flex:0 0 auto}
   .toggle{min-height:30px;font-size:12px;padding:0 9px}
@@ -1006,6 +984,29 @@ img{max-width:100%}
   .organisers p{font-size:13.5px}
   .band{margin-top:12px}
 }
+/* phones: the four main dropdowns sit in a 2 x 2 grid so no label is cut off,
+   and the view, filter and saved controls fit on one clean row beneath them */
+@media (max-width:640px){
+  .trow.mainrow{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;align-items:stretch}
+  .trow.mainrow > .field,
+  .trow.mainrow > .field:not(.mdwrap),
+  .trow.mainrow > .field.mdwrap{width:auto;min-width:0;height:44px;padding:0 8px 0 12px;flex:none}
+  .trow.mainrow > .field .msel{width:100%;font-size:14px;padding-right:22px}
+  .trow.mainrow > .field .msel .msellbl{max-width:none;font-size:14px}
+  .trow.mainrow > .field select{width:100%;min-width:0;max-width:none;font-size:14px;padding-right:22px}
+  .trow.mainrow .trow-actions{grid-column:1/-1;display:flex;align-items:center;gap:6px;flex-wrap:wrap;min-width:0}
+  .trow.mainrow .trow-actions .seg{flex:0 0 auto;padding:2px}
+  .trow.mainrow .trow-actions .seg button{min-height:36px;padding:0 10px;font-size:12.5px}
+  .trow.mainrow .trow-actions .seg button svg{display:block;width:15px;height:15px}
+  .trow.mainrow .trow-actions .field,
+  .trow.mainrow .trow-actions .field.mdwrap{flex:0 0 auto;width:auto;height:36px;padding:0 6px 0 10px;min-width:0}
+  .trow.mainrow .trow-actions .msel{font-size:12.5px;padding-right:14px;max-width:100%}
+  .trow.mainrow .trow-actions .filterbtn{padding-right:14px}
+  .trow.mainrow .trow-actions .savedtoggle,
+  .trow.mainrow .trow-actions .pillbtn{min-height:36px;font-size:12.5px;padding:0 10px;gap:5px;flex:0 0 auto}
+  .trow.mainrow .trow-actions .savedtoggle svg{width:15px;height:15px}
+  .trow.mainrow .trow-actions .clearbtn{font-size:12.5px;padding:4px 2px}
+}
 @media (max-width:420px){
   .brand{gap:9px}
   .brand-logo{width:26px;height:26px}
@@ -1057,14 +1058,7 @@ window.va = window.va || function () { (window.vaq = window.vaq || []).push(argu
         <h1 id="herotitle">Professional events,<br /><em>one calendar.</em></h1>
         <p class="lede">Conferences, webinars, workshops and networking nights from New Zealand’s professional bodies and universities, month by month.</p>
         <ul class="hero-stats" id="herstats"></ul>
-      </div>
-      <div class="hero-panel">
-        <p class="panel-label">Next up <span id="panelmonth"></span></p>
-        <ul class="nextlist" id="nextup"></ul>
-        <p class="panel-foot">
-          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7.5v5l3.5 2"/></svg>
-          Listings checked 19 December 2026
-        </p>
+        <p class="hero-checked"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7.5v5l3.5 2"/></svg>Listings checked 19 December 2026</p>
       </div>
     </section>
   </div>
@@ -1130,6 +1124,7 @@ window.va = window.va || function () { (window.vaq = window.vaq || []).push(argu
           </div>
         </div>
         <label class="field"><span>Month</span><select id="monthSel" aria-label="Month"></select></label>
+        <div class="trow-actions">
         <div class="seg" role="group" aria-label="View">
           <button type="button" id="vcal" aria-pressed="true">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>
@@ -1161,8 +1156,8 @@ window.va = window.va || function () { (window.vaq = window.vaq || []).push(argu
         <button type="button" class="pillbtn gold feedbtn" id="feedtoggle" aria-pressed="false" title="Set up filters you can switch on in one tap">Set up My Feed</button>
         <button type="button" class="pillbtn hidden feedbtn" id="feededit" title="Change the filters in My Feed">Edit</button>
         <button type="button" class="pillbtn hidden" id="savedics" title="Download all saved events as one calendar file">Download .ics</button>
-        <button type="button" class="pillbtn" id="copylink" title="Copy a link that restores your saved events and My Feed on another device">Copy<span class="copytext"> link</span></button>
         <button type="button" class="clearbtn hidden" id="clear">Clear</button>
+        </div>
       </div>
     </div>
   </div>
@@ -1255,7 +1250,7 @@ window.va = window.va || function () { (window.vaq = window.vaq || []).push(argu
   <div class="foot-inner">
     <div>
       <p class="foot-brand">NZ Professional Events</p>
-      <p><span id="footcount">964 verified 2027 listings from 245 organisations</span>, checked 18 December 2026 — the NZ Law Society, Property Council NZ, regional chambers of commerce, medical colleges, universities and student associations. Full details stay on each organiser's page.</p>
+      <p><span id="footcount">964 verified 2027 listings from 245 organisations</span>, checked 19 December 2026 — the NZ Law Society, Property Council NZ, regional chambers of commerce, medical colleges, universities and student associations. Full details stay on each organiser's page.</p>
     </div>
     <div>
       <p class="foot-h">Browse</p>
@@ -1337,7 +1332,7 @@ window.va = window.va || function () { (window.vaq = window.vaq || []).push(argu
     <div class="sheet-head">
       <div>
         <h2 id="feedtitle">My Feed</h2>
-        <p>Pick any mix of tracks, industries, cities and conditions. Your choices stay on this device, and you can share them with a link.</p>
+        <p>Pick any mix of tracks, industries, cities and conditions. Your choices stay on this device.</p>
       </div>
       <button type="button" class="closebtn" id="feedclose" aria-label="Close">✕</button>
     </div>
@@ -1745,7 +1740,26 @@ function matchesFeed(e){
 }
 
 /* ---------- state ---------- */
-var state={month:2,view:"cal",tracks:[],types:[],inds:[],cities:[],online:false,free:false,cpd:false,elig:[],q:"",selDay:null,org:null,savedOnly:false};
+/* On phones the list is the opening view so the first screen shows event
+   titles and details. A ?view= parameter or a view the visitor picked before
+   wins; desktop stays on the calendar. */
+function initialViewMode(){
+  try{
+    var v=new URLSearchParams(window.location.search).get("view");
+    if(v==="list"||v==="cal") return v;
+  }catch(err){}
+  var saved=lsGet("nzpe_view_v1");
+  if(saved==="list"||saved==="cal") return saved;
+  return window.matchMedia&&window.matchMedia("(max-width:768px)").matches?"list":"cal";
+}
+function rememberView(v){
+  lsSet("nzpe_view_v1",v);
+  try{
+    var u=new URL(window.location.href);
+    if(u.searchParams.get("view")!==v){ u.searchParams.set("view",v); window.history.replaceState(null,"",u.toString()); }
+  }catch(err){}
+}
+var state={month:2,view:initialViewMode(),tracks:[],types:[],inds:[],cities:[],online:false,free:false,cpd:false,elig:[],q:"",selDay:null,org:null,savedOnly:false};
 
 function matches(e,ignoreMonth,ignoreType){
   if(state.savedOnly){
@@ -2041,16 +2055,6 @@ function searchMatches(){
   /* a keyword search looks through the whole year, not just the month on screen */
   return EVENTS.filter(function(e){return matches(e,true,false);});
 }
-function renderNextUp(list){
-  var items=list.slice(0,2);
-  document.getElementById("nextup").innerHTML=items.map(function(e){
-    return '<li><button type="button" data-id="'+e.id+'"><span class="nd">'+
-      esc(new Date(2027,e.month-1,e.day).toLocaleDateString("en-NZ",{day:"numeric",month:"short"}))+
-      '</span><span class="nt">'+esc(e.title)+'</span></button></li>';
-  }).join("")||('<li style="color:var(--muted);font-size:13px;padding:4px 0">'+
-    (anyFilter()?"No events match these filters in "+MONTHS[state.month].name+". Try another month or clear a filter.":
-     "Nothing scheduled in "+MONTHS[state.month].name+". Try another month.")+'</li>');
-}
 function jumpToFirstMatch(){
   /* a keyword search looks through the whole year: when the month on screen has
      no hit but another month does, move to the nearest matching month */
@@ -2139,22 +2143,14 @@ function render(){
   document.getElementById("feedtoggle").innerHTML=feedN?("My Feed (<span id=\"feedcount\">"+feedN+"</span>)"):'<span class="fset">Set up </span>My Feed';
   document.getElementById("feedtoggle").title=feedN?(feedOnNow()?"My Feed is on — press to switch it off":"Press to apply your saved My Feed filters"):"Choose a few filters once, then switch them on in one tap";
   document.getElementById("feededit").classList.toggle("hidden",!feedN);
-  var copy=document.getElementById("copylink");
-  var shareable=savedList.length>0||feedN>0;
-  copy.disabled=!shareable;
-  copy.title=shareable?"Copy a link that restores your saved events and My Feed on another device":"Save an event or set up My Feed first — there is nothing to put in a link yet";
   document.getElementById("calview").classList.toggle("hidden",state.view!=="cal");
   document.getElementById("listview").classList.toggle("hidden",state.view!=="list");
   document.getElementById("calmonth").textContent=MONTHS[state.month].name+" 2027";
   var monthPrev=document.getElementById("monthprev"), monthNext=document.getElementById("monthnext");
   if(monthPrev) monthPrev.disabled=(state.month<=1);
   if(monthNext) monthNext.disabled=(state.month>=12);
-  document.getElementById("panelmonth").textContent=state.savedOnly
-    ? "Saved "+list.length
-    : MONTHS[state.month].name+" · "+list.length+(list.length===1?" event":" events");
   renderFilterBar();
   renderTypeChips();
-  renderNextUp(list);
 
   var parts=[];
   if(state.savedOnly) parts.push(list.length+" saved event"+(list.length===1?"":"s"));
@@ -2469,38 +2465,12 @@ document.getElementById("savedics").addEventListener("click",function(){
 });
 
 /* Share link (saved events + My Feed preferences) */
-function b64urlEncode(str){
-  var bytes=new TextEncoder().encode(str), bin="";
-  for(var i=0;i<bytes.length;i++) bin+=String.fromCharCode(bytes[i]);
-  return btoa(bin).replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/,"");
-}
 function b64urlDecode(str){
   var x=String(str).replace(/-/g,"+").replace(/_/g,"/");
   while(x.length%4) x+="=";
   var bin=atob(x), bytes=new Uint8Array(bin.length);
   for(var i=0;i<bin.length;i++) bytes[i]=bin.charCodeAt(i);
   return new TextDecoder().decode(bytes);
-}
-function shareUrlNow(){
-  var payload={v:1,s:savedList.map(function(k){return keyHash(k);}),f:feedToShare(feedPrefs)};
-  return window.location.origin+window.location.pathname+"?m="+b64urlEncode(JSON.stringify(payload));
-}
-function copyFallback(url){
-  var ta=document.createElement("textarea");
-  ta.value=url; ta.setAttribute("readonly",""); ta.style.position="fixed"; ta.style.left="-9999px"; ta.style.top="0";
-  document.body.appendChild(ta); ta.focus(); ta.select();
-  var ok=false; try{ok=document.execCommand("copy");}catch(err){}
-  ta.remove();
-  if(ok) toast("Link copied. Open it on another device to restore your saved events and My Feed.");
-  else window.prompt("Copy this link to restore your saved events and My Feed:",url);
-}
-function copyMyLink(){
-  var url=shareUrlNow();
-  if(navigator.clipboard&&navigator.clipboard.writeText){
-    navigator.clipboard.writeText(url).then(function(){
-      toast("Link copied. Open it on another device to restore your saved events and My Feed.");
-    },function(){copyFallback(url);});
-  }else copyFallback(url);
 }
 function parseShareParam(){
   var raw=null;
@@ -2541,13 +2511,6 @@ function showShareNotice(imported,added){
   });
   document.getElementById("sharenoticedismiss").addEventListener("click",function(){ el.classList.add("hidden"); });
 }
-document.getElementById("copylink").addEventListener("click",function(){
-  if(savedList.length===0&&feedRules(feedPrefs)===0){
-    toast("Save an event or set up My Feed first, then this link can carry them to another device.");
-    return;
-  }
-  copyMyLink();
-});
 function initPersonal(){
   loadSaved();
   loadFeed();
@@ -2958,7 +2921,7 @@ function scrollToEl(el,offset){
 }
 function goToCalendar(){
   if(state.org){ state.org=null; if(parseOrgHash()) pushHash("#"); render(); }
-  state.view="cal"; render();
+  state.view="cal"; rememberView("cal"); render();
   scrollToEl(document.getElementById("browse"),70);
   document.getElementById("vcal").focus({preventScroll:true});
 }
@@ -3016,8 +2979,6 @@ document.addEventListener("click",function(ev){
     render();
     return;
   }
-  var nextBtn=ev.target.closest("#nextup [data-id]");
-  if(nextBtn){ openSheet(byId[+nextBtn.getAttribute("data-id")]); return; }
   var dayBtn=ev.target.closest(".day.has");
   if(dayBtn){ state.selDay=+dayBtn.getAttribute("data-day"); render(); return; }
   if(ev.target.closest("[data-clear]")){ clearFilters(); return; }
@@ -3141,8 +3102,8 @@ document.getElementById("monthprev").addEventListener("click",function(){
 document.getElementById("monthnext").addEventListener("click",function(){
   if(state.month<12){ state.month++; state.selDay=null; render(); }
 });
-document.getElementById("vcal").addEventListener("click",function(){state.view="cal";render();});
-document.getElementById("vlist").addEventListener("click",function(){state.view="list";render();});
+document.getElementById("vcal").addEventListener("click",function(){state.view="cal";rememberView("cal");render();});
+document.getElementById("vlist").addEventListener("click",function(){state.view="list";rememberView("list");render();});
 
 document.getElementById("condopts").addEventListener("change",function(ev){
   var cb=ev.target.closest("input[data-mcond]"); if(!cb) return;
