@@ -1,79 +1,264 @@
 <!doctype html>
-<html lang="en-NZ"><head><meta charset="utf-8">
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>About | NZ Pro Events</title>
-<meta name="description" content="About NZ Pro Events: an independent directory of New Zealand professional events, and how the listings are compiled.">
+<meta name="description" content="About NZ Pro Events: a free, independent calendar of New Zealand professional events, made in Auckland to help people find where to start.">
 <link rel="canonical" href="https://www.nzproevents.co.nz/about/">
 <meta property="og:title" content="About | NZ Pro Events">
-<meta property="og:description" content="About NZ Pro Events: an independent directory of New Zealand professional events, and how the listings are compiled.">
+<meta property="og:description" content="About NZ Pro Events: a free, independent calendar of New Zealand professional events, made in Auckland to help people find where to start.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.nzproevents.co.nz/about/">
 <meta name="twitter:card" content="summary">
 <meta name="google-adsense-account" content="ca-pub-7760557238836693">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7760557238836693" crossorigin="anonymous"></script>
-<style>:root{color-scheme:light dark}
-body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;margin:0;line-height:1.55;color:#1c2430;background:#f6f8fb}
-@media(prefers-color-scheme:dark){body{background:#14181f;color:#e8edf4}a{color:#9fc2ff}.card{background:#1d232e!important;border-color:#333c4a!important}}
-header{background:linear-gradient(120deg,#2b3a55,#4a4a72,#7a5a6e);color:#fff;padding:14px 20px}
-header a{color:#fff;text-decoration:none;font-weight:700}
-main{max-width:820px;margin:0 auto;padding:24px 18px 48px}
-.card{background:#fff;border:1px solid #dde3ec;border-radius:14px;padding:22px}
-h1{font-size:1.7rem;line-height:1.25;margin:.2em 0 .4em}
-h2{font-size:1.15rem;margin:1.4em 0 .4em}
-.meta{color:#5a6a80}@media(prefers-color-scheme:dark){.meta{color:#a7b4c6}}
-table{border-collapse:collapse;margin:14px 0}th,td{text-align:left;padding:6px 18px 6px 0;vertical-align:top}
-.btn{display:inline-block;background:#2b5fb3;color:#fff;padding:11px 20px;border-radius:10px;text-decoration:none;font-weight:600}
-ul.events{list-style:none;padding:0}ul.events li{padding:10px 0;border-bottom:1px solid #dde3ec}
-.small{font-size:.9rem}.crumbs{font-size:.9rem;margin-bottom:12px}
-footer{max-width:820px;margin:0 auto;padding:0 18px 36px}
-.subscribe{background:linear-gradient(125deg,#e3e9f4,#e6e4ee 55%,#efe6ea);border:1px solid #c9c6dd;border-radius:14px;padding:22px;margin:28px 0}
-@media(prefers-color-scheme:dark){.subscribe{background:linear-gradient(125deg,#1a2745,#232338 55%,#2e2230);border-color:#3a3a55}}
-.subscribe h2{margin:.1em 0 .3em;font-size:1.25rem}
-.subscribe p{margin:.3em 0 .8em}
-.subscribe form{display:flex;gap:10px;flex-wrap:wrap}
-.subscribe label{flex:1 1 240px;font-weight:600;font-size:.92rem}
-.subscribe input[type=email]{display:block;width:100%;box-sizing:border-box;margin-top:6px;padding:11px 12px;border:1px solid #b9c2d4;border-radius:10px;font:inherit;background:#fff;color:#1c2430}
-.subscribe button{align-self:flex-end;background:#2b5fb3;color:#fff;border:0;padding:12px 20px;border-radius:10px;font:inherit;font-weight:700;cursor:pointer}
-.subscribe .note{font-size:.88rem;margin:.7em 0 0}
-</style><script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"NZ Pro Events","url":"https://www.nzproevents.co.nz/","email":"info@nzproevents.co.nz","areaServed":"NZ","description":"An independent directory of New Zealand professional events."}</script>
+<style>
+:root{
+  color-scheme:light dark;
+  --navy:#0f2438;
+  --navy-2:#16324f;
+  --paper:#f8fafc;
+  --card:#ffffff;
+  --line:#dde4ee;
+  --line-soft:#eef2f7;
+  --ink:#0e1a29;
+  --muted:#5b6b81;
+  --gold:#b8892f;
+  --gold-ink:#8a6415;
+  --gold-wash:#fbf4e4;
+  --link:#1a4f8f;
+  --focus:#1f6feb;
+  --radius:16px;
+  --shadow:0 1px 2px rgba(15,36,56,.05),0 8px 24px rgba(15,36,56,.06);
+  --sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --serif:Georgia,"Iowan Old Style","Times New Roman",serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --paper:#11161e;
+    --card:#1a212c;
+    --line:#2f3948;
+    --line-soft:#232c39;
+    --ink:#e8edf4;
+    --muted:#a7b4c6;
+    --gold:#d2a44d;
+    --gold-ink:#e2bc72;
+    --gold-wash:#2a2419;
+    --link:#9fc2ff;
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.25);
+  }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+a{color:var(--link)}
+a:focus-visible{outline:2.5px solid var(--focus);outline-offset:2px;border-radius:4px}
+img,svg{max-width:100%}
+
+/* top bar */
+.topbar{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);border-bottom:1px solid var(--line);-webkit-backdrop-filter:saturate(140%) blur(10px);backdrop-filter:saturate(140%) blur(10px)}
+@media (prefers-color-scheme:dark){.topbar{background:rgba(17,22,30,.94)}}
+.topbar-inner{max-width:900px;margin:0 auto;padding:0 20px;height:62px;display:flex;align-items:center;gap:16px}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;color:var(--ink);flex:none}
+.brand-logo{display:block;flex:none;width:30px;height:30px}
+.brand-logo svg{display:block;width:100%;height:100%}
+.brand-word{display:flex;align-items:baseline;gap:9px;white-space:nowrap}
+.brand-nz{font-size:17.5px;font-weight:700;letter-spacing:.05em;line-height:1;color:var(--ink)}
+.brand-rule{align-self:center;width:1px;height:17px;flex:none;background:linear-gradient(180deg,rgba(184,137,47,0),var(--gold) 22%,var(--gold) 78%,rgba(184,137,47,0))}
+.brand-sub{font-family:var(--serif);font-size:15px;font-weight:600;letter-spacing:.004em;line-height:1;color:var(--ink)}
+.nav{display:flex;align-items:center;gap:2px;margin-left:auto}
+.nav a{text-decoration:none;color:var(--muted);font-size:14.5px;font-weight:550;padding:8px 12px;border-radius:7px;white-space:nowrap;line-height:1}
+.nav a:hover{background:var(--line-soft);color:var(--ink)}
+.nav a[aria-current="page"]{color:var(--ink);font-weight:650}
+@media (max-width:620px){
+  .topbar-inner{padding:0 16px;height:56px;gap:10px}
+  .brand{gap:9px}
+  .brand-logo{width:26px;height:26px}
+  .brand-nz{font-size:16px}
+  .brand-sub{font-size:13.5px}
+  .nav a{padding:8px 8px;font-size:13.5px}
+  .nav a.opt{display:none}
+}
+@media (max-width:380px){
+  .brand-rule,.brand-sub{display:none}
+}
+
+/* page */
+main{max-width:900px;margin:0 auto;padding:24px 20px 8px}
+.crumbs{font-size:.9rem;color:var(--muted);margin:0 0 14px}
+.crumbs a{color:var(--muted);text-decoration:none}
+.crumbs a:hover{color:var(--ink);text-decoration:underline}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(135deg,var(--navy) 0%,var(--navy-2) 68%,#3a3350 135%);color:#fff;border-radius:var(--radius);padding:38px 38px 0;box-shadow:var(--shadow)}
+.hero::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:var(--gold);opacity:.95}
+.eyebrow{font-size:12.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#d2a44d;margin:0 0 10px}
+.hero h1{font-family:var(--serif);font-weight:600;font-size:clamp(1.9rem,4.4vw,2.7rem);line-height:1.14;letter-spacing:-.01em;margin:0 0 14px}
+.hero .lede{font-size:1.05rem;line-height:1.55;color:#d6e0ee;max-width:640px;margin:0}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);margin:32px -38px 0;border-top:1px solid rgba(255,255,255,.14)}
+.stat{padding:18px 38px 20px;border-left:1px solid rgba(255,255,255,.12)}
+.stat:first-child{border-left:0}
+.stat-num{display:block;font-size:1.9rem;font-weight:700;line-height:1.1;color:#fff;font-variant-numeric:tabular-nums}
+.stat-label{display:block;font-size:.88rem;color:#aebcd0;margin-top:4px}
+@media (max-width:640px){
+  main{padding:18px 16px 8px}
+  .hero{padding:26px 22px 0}
+  .hero-stats{margin:24px -22px 0}
+  .stat{padding:14px 16px 16px}
+  .stat-num{font-size:1.45rem}
+  .stat-label{font-size:.8rem}
+}
+.checked-line{display:flex;align-items:center;gap:6px;color:var(--muted);font-size:.88rem;margin:12px 4px 0}
+.checked-line svg{flex:none}
+
+/* sections */
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:30px 32px;margin-top:18px}
+.card h2{position:relative;padding-left:14px;font-size:1.3rem;line-height:1.3;letter-spacing:-.01em;margin:0 0 12px;color:var(--ink)}
+.card h2::before{content:"";position:absolute;left:0;top:.22em;bottom:.22em;width:3px;border-radius:2px;background:var(--gold)}
+.card p{margin:0 0 12px}
+.card p:last-child{margin-bottom:0}
+@media (max-width:640px){.card{padding:22px 20px;margin-top:14px}.card h2{font-size:1.18rem}}
+
+.card .callout{margin:18px 0 0;padding:15px 18px;background:var(--gold-wash);border-left:3px solid var(--gold);border-radius:10px;font-size:1.03rem;font-weight:550;line-height:1.5;color:var(--ink)}
+
+.for-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0 0}
+.for-card{border:1px solid var(--line);border-radius:12px;padding:16px 16px 15px;background:var(--paper)}
+.for-card h3{font-size:.98rem;line-height:1.3;margin:0 0 6px;color:var(--ink)}
+.for-card p{font-size:.92rem;color:var(--muted);margin:0;line-height:1.5}
+@media (max-width:700px){.for-grid{grid-template-columns:1fr}}
+
+.note{font-size:.92rem;color:var(--muted);margin-top:14px}
+
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:16px 0 18px}
+.contact-card{border:1px solid var(--line);border-radius:12px;padding:18px;background:var(--paper);display:flex;flex-direction:column;gap:8px}
+.contact-card h3{font-size:1rem;line-height:1.3;margin:0;color:var(--ink)}
+.contact-card p{font-size:.92rem;color:var(--muted);margin:0 0 4px;flex:1;line-height:1.5}
+@media (max-width:640px){.contact-grid{grid-template-columns:1fr}}
+.btn{display:inline-block;align-self:flex-start;background:var(--navy);color:#fff;border:1px solid var(--navy);padding:10px 16px;border-radius:9px;text-decoration:none;font-weight:600;font-size:.92rem;line-height:1.2}
+.btn:hover{background:var(--navy-2)}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+.btn.ghost:hover{border-color:var(--navy);background:var(--line-soft)}
+@media (prefers-color-scheme:dark){
+  .btn{background:#dbe4f0;color:#0f1a2a;border-color:#dbe4f0}
+  .btn:hover{background:#ffffff}
+  .btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+  .btn.ghost:hover{background:var(--line-soft);border-color:var(--muted)}
+}
+.meta{font-size:.88rem;color:var(--muted)}
+
+footer{max-width:900px;margin:0 auto;padding:10px 20px 44px;color:var(--muted);font-size:.88rem;line-height:1.65}
+footer p{margin:0 0 6px}
+footer a{color:var(--muted)}
+footer a:hover{color:var(--ink)}
+@media (max-width:640px){footer{padding:10px 16px 36px}}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"NZ Pro Events","url":"https://www.nzproevents.co.nz/","email":"info@nzproevents.co.nz","areaServed":"NZ","description":"An independent directory of New Zealand professional events."}</script>
 <script>
 window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
 </script>
 <script defer src="/_vercel/insights/script.js"></script>
-</head><body>
-<header><a href="/">NZ Pro Events</a></header>
-<main><p class="crumbs"><a href="/">NZ Pro Events</a> / About</p>
-<article class="card">
+</head>
+<body>
 
-<h1>About NZ Pro Events</h1>
-<p class="meta">An independent directory of New Zealand professional events, updated throughout the year.</p>
-<p>NZ Pro Events keeps one calendar of the seminars, conferences, workshops, networking evenings and
-student events that New Zealand professional bodies, chambers of commerce, universities and industry
-groups run through the year. The current edition lists 964 events from 245 organisations, checked on
-2026-12-18.</p>
-<h2>Where the listings come from</h2>
-<p>Every listing is taken from the organiser's own website or event page. We record the title, date,
-time, city and venue as the organiser states them, and link each event back to that page, so the
-organiser's own page is always the place to register and to confirm details.</p>
-<p>Where an organiser states who may attend (for example “members only”, “University of Otago students
-only” or “invitation only”), the listing carries that wording. Where a title suggests a limit but the
-organiser's page could not be checked, the listing says so rather than guessing. Everything else is
-open to anyone who can register with the organiser.</p>
-<h2>How events are grouped</h2>
-<p>Each listing carries one industry, chosen from the organiser's field of work, and up to a few card
-types (conference, workshop, networking, webinar and so on) that come from how the organiser describes
-the event. The city is where the event is held; online-only events carry no city.</p>
-<h2>Corrections</h2>
-<p>Events move, sell out and change venues. If something on this site is wrong, out of date, or should
-not be listed, write to <a href="mailto:info@nzproevents.co.nz">info@nzproevents.co.nz</a> with the event name and the page you were
-looking at, and we will fix or remove it.</p>
-<h2>Contact</h2>
-<p><a href="mailto:info@nzproevents.co.nz">info@nzproevents.co.nz</a></p>
-<p class="meta">NZ Pro Events is not affiliated with, and does not act for, the organisations whose
-events are listed. This site does not take registrations or payments for any event.</p>
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="/" aria-label="NZ Professional Events home">
+      <span class="brand-logo" aria-hidden="true">
+        <svg viewBox="0 0 30 30" focusable="false" role="presentation">
+          <rect width="30" height="30" rx="7.5" fill="#0f2438"/>
+          <circle cx="15" cy="15" r="9.1" fill="none" stroke="#b8892f" stroke-opacity=".42" stroke-width="1.1"/>
+          <path d="M15 8.6l1.65 4.75 4.75 1.65-4.75 1.65L15 21.4l-1.65-4.75L8.6 15l4.75-1.65z" fill="#b8892f"/>
+        </svg>
+      </span>
+      <span class="brand-word" aria-hidden="true"><span class="brand-nz">NZ</span><span class="brand-rule"></span><span class="brand-sub">Professional Events</span></span>
+    </a>
+    <nav class="nav" aria-label="Site">
+      <a href="/">Calendar</a>
+      <a class="opt" href="/submit/">Submit an event</a>
+      <a class="opt" href="/about/" aria-current="page">About</a>
+    </nav>
+  </div>
+</header>
 
-</article>
-<footer class="small meta">NZ Pro Events lists professional, networking, mentoring and student events across New Zealand.
-Details can change, so always confirm on the organiser's official page.
-<a href="/">Back to the calendar</a> &middot; <a href="/about/">About</a> &middot;
-<a href="/privacy/">Privacy</a> &middot; <a href="/terms/">Terms</a> &middot; <a href="/disclaimer/">Disclaimer</a></footer></body></html>
+<main>
+  <p class="crumbs"><a href="/">NZ Pro Events</a> / About</p>
+
+  <section class="hero" aria-labelledby="pagetitle">
+    <p class="eyebrow">About</p>
+    <h1 id="pagetitle">About NZ Pro Events</h1>
+    <p class="lede">A free, independent calendar of New Zealand professional events, made in Auckland for anyone who wants to find the right room but is not sure where to start.</p>
+    <div class="hero-stats" aria-label="At a glance">
+      <div class="stat"><span class="stat-num">964</span><span class="stat-label">events listed</span></div>
+      <div class="stat"><span class="stat-num">245</span><span class="stat-label">organisations</span></div>
+      <div class="stat"><span class="stat-num">30</span><span class="stat-label">industries</span></div>
+    </div>
+  </section>
+  <p class="checked-line"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7.5v5l3.5 2"/></svg>Listings checked 2026-12-19</p>
+
+  <section class="card" aria-labelledby="why">
+    <h2 id="why">Why this exists</h2>
+    <p>NZ Pro Events was made to help people who cannot get started because they do not know where to find connections. The seminars, workshops and networking nights are already out there, but they sit across dozens of websites, member portals, inboxes and noticeboards. If you are new to a field, new to the country or simply outside the loop, it is hard to know where to look.</p>
+    <p>So this site brings them together in one place. It is an independent calendar, made in Auckland and free to use. There is no account to create and nothing to pay. Search by industry, city, month or event type, and go straight to the organiser's page when something looks right.</p>
+    <p class="callout">The connections are out there. We just make them easier to find.</p>
+  </section>
+
+  <section class="card" aria-labelledby="who">
+    <h2 id="who">Who it is for</h2>
+    <p>However far along you are, you should be able to see what is happening in your field without knowing the right people first.</p>
+    <div class="for-grid">
+      <div class="for-card">
+        <h3>Students and new graduates</h3>
+        <p>Find a first industry event, a free workshop or a room where people are happy to talk about how they got started.</p>
+      </div>
+      <div class="for-card">
+        <h3>People changing careers</h3>
+        <p>See which sectors run open events, what they talk about and where their people meet.</p>
+      </div>
+      <div class="for-card">
+        <h3>Experienced professionals</h3>
+        <p>Keep up with CPD, sector updates and networking nights around the country, all in one place.</p>
+      </div>
+    </div>
+    <p class="note">Browsing is free and needs no login. Some events are free to attend; the calendar marks those the organiser lists as free.</p>
+  </section>
+
+  <section class="card" aria-labelledby="sources">
+    <h2 id="sources">Where the listings come from</h2>
+    <p>Every listing is taken from the organiser's own website or event page. We record the title, date, time, city and venue as the organiser states them, and link each event back to that page, so the organiser's own page is always the place to register and to confirm details. The current calendar lists 964 events from 245 organisations, checked on 2026-12-19.</p>
+    <p>Where an organiser states who may attend (for example &ldquo;members only&rdquo;, &ldquo;University of Otago students only&rdquo; or &ldquo;invitation only&rdquo;), the listing carries that wording. Where a title suggests a limit but the organiser's page could not be checked, the listing says so rather than guessing. Everything else is open to anyone who can register with the organiser.</p>
+  </section>
+
+  <section class="card" aria-labelledby="grouped">
+    <h2 id="grouped">How events are grouped</h2>
+    <p>Each listing carries one industry, chosen from the organiser's field of work, and up to a few card types (conference, workshop, networking, webinar and so on) that come from how the organiser describes the event. The city is where the event is held; online-only events carry no city.</p>
+    <p>The 30 industries are grouped into seven tracks: Business &amp; Finance, Tech &amp; Design, Engineering &amp; Build, Industry &amp; Trade, Hospitality &amp; Tourism, Medical, and Students &amp; Career.</p>
+  </section>
+
+  <section class="card" aria-labelledby="contact">
+    <h2 id="contact">Corrections and contact</h2>
+    <p>Events move, sell out and change venues. If something on this site is wrong, out of date, or should not be listed, write to <a href="mailto:info@nzproevents.co.nz">info@nzproevents.co.nz</a> with the event name and the page you were looking at, and we will fix or remove it.</p>
+    <div class="contact-grid">
+      <div class="contact-card">
+        <h3>Report a listing</h3>
+        <p>Wrong date, changed venue or a request to remove an event.</p>
+        <a class="btn" href="mailto:info@nzproevents.co.nz">info@nzproevents.co.nz</a>
+      </div>
+      <div class="contact-card">
+        <h3>Submit an event</h3>
+        <p>Know a New Zealand professional event that is missing? Send it in and we will check the organiser's page before adding it.</p>
+        <a class="btn ghost" href="/submit/">Submit an event</a>
+      </div>
+    </div>
+    <p class="meta">NZ Pro Events is not affiliated with, and does not act for, the organisations whose events are listed. This site does not take registrations or payments for any event.</p>
+  </section>
+</main>
+
+<footer>
+  <p>NZ Pro Events lists professional, networking, mentoring and student events across New Zealand. Details can change, so always confirm on the organiser's official page.</p>
+  <p><a href="/">Back to the calendar</a> &middot; <a href="/about/">About</a> &middot; <a href="/privacy/">Privacy</a> &middot; <a href="/terms/">Terms</a> &middot; <a href="/disclaimer/">Disclaimer</a></p>
+</footer>
+
+</body>
+</html>
