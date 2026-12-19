@@ -338,7 +338,7 @@ img{max-width:100%}
 .calmonthnav{display:inline-flex;align-items:center;gap:8px}
 /* the month name changes width ("May 2027" vs "September 2027"), so the label is
    held at the widest one and centred: the arrows never shift under the pointer. */
-.calmonthnav #calmonth{display:inline-block;width:152px;text-align:center}
+.calmonthnav #calmonth{display:inline-block;width:190px;white-space:nowrap;text-align:center}
 .mnav{width:30px;height:30px;display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--line);background:#fff;border-radius:8px;color:var(--navy);font-size:19px;line-height:1;padding:0 0 2px}
 .mnav:hover:not(:disabled){background:#f1f5fa;border-color:#c5d1e0}
 .mnav:disabled{opacity:.35;cursor:default}
@@ -859,6 +859,15 @@ img{max-width:100%}
 @media (prefers-reduced-motion:reduce){.toast{transition:none}}
 
 /* ============ responsive ============ */
+/* desktop: trim the filter row a little so Saved, Download .ics and Clear all
+   stay on one line instead of Clear wrapping alone onto a second row */
+@media (min-width:861px){
+  .trow.mainrow{gap:6px}
+  .trow.mainrow .field{padding:0 8px 0 10px}
+  .trow.mainrow .seg button{padding:0 11px}
+  .trow.mainrow .pillbtn{padding:0 10px}
+  .trow.mainrow .savedtoggle{padding:0 9px}
+}
 @media (max-width:1120px){
   .hero-card{padding:24px 26px;grid-template-columns:minmax(0,1.3fr) minmax(300px,.7fr);gap:28px}
   .hero h1{font-size:clamp(28px,3.1vw,38px)}
@@ -919,7 +928,7 @@ img{max-width:100%}
 
   /* toolbar: two field rows + one horizontally scrolling filter strip */
   #browse{scroll-margin-top:64px}
-  .toolbar{position:static;margin-top:12px;background:transparent;border-bottom:0}
+  .toolbar{position:relative;z-index:60;margin-top:12px;background:transparent;border-bottom:0}
   .toolbar-inner{padding:0 16px}
   .trow{flex-wrap:wrap;gap:7px}
   .trow + .trow{margin-top:7px}
@@ -1975,19 +1984,13 @@ function highlightPicks(count){
   var picks=ranked.map(function(r){return r.e;});
   return count?picks.slice(0,count):picks;
 }
-/* One strip, two placements: above the toolbar on wide screens and after the
-   calendar on phones, where the calendar has to keep the first screen. */
+/* On the horizon sits between the hero and the toolbar at every width, so phones
+   see Coming up before the browse list instead of at the bottom of the page. */
 function placeHorizon(){
   var row=document.getElementById("horizonrow");
   var bar=document.getElementById("browse");
-  var cal=document.querySelector(".container.main");
-  if(!row||!bar||!cal) return;
-  var afterCalendar=window.matchMedia("(max-width:860px)").matches;
-  if(afterCalendar){
-    if(cal.nextElementSibling!==row) cal.parentNode.insertBefore(row,cal.nextSibling);
-  }else if(row.nextElementSibling!==bar){
-    bar.parentNode.insertBefore(row,bar);
-  }
+  if(!row||!bar) return;
+  if(row.nextElementSibling!==bar) bar.parentNode.insertBefore(row,bar);
 }
 var horizonAll=[], horizonPage=0, HORIZON_PER_PAGE=4;
 function horizonRangeLabel(first,last){
@@ -2454,7 +2457,9 @@ function closeFeedModal(){
 function commitFeedDraft(){
   if(!feedDraft) return;
   feedPrefs=normFeed(feedDraft);
+  /* Save and apply always switches the feed on when it has rules to run. */
   if(feedRules(feedPrefs)===0) feedPrefs.on=false;
+  else feedPrefs.on=true;
   saveFeed();
   state.selDay=null;
   closeFeedModal();
