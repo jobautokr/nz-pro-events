@@ -826,7 +826,11 @@ img{max-width:100%}
 .sharenotice button{border:1px solid #8cc7b5;background:#fff;border-radius:7px;padding:6px 10px;font-size:12.5px;font-weight:650;color:#0f6652}
 .sharenotice button.dismiss{border:0;background:none;text-decoration:underline;color:#14514a;padding:6px 2px}
 
-.feedsheet{max-width:640px}
+.feedsheet{max-width:640px;padding-top:0}
+.feedsheet > .sheet-head{
+  position:sticky;top:0;z-index:5;background:#fff;
+  margin:0 -22px;padding:8px 22px 12px;border-bottom:1px solid var(--line-soft);
+}
 .feedstatusrow{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:14px 0 4px}
 .feedsummary{font-size:12.5px;color:var(--muted);font-weight:550}
 .feedlabel{margin:16px 0 7px;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#8492a6}
@@ -980,8 +984,15 @@ img{max-width:100%}
   .dayhead h2{font-size:18px}
   .dayhead span{font-size:11.5px}
   .cards{gap:10px}
-  .card{grid-template-columns:46px minmax(0,1fr);gap:12px;padding:14px 40px 15px 13px}
-  .savebtn{top:7px;right:7px;width:30px;height:30px}
+  .card{grid-template-columns:46px minmax(0,1fr);gap:12px;padding:14px 46px 15px 13px}
+  /* 44px touch target with the 30px circle drawn inside it */
+  .savebtn{top:0;right:0;width:44px;height:44px;border:0;border-radius:0;background:transparent;isolation:isolate}
+  .savebtn::before{content:"";position:absolute;left:7px;top:7px;width:30px;height:30px;border:1px solid var(--line);border-radius:50%;background:#fff;z-index:-1;transition:background .15s ease,border-color .15s ease}
+  .savebtn:hover{border-color:transparent;background:transparent;color:var(--gold-ink)}
+  .savebtn:hover::before{border-color:#d9b878;background:var(--gold-wash)}
+  .savebtn[aria-pressed="true"]{border-color:transparent;background:transparent;color:var(--gold-ink)}
+  .savebtn[aria-pressed="true"]::before{border-color:#e3cd9f;background:var(--gold-wash)}
+  @media (prefers-reduced-motion:reduce){.savebtn::before{transition:none}}
   .filterbar{margin:0 0 10px;gap:7px}
   .activechips{flex:1 1 100%}
   .filterbar-actions{margin-left:0;gap:5px}
@@ -1008,6 +1019,8 @@ img{max-width:100%}
   .foot-legal{padding:12px 16px 22px;font-size:11px}
   .sheetgrid,.citygrid{grid-template-columns:1fr}
   .sheet{padding:8px 18px 22px}
+  .feedsheet{padding-top:0}
+  .feedsheet > .sheet-head{margin:0 -18px;padding:8px 18px 12px}
   .sheet h2{font-size:20px}
   .calrow{grid-template-columns:1fr}
 
@@ -1017,8 +1030,12 @@ img{max-width:100%}
   .horizon-head .eyebrow{font-size:9.5px}
   .horizon-head h2{font-size:17px}
   .horizon-note{margin:0;width:auto;flex:1 1 auto;font-size:11px}
-  .horizon-ctl{margin-left:auto}
-  .hctl{width:32px;height:32px}
+  .horizon-ctl{margin-left:auto;gap:0}
+  /* 44px touch target with the 32px bordered key drawn inside it */
+  .hctl{position:relative;width:44px;height:44px;border:0;border-radius:0;background:transparent;isolation:isolate}
+  .hctl::before{content:"";position:absolute;left:6px;top:6px;width:32px;height:32px;border:1px solid var(--line);border-radius:8px;background:#fff;z-index:-1}
+  .hctl:hover:not(:disabled){border-color:transparent;background:transparent}
+  .hctl:hover:not(:disabled)::before{border-color:#c5d1e0;background:#f1f5fa}
   .horizon-list{
     display:flex;gap:9px;overflow-x:auto;scroll-snap-type:x mandatory;
     -webkit-overflow-scrolling:touch;scrollbar-width:none;padding-bottom:2px;
@@ -3086,13 +3103,7 @@ function closePops(){
   ["indpop","citypop","typepop","filterpop"].forEach(function(id){var p=document.getElementById(id); if(p) p.classList.add("hidden");});
   ["indbtn","citybtn","typebtn","filterbtn"].forEach(function(id){var b=document.getElementById(id); if(b) b.setAttribute("aria-expanded","false");});
 }
-function togglePop(btnId,popId){
-  var pop=document.getElementById(popId), btn=document.getElementById(btnId);
-  var willOpen=pop.classList.contains("hidden");
-  closePops();
-  if(!willOpen) return;
-  pop.classList.remove("hidden");
-  btn.setAttribute("aria-expanded","true");
+function positionPop(pop){
   /* keep the panel inside the window whichever edge its field sits near */
   var field=pop.parentElement.getBoundingClientRect();
   pop.style.right="auto"; pop.style.left="0px";
@@ -3108,6 +3119,38 @@ function togglePop(btnId,popId){
     var chrome=pop.offsetHeight-body.offsetHeight;
     if(pr.bottom>window.innerHeight-8) body.style.maxHeight=Math.max(150,avail-chrome)+"px";
   }
+}
+var popScrollFrame=0;
+function togglePop(btnId,popId){
+  var pop=document.getElementById(popId), btn=document.getElementById(btnId);
+  var willOpen=pop.classList.contains("hidden");
+  closePops();
+  if(!willOpen) return;
+  window.cancelAnimationFrame(popScrollFrame);
+  pop.classList.remove("hidden");
+  btn.setAttribute("aria-expanded","true");
+  /* On a phone the toolbar scrolls with the page, so a filter tapped near the bottom
+     of the screen would open a cramped panel. Bring its row up under the sticky
+     header first, then measure the room left for the panel. */
+  var reduce=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var phone=window.matchMedia("(max-width:860px)").matches;
+  var head=document.querySelector(".topbar");
+  var safeTop=(head?head.getBoundingClientRect().height:56)+16;
+  var fr=pop.parentElement.getBoundingClientRect();
+  if(phone && fr.top>safeTop){
+    var target=Math.max(0,window.scrollY+fr.top-safeTop);
+    window.scrollTo({top:target,behavior:reduce?"auto":"smooth"});
+    if(reduce){ positionPop(pop); return; }
+    var started=Date.now();
+    var follow=function(){
+      positionPop(pop);
+      if(Math.abs(window.scrollY-target)<1 || Date.now()-started>900) return;
+      popScrollFrame=window.requestAnimationFrame(follow);
+    };
+    popScrollFrame=window.requestAnimationFrame(follow);
+    return;
+  }
+  positionPop(pop);
 }
 document.getElementById("indbtn").addEventListener("click",function(ev){ ev.stopPropagation(); togglePop("indbtn","indpop"); });
 document.getElementById("citybtn").addEventListener("click",function(ev){ ev.stopPropagation(); togglePop("citybtn","citypop"); });
@@ -3262,16 +3305,27 @@ document.getElementById("fbform").addEventListener("submit",function(ev){
 function wireSignupForm(formId,emailId,checkId,statusId,errorColor){
   var form=document.getElementById(formId);
   if(!form) return;
+  var status=document.getElementById(statusId);
+  var check=document.getElementById(checkId);
+  if(!status||!check) return;
+  var tickError=false;
+  check.addEventListener("change",function(){
+    if(check.checked && tickError){
+      tickError=false;
+      status.style.color="";
+      status.textContent="";
+    }
+  });
   form.addEventListener("submit",function(ev){
-    var status=document.getElementById(statusId);
-    var check=document.getElementById(checkId);
     if(!check.checked){
       ev.preventDefault();
+      tickError=true;
       status.style.color=errorColor;
       status.textContent="Tick the newsletter box to subscribe. No sign-up is needed just to browse the calendar.";
       check.focus();
       return;
     }
+    tickError=false;
     sessionEmail=document.getElementById(emailId).value.trim();
     status.style.color="";
     status.textContent="Almost done. Check your inbox and click the confirmation link.";

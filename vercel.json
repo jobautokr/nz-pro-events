@@ -1,0 +1,34 @@
+{
+  "redirects": [
+    {
+      "source": "/events/13th-australasian-early-hearing-detection-and-intervention-aehdi-confe-2027-03-10",
+      "destination": "/events/13th-australasian-early-hearing-detection-and-intervention-aehdi-conference-2027-2027-03-10/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/13th-australasian-early-hearing-detection-and-intervention-aehdi-confe-2027-03-10/",
+      "destination": "/events/13th-australasian-early-hearing-detection-and-intervention-aehdi-conference-2027-2027-03-10/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/press-release-writing-and-media-pitching-tips-from-a-former-newspaper-2027-02-03",
+      "destination": "/events/press-release-writing-and-media-pitching-tips-from-a-former-newspaper-editor-on-getting-yo-2027-02-03/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/press-release-writing-and-media-pitching-tips-from-a-former-newspaper-2027-02-03/",
+      "destination": "/events/press-release-writing-and-media-pitching-tips-from-a-former-newspaper-editor-on-getting-yo-2027-02-03/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/strive-to-thrive-new-zealand-2027-the-short-term-rental-summit-aucklan-2027-03-16",
+      "destination": "/events/strive-to-thrive-new-zealand-2027-the-short-term-rental-summit-auckland-2027-03-16/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/strive-to-thrive-new-zealand-2027-the-short-term-rental-summit-aucklan-2027-03-16/",
+      "destination": "/events/strive-to-thrive-new-zealand-2027-the-short-term-rental-summit-auckland-2027-03-16/",
+      "statusCode": 301
+    }
+  ]
+}
