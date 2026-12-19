@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="description" content="Professional events across New Zealand in one calendar — law, property, health, tech, students, young professionals and more." />
 <link rel="canonical" href="https://www.nzproevents.co.nz/" />
+<link rel="alternate" type="text/calendar" title="NZ Pro Events calendar feed" href="/nz-pro-events.ics" />
 <title>NZ Professional Events | New Zealand events calendar</title>
 <meta name="theme-color" content="#0f2438" />
 <meta name="google-adsense-account" content="ca-pub-7760557238836693" />
@@ -139,7 +140,9 @@ img{max-width:100%}
 .hero-card{
   position:relative;background:var(--navy);color:#fff;border-radius:16px;
   padding:30px 32px 28px;overflow:hidden;
+  display:grid;grid-template-columns:minmax(0,1.42fr) minmax(330px,.58fr);gap:38px;align-items:center;
 }
+.hero-copy{min-width:0}
 .hero-card::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:var(--gold);opacity:.9}
 .eyebrow{
   display:flex;align-items:center;gap:10px;margin:0 0 14px;
@@ -159,6 +162,41 @@ img{max-width:100%}
 .hero-stats span{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:rgba(255,255,255,.6);font-weight:600}
 .hero-checked{margin:18px 0 0;font-size:12px;color:rgba(255,255,255,.55);display:flex;align-items:center;gap:6px}
 .hero-checked svg{flex:none;opacity:.8}
+/* hero subscribe card: weekly email digest + one-click full calendar feed */
+.hero-sub{
+  background:#fff;color:var(--ink);border-radius:12px;padding:16px 18px 15px;
+  display:flex;flex-direction:column;gap:9px;align-self:center;min-width:0;
+  box-shadow:0 10px 30px rgba(4,14,26,.22);
+}
+.hsub-eyebrow{margin:0;font-size:10px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--gold-ink)}
+.hsub-title{font-family:var(--serif);font-size:21px;font-weight:600;line-height:1.15;letter-spacing:-.01em;margin:0}
+.hsub-note{margin:0;font-size:12.5px;line-height:1.45;color:var(--muted)}
+.hsubform{display:grid;gap:7px;min-width:0}
+.hsubrow{display:flex;gap:7px;min-width:0}
+.hsubrow input[type="email"]{
+  flex:1 1 0;width:0;min-width:0;height:40px;border:1px solid var(--line);border-radius:9px;
+  background:#fff;color:var(--ink);padding:0 11px;font-size:14px;
+}
+.hsubrow input[type="email"]:focus{outline:none;border-color:var(--navy);box-shadow:0 0 0 3px rgba(15,36,56,.10)}
+.hsubbtn{
+  flex:none;height:40px;padding:0 15px;border:0;border-radius:9px;background:var(--navy);color:#fff;
+  font-size:13.5px;font-weight:650;white-space:nowrap;
+}
+.hsubbtn:hover{background:var(--navy-2)}
+.hsubcheck{display:flex;align-items:flex-start;gap:7px;font-size:11.5px;line-height:1.4;color:#55657a;cursor:pointer}
+.hsubcheck input{width:16px;height:16px;margin:1px 0 0;accent-color:var(--navy);flex:none}
+.hsubstatus{margin:0;font-size:12px;font-weight:600;color:var(--gold-ink)}
+.hsubstatus:empty{display:none}
+.hsubcal{border-top:1px solid var(--line-soft);padding-top:9px;display:grid;gap:6px}
+.hsubcal-label{margin:0;font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.hsubcal-row{display:flex;gap:6px;flex-wrap:wrap}
+.hsubcalbtn{
+  display:inline-flex;align-items:center;justify-content:center;gap:5px;min-height:34px;padding:0 11px;
+  border:1px solid var(--line);border-radius:8px;background:#fff;color:#22344a;
+  font-size:12px;font-weight:600;text-decoration:none;white-space:nowrap;cursor:pointer;
+}
+.hsubcalbtn:hover{border-color:var(--navy);color:var(--navy);background:#f4f7fb}
+.hsubcal-note{margin:0;font-size:11px;line-height:1.35;color:var(--muted)}
 .searchfield{position:relative;display:block}
 .searchfield svg{position:absolute;left:12px;top:50%;transform:translateY(-50%);color:#8492a6;pointer-events:none}
 .searchfield input{
@@ -822,7 +860,7 @@ img{max-width:100%}
 
 /* ============ responsive ============ */
 @media (max-width:1120px){
-  .hero-card{padding:24px 26px}
+  .hero-card{padding:24px 26px;grid-template-columns:minmax(0,1.3fr) minmax(300px,.7fr);gap:28px}
   .hero h1{font-size:clamp(28px,3.1vw,38px)}
   .brand{gap:10px}
 }
@@ -859,9 +897,12 @@ img{max-width:100%}
   .nav-cta{margin:6px 0 0;text-align:center;padding:12px}
   .container{padding:0 16px}
 
-  /* hero: copy + search only, so the calendar reaches the first screen */
+  /* hero: copy first, then the subscribe card stacked beneath it */
   .hero{margin-top:12px}
-  .hero-card{padding:20px 18px 18px;border-radius:12px}
+  .hero-card{padding:20px 18px 18px;border-radius:12px;grid-template-columns:minmax(0,1fr);gap:14px;align-items:stretch}
+  .hero-sub{padding:14px 14px 13px;gap:8px}
+  .hsub-title{font-size:19px}
+  .hsub-note{font-size:12px}
   .hero-card::before{height:2px}
   .eyebrow{font-size:10px;letter-spacing:.13em;margin:0 0 8px}
   .eyebrow::before{width:14px}
@@ -872,6 +913,8 @@ img{max-width:100%}
   .hero-stats b{font-size:15px}
   .hero-stats span{font-size:10px}
   .hero-checked{margin-top:14px;font-size:11px}
+  .hsubrow input[type="email"]{height:42px;font-size:16px}
+  .hsubbtn{height:42px}
   .searchfield input{height:42px;font-size:14.5px}
 
   /* toolbar: two field rows + one horizontally scrolling filter strip */
@@ -1060,6 +1103,33 @@ window.va = window.va || function () { (window.vaq = window.vaq || []).push(argu
         <ul class="hero-stats" id="herstats"></ul>
         <p class="hero-checked"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7.5v5l3.5 2"/></svg>Listings checked 19 December 2026</p>
       </div>
+      <aside class="hero-sub" aria-labelledby="hsubtitle">
+        <p class="hsub-eyebrow">Weekly digest &amp; calendar</p>
+        <h2 class="hsub-title" id="hsubtitle">Never miss a deadline</h2>
+        <p class="hsub-note">A free weekly email of new NZ professional events and closing dates. No spam, no account needed.</p>
+        <form class="hsubform" id="herosignupform" action="https://buttondown.com/api/emails/embed-subscribe/nzproevents" method="post" target="_blank">
+          <label class="sr" for="heroemail">Email address</label>
+          <div class="hsubrow">
+            <input type="email" id="heroemail" name="email" placeholder="you@example.com" autocomplete="email" inputmode="email" required />
+            <button type="submit" class="hsubbtn">Subscribe</button>
+          </div>
+          <input type="hidden" name="embed" value="1" />
+          <label class="hsubcheck" for="heronewsletter">
+            <input type="checkbox" id="heronewsletter" />
+            <span>Yes, email me the NZ Pro Events newsletter.</span>
+          </label>
+          <p class="hsubstatus" id="herosignupstatus" aria-live="polite"></p>
+        </form>
+        <div class="hsubcal">
+          <p class="hsubcal-label">Add the full calendar</p>
+          <div class="hsubcal-row">
+            <a class="hsubcalbtn" href="https://calendar.google.com/calendar/render?cid=webcal%3A%2F%2Fwww.nzproevents.co.nz%2Fnz-pro-events.ics" target="_blank" rel="noopener">Google Calendar</a>
+            <button type="button" class="hsubcalbtn" id="herowebcal" data-webcal="webcal://www.nzproevents.co.nz/nz-pro-events.ics">Apple / Outlook</button>
+            <a class="hsubcalbtn" href="/nz-pro-events.ics" download>Download .ics</a>
+          </div>
+          <p class="hsubcal-note">All events in one feed. New listings appear automatically.</p>
+        </div>
+      </aside>
     </section>
   </div>
 
@@ -3183,20 +3253,31 @@ document.getElementById("fbform").addEventListener("submit",function(ev){
     "&body="+encodeURIComponent(msg+(email?"\n\nReply to: "+email:""));
 });
 
-/* ---------- newsletter ---------- */
-document.getElementById("signupform").addEventListener("submit",function(ev){
-  var status=document.getElementById("signupstatus");
-  if(!document.getElementById("newsletter").checked){
-    ev.preventDefault();
-    status.className="nlstatus";
-    status.style.color="#f3d8a8";
-    status.textContent="Tick the newsletter box to subscribe. No sign-up is needed just to browse the calendar.";
-    document.getElementById("newsletter").focus();
-    return;
-  }
-  sessionEmail=document.getElementById("signupemail").value.trim();
-  status.style.color="";
-  status.textContent="Almost done — check your inbox and click the confirmation link.";
+/* ---------- newsletter: the footer band and the hero card share one wrapper ---------- */
+function wireSignupForm(formId,emailId,checkId,statusId,errorColor){
+  var form=document.getElementById(formId);
+  if(!form) return;
+  form.addEventListener("submit",function(ev){
+    var status=document.getElementById(statusId);
+    var check=document.getElementById(checkId);
+    if(!check.checked){
+      ev.preventDefault();
+      status.style.color=errorColor;
+      status.textContent="Tick the newsletter box to subscribe. No sign-up is needed just to browse the calendar.";
+      check.focus();
+      return;
+    }
+    sessionEmail=document.getElementById(emailId).value.trim();
+    status.style.color="";
+    status.textContent="Almost done. Check your inbox and click the confirmation link.";
+  });
+}
+wireSignupForm("signupform","signupemail","newsletter","signupstatus","#f3d8a8");
+wireSignupForm("herosignupform","heroemail","heronewsletter","herosignupstatus","#a5471b");
+/* webcal:// hands the feed to Apple Calendar or Outlook as a live subscription */
+var heroWebcal=document.getElementById("herowebcal");
+if(heroWebcal) heroWebcal.addEventListener("click",function(){
+  window.location.href=heroWebcal.getAttribute("data-webcal");
 });
 
 /* ---------- deep link ---------- */
