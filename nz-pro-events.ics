@@ -427,9 +427,9 @@ SUMMARY:AI Meets Marketing
 DTSTART;TZID=Pacific/Auckland:20270127T090000
 DTEND;TZID=Pacific/Auckland:20270127T160000
 LOCATION:Marketing Association\, 69 St Georges Bay Road\, Parnell
-DESCRIPTION:Marketing Association NZ · Marketing & PR · Workshop\nVisit
-  website: https://marketing.org.nz/ai-marketing/traininghub?id=6595973150
- 6
+DESCRIPTION:Marketing Association NZ · Marketing & Communications · Wor
+ kshop\nVisit website: https://marketing.org.nz/ai-marketing/traininghub?i
+ d=65959731506
 URL:https://marketing.org.nz/ai-marketing/traininghub?id=65959731506
 END:VEVENT
 BEGIN:VEVENT
@@ -539,8 +539,8 @@ SUMMARY:Reputation\, Risk and Ethics with AI – Imperatives for Action
 DTSTART;TZID=Pacific/Auckland:20270128T093000
 DTEND;TZID=Pacific/Auckland:20270128T120000
 LOCATION:Online
-DESCRIPTION:PRINZ · Marketing & PR · Webinar\nVisit website: https://pr
- inz.org.nz/events/
+DESCRIPTION:PRINZ · Marketing & Communications · Webinar\nVisit website
+ : https://prinz.org.nz/events/
 URL:https://prinz.org.nz/events/
 END:VEVENT
 BEGIN:VEVENT
@@ -766,9 +766,9 @@ SUMMARY:Press Release Writing and Media Pitching: Tips from a former news
 DTSTART;TZID=Pacific/Auckland:20270203T093000
 DTEND;TZID=Pacific/Auckland:20270203T124500
 LOCATION:Online
-DESCRIPTION:PRINZ · Marketing & PR · Webinar\nVisit website: https://pr
- inz.org.nz/event/press-release-writing-and-media-pitching-tips-from-a-for
- mer-newspaper-editor-on-getting-your-story-into-the-media-4/
+DESCRIPTION:PRINZ · Marketing & Communications · Webinar\nVisit website
+ : https://prinz.org.nz/event/press-release-writing-and-media-pitching-tip
+ s-from-a-former-newspaper-editor-on-getting-your-story-into-the-media-4/
 URL:https://prinz.org.nz/event/press-release-writing-and-media-pitching-t
  ips-from-a-former-newspaper-editor-on-getting-your-story-into-the-media-4
  /
@@ -1209,8 +1209,8 @@ SUMMARY:AI Playbook for Behaviour Change
 DTSTART;TZID=Pacific/Auckland:20270211T090000
 DTEND;TZID=Pacific/Auckland:20270211T120000
 LOCATION:Online
-DESCRIPTION:PRINZ · Marketing & PR · Webinar\nVisit website: https://pr
- inz.org.nz/event/ai-playbook-for-behaviour-change-4/
+DESCRIPTION:PRINZ · Marketing & Communications · Webinar\nVisit website
+ : https://prinz.org.nz/event/ai-playbook-for-behaviour-change-4/
 URL:https://prinz.org.nz/event/ai-playbook-for-behaviour-change-4/
 END:VEVENT
 BEGIN:VEVENT
@@ -2638,8 +2638,9 @@ SUMMARY:Brainy Breakfast 2027: Auckland
 DTSTART;TZID=Pacific/Auckland:20270223T070000
 DTEND;TZID=Pacific/Auckland:20270223T090000
 LOCATION:The Maritime Room\, Princes Wharf\, Auckland CBD\, Auckland 1010
-DESCRIPTION:Marketing Association NZ · Marketing & PR · Networking\nVis
- it website: https://marketing.org.nz/brainy-breakfast-akl-feb-2027
+DESCRIPTION:Marketing Association NZ · Marketing & Communications · Net
+ working\nVisit website: https://marketing.org.nz/brainy-breakfast-akl-feb
+ -2027
 URL:https://marketing.org.nz/brainy-breakfast-akl-feb-2027
 END:VEVENT
 BEGIN:VEVENT
@@ -2740,9 +2741,9 @@ SUMMARY:Introduction to Public Relations: What’s now and what to expect
 DTSTART;TZID=Pacific/Auckland:20270223T093000
 DTEND;TZID=Pacific/Auckland:20270223T120000
 LOCATION:Online
-DESCRIPTION:PRINZ · Marketing & PR · Webinar\nVisit website: https://pr
- inz.org.nz/event/introduction-to-public-relations-whats-now-and-what-to-e
- xpect-next/
+DESCRIPTION:PRINZ · Marketing & Communications · Webinar\nVisit website
+ : https://prinz.org.nz/event/introduction-to-public-relations-whats-now-a
+ nd-what-to-expect-next/
 URL:https://prinz.org.nz/event/introduction-to-public-relations-whats-now
  -and-what-to-expect-next/
 END:VEVENT
@@ -3210,8 +3211,8 @@ SUMMARY:Communications and Governance
 DTSTART;TZID=Pacific/Auckland:20270225T093000
 DTEND;TZID=Pacific/Auckland:20270225T120000
 LOCATION:Online
-DESCRIPTION:PRINZ · Marketing & PR · Webinar\nVisit website: https://pr
- inz.org.nz/event/communications-and-governance-5/
+DESCRIPTION:PRINZ · Marketing & Communications · Webinar\nVisit website
+ : https://prinz.org.nz/event/communications-and-governance-5/
 URL:https://prinz.org.nz/event/communications-and-governance-5/
 END:VEVENT
 BEGIN:VEVENT
@@ -3767,8 +3768,8 @@ SUMMARY:Data-Driven Storytelling
 DTSTART;TZID=Pacific/Auckland:20270302T093000
 DTEND;TZID=Pacific/Auckland:20270302T123000
 LOCATION:Online
-DESCRIPTION:PRINZ · Marketing & PR · Webinar\nVisit website: https://pr
- inz.org.nz/event/data-driven-storytelling-5/
+DESCRIPTION:PRINZ · Marketing & Communications · Webinar\nVisit website
+ : https://prinz.org.nz/event/data-driven-storytelling-5/
 URL:https://prinz.org.nz/event/data-driven-storytelling-5/
 END:VEVENT
 BEGIN:VEVENT
@@ -4131,8 +4132,9 @@ DTSTART;TZID=Pacific/Auckland:20270304T083000
 DTEND;TZID=Pacific/Auckland:20270304T170000
 LOCATION:Marketing Association\, 69 St Georges Bay Road\, Parnell\, Auckl
  and
-DESCRIPTION:Marketing Association NZ · Marketing & PR · Workshop\nVisit
-  website: https://marketing.org.nz/emerging-marketer-accelerator
+DESCRIPTION:Marketing Association NZ · Marketing & Communications · Wor
+ kshop\nVisit website: https://marketing.org.nz/emerging-marketer-accelera
+ tor
 URL:https://marketing.org.nz/emerging-marketer-accelerator
 END:VEVENT
 BEGIN:VEVENT
@@ -4257,18 +4259,18 @@ SUMMARY:Telling Our Stories Well
 DTSTART;TZID=Pacific/Auckland:20270304T093000
 DTEND;TZID=Pacific/Auckland:20270304T123000
 LOCATION:Online
-DESCRIPTION:PRINZ · Marketing & PR · Webinar\nVisit website: https://pr
- inz.org.nz/event/telling-our-stories-well-6/
+DESCRIPTION:PRINZ · Marketing & Communications · Webinar\nVisit website
+ : https://prinz.org.nz/event/telling-our-stories-well-6/
 URL:https://prinz.org.nz/event/telling-our-stories-well-6/
 END:VEVENT
 BEGIN:VEVENT
-UID:the-worthies-conference-2027-2027-03-04@nzproevents.co.nz
-SUMMARY:The Worthies Conference 2027
+UID:the-worthies-conference-and-awards-2027-03-04@nzproevents.co.nz
+SUMMARY:The Worthies Conference and Awards
 DTSTART;TZID=Pacific/Auckland:20270304T090000
 DTEND;TZID=Pacific/Auckland:20270304T190000
 LOCATION:Wellington
-DESCRIPTION:The Worthies Awards · Marketing & PR · Conference\nVisit we
- bsite: https://www.theworthiesawards.com/conference
+DESCRIPTION:The Worthies Awards · Marketing & Communications · Conferen
+ ce\nVisit website: https://www.theworthiesawards.com/conference
 URL:https://www.theworthiesawards.com/conference
 END:VEVENT
 BEGIN:VEVENT
@@ -4512,8 +4514,9 @@ SUMMARY:AI For Marketers Summit 2027
 DTSTART;TZID=Pacific/Auckland:20270309T090000
 DTEND;TZID=Pacific/Auckland:20270309T170000
 LOCATION:Cordis Hotel\, 83 Symonds Street\, Auckland
-DESCRIPTION:Marketing Association NZ · Marketing & PR · Conference\nVis
- it website: https://marketing.org.nz/ai-for-marketers-summit-2027
+DESCRIPTION:Marketing Association NZ · Marketing & Communications · Con
+ ference\nVisit website: https://marketing.org.nz/ai-for-marketers-summit-
+ 2027
 URL:https://marketing.org.nz/ai-for-marketers-summit-2027
 END:VEVENT
 BEGIN:VEVENT
@@ -5546,8 +5549,8 @@ SUMMARY:How to Optimise Your Social and Media Mahi
 DTSTART;TZID=Pacific/Auckland:20270317T093000
 DTEND;TZID=Pacific/Auckland:20270317T123000
 LOCATION:Online
-DESCRIPTION:PRINZ · Marketing & PR · Webinar\nVisit website: https://pr
- inz.org.nz/event/how-to-optimise-your-social-and-media-mahi/
+DESCRIPTION:PRINZ · Marketing & Communications · Webinar\nVisit website
+ : https://prinz.org.nz/event/how-to-optimise-your-social-and-media-mahi/
 URL:https://prinz.org.nz/event/how-to-optimise-your-social-and-media-mahi
  /
 END:VEVENT
@@ -5728,8 +5731,9 @@ SUMMARY:B2B Marketing Conference 2027
 DTSTART;TZID=Pacific/Auckland:20270318T110000
 DTEND;TZID=Pacific/Auckland:20270318T170000
 LOCATION:The Maritime Room\, Princes Wharf\, Auckland CBD\, Auckland 1010
-DESCRIPTION:Marketing Association NZ · Marketing & PR · Conference\nVis
- it website: https://marketing.org.nz/b2b-marketing-conference-2027
+DESCRIPTION:Marketing Association NZ · Marketing & Communications · Con
+ ference\nVisit website: https://marketing.org.nz/b2b-marketing-conference
+ -2027
 URL:https://marketing.org.nz/b2b-marketing-conference-2027
 END:VEVENT
 BEGIN:VEVENT
@@ -9690,8 +9694,9 @@ SUMMARY:Digital Day Out 2027
 DTSTART;TZID=Pacific/Auckland:20270727T090000
 DTEND;TZID=Pacific/Auckland:20270727T170000
 LOCATION:Cordis Hotel\, 83 Symonds Street
-DESCRIPTION:Marketing Association NZ · Marketing & PR · Conference\nVis
- it website: https://marketing.org.nz/digital-day-out-2027?id=66360364554
+DESCRIPTION:Marketing Association NZ · Marketing & Communications · Con
+ ference\nVisit website: https://marketing.org.nz/digital-day-out-2027?id=
+ 66360364554
 URL:https://marketing.org.nz/digital-day-out-2027?id=66360364554
 END:VEVENT
 BEGIN:VEVENT
@@ -10770,8 +10775,9 @@ SUMMARY:The Secret Sauce of Great Copywriting
 DTSTART;VALUE=DATE:20271013
 DTEND;VALUE=DATE:20271014
 LOCATION:Auckland
-DESCRIPTION:Marketing Association NZ · Marketing & PR · Workshop\nVisit
-  website: https://marketing.org.nz/great-copywriting/traininghub
+DESCRIPTION:Marketing Association NZ · Marketing & Communications · Wor
+ kshop\nVisit website: https://marketing.org.nz/great-copywriting/training
+ hub
 URL:https://marketing.org.nz/great-copywriting/traininghub
 END:VEVENT
 BEGIN:VEVENT
@@ -10869,8 +10875,9 @@ SUMMARY:Brand Summit 2027
 DTSTART;TZID=Pacific/Auckland:20271019T090000
 DTEND;TZID=Pacific/Auckland:20271019T170000
 LOCATION:Grand Millennium Hotel
-DESCRIPTION:Marketing Association NZ · Marketing & PR · Conference\nVis
- it website: https://marketing.org.nz/brand-summit-2027?id=66418364237
+DESCRIPTION:Marketing Association NZ · Marketing & Communications · Con
+ ference\nVisit website: https://marketing.org.nz/brand-summit-2027?id=664
+ 18364237
 URL:https://marketing.org.nz/brand-summit-2027?id=66418364237
 END:VEVENT
 BEGIN:VEVENT
@@ -10914,8 +10921,9 @@ SUMMARY:Stakeholder Management
 DTSTART;VALUE=DATE:20271021
 DTEND;VALUE=DATE:20271022
 LOCATION:Auckland
-DESCRIPTION:Marketing Association NZ · Marketing & PR · Workshop\nVisit
-  website: https://marketing.org.nz/stakeholder-management/traininghub
+DESCRIPTION:Marketing Association NZ · Marketing & Communications · Wor
+ kshop\nVisit website: https://marketing.org.nz/stakeholder-management/tra
+ ininghub
 URL:https://marketing.org.nz/stakeholder-management/traininghub
 END:VEVENT
 BEGIN:VEVENT
