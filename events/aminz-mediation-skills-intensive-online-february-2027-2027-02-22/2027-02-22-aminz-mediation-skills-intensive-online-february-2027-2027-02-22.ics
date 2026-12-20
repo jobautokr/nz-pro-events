@@ -22,8 +22,8 @@ BEGIN:VEVENT
 UID:aminz-mediation-skills-intensive-online-february-2027-2027-02-22@nzproevents.co.nz
 SUMMARY:AMINZ Mediation Skills Intensive | Online | February 2027
 DTSTART;TZID=Pacific/Auckland:20270222T090000
-DTEND;TZID=Pacific/Auckland:20270222T100000
+DTEND;TZID=Pacific/Auckland:20270226T090000
 LOCATION:Online
-DESCRIPTION:Visit website: https://www.aminz.org.nz/events/aminz-mediation-skills-intensive-online-feb-2027 end time not listed
+DESCRIPTION:Visit website: https://www.aminz.org.nz/events/aminz-mediation-skills-intensive-online-feb-2027
 END:VEVENT
 END:VCALENDAR

@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:vuwsa-o-week-2027-2027-02-15@nzproevents.co.nz
 SUMMARY:VUWSA O-Week 2027
 DTSTART;TZID=Pacific/Auckland:20270215T190000
-DTEND;TZID=Pacific/Auckland:20270215T230000
+DTEND;TZID=Pacific/Auckland:20270219T230000
 LOCATION:The Hub\, Victoria University of Wellington\, Kelburn
 DESCRIPTION:Visit website: https://www.vuwsa.org.nz/orientation
 END:VEVENT

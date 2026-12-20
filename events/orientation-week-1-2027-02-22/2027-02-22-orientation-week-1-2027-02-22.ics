@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:orientation-week-1-2027-02-22@nzproevents.co.nz
 SUMMARY:Orientation Week 1
 DTSTART;VALUE=DATE:20270222
-DTEND;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270227
 LOCATION:University of Waikato Hamilton campus
 DESCRIPTION:Visit website: https://www.waikato.ac.nz/news-events/events/orientation
 END:VEVENT

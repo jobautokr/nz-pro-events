@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:clubs-expo-semester-one-2027-03-01@nzproevents.co.nz
 SUMMARY:Clubs Expo Semester One
 DTSTART;VALUE=DATE:20270301
-DTEND;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270305
 LOCATION:City Campus and Grafton Campus\, University of Auckland
 DESCRIPTION:Visit website: https://www.auckland.ac.nz/assets/on-campus/life-on-campus/clubs-and-societies/guide-to-running-a-club/Clubs-Planning-Guide-2027-FINAL.pdf
 END:VEVENT

@@ -19,11 +19,11 @@ RRULE:FREQ=YEARLY;BYMONTH=4;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ai-and-the-human-edge-2027-02-10@nzproevents.co.nz
-SUMMARY:AI and the Human Edge
+UID:beyond-ai-whats-really-needed-to-thrive-in-practice-2027-02-10@nzproevents.co.nz
+SUMMARY:Beyond AI: What’s Really Needed to Thrive in Practice
 DTSTART;TZID=Pacific/Auckland:20270210T130000
 DTEND;TZID=Pacific/Auckland:20270210T143000
 LOCATION:Online
-DESCRIPTION:Visit website: https://www.thelawassociation.nz/events/list/
+DESCRIPTION:Visit website: https://www.thelawassociation.nz/event/beyond-ai-whats-really-needed-to-thrive-in-practice/
 END:VEVENT
 END:VCALENDAR

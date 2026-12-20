@@ -345,7 +345,7 @@ BEGIN:VEVENT
 UID:intern-accelerator-2027-01-25@nzproevents.co.nz
 SUMMARY:Intern Accelerator
 DTSTART;VALUE=DATE:20270125
-DTEND;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270128
 LOCATION:Christchurch
 DESCRIPTION:Electricity Industry Association (EIA) · Energy · Workshop\
  nVisit website: https://www.eia.nz/news-item/26267/2027-events-calendar-n
@@ -899,7 +899,7 @@ UID:nzca-leadership-development-conference-2027-find-your-north-2027-02-0
  7@nzproevents.co.nz
 SUMMARY:NZCA Leadership Development Conference 2027 — Find Your North
 DTSTART;VALUE=DATE:20270207
-DTEND;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270213
 LOCATION:Willow Park Convention Centre\, 1 Hostel Access Road\, Eastern B
  each
 DESCRIPTION:New Zealand Chinese Association (NZCA) · Young Professionals
@@ -1070,16 +1070,6 @@ DESCRIPTION:NZ Hi-Tech Trust · Tech · Launch & Networking\nVisit websit
 URL:https://events.humanitix.com/2027-nz-hi-tech-awards-tauranga-launch
 END:VEVENT
 BEGIN:VEVENT
-UID:ai-and-the-human-edge-2027-02-10@nzproevents.co.nz
-SUMMARY:AI and the Human Edge
-DTSTART;TZID=Pacific/Auckland:20270210T130000
-DTEND;TZID=Pacific/Auckland:20270210T143000
-LOCATION:Online
-DESCRIPTION:The Law Association · Law · Webinar\nVisit website: https:/
- /www.thelawassociation.nz/events/list/
-URL:https://www.thelawassociation.nz/events/list/
-END:VEVENT
-BEGIN:VEVENT
 UID:ai-can-write-it-can-you-communicate-it-2027-02-10@nzproevents.co.nz
 SUMMARY:AI can write it – Can you communicate it?
 DTSTART;TZID=Pacific/Auckland:20270210T100000
@@ -1090,6 +1080,19 @@ DESCRIPTION:Southland Chamber of Commerce · Regional Business · Trainin
  ts/ai-can-write-it-can-you-communicate-it
 URL:https://southlandchamber.co.nz/events/events/ai-can-write-it-can-you-
  communicate-it
+END:VEVENT
+BEGIN:VEVENT
+UID:beyond-ai-whats-really-needed-to-thrive-in-practice-2027-02-10@nzproe
+ vents.co.nz
+SUMMARY:Beyond AI: What’s Really Needed to Thrive in Practice
+DTSTART;TZID=Pacific/Auckland:20270210T130000
+DTEND;TZID=Pacific/Auckland:20270210T143000
+LOCATION:Online
+DESCRIPTION:The Law Association · Law · Webinar\nCPD: 1.5 CPD hours (st
+ ated by the organiser)\nVisit website: https://www.thelawassociation.nz/e
+ vent/beyond-ai-whats-really-needed-to-thrive-in-practice/
+URL:https://www.thelawassociation.nz/event/beyond-ai-whats-really-needed-
+ to-thrive-in-practice/
 END:VEVENT
 BEGIN:VEVENT
 UID:february-hr-cafe-connect-2027-02-10@nzproevents.co.nz
@@ -1406,7 +1409,7 @@ BEGIN:VEVENT
 UID:change-management-essentials-2027-02-12@nzproevents.co.nz
 SUMMARY:Change Management Essentials
 DTSTART;TZID=Pacific/Auckland:20270212T090000
-DTEND;TZID=Pacific/Auckland:20270212T133000
+DTEND;TZID=Pacific/Auckland:20270219T133000
 LOCATION:Online
 DESCRIPTION:HRNZ · HR & People · Webinar\nVisit website: https://www.hr
  nz.org.nz/whats-on/event/s/change-management-essentials2715750644
@@ -1487,7 +1490,7 @@ BEGIN:VEVENT
 UID:o-week-27-2027-02-13@nzproevents.co.nz
 SUMMARY:O Week '27
 DTSTART;TZID=Pacific/Auckland:20270213T170000
-DTEND;TZID=Pacific/Auckland:20270213T180000
+DTEND;TZID=Pacific/Auckland:20270305T170000
 LOCATION:Haere-roa\, University of Canterbury
 DESCRIPTION:UCSA · Students · Orientation\nAccess: UC students only (ch
  eck with the organiser)\nVisit website: https://ucsa.org.nz/
@@ -1669,7 +1672,7 @@ UID:research-to-start-up-bootcamp-2027-semester-one-2027-02-15@nzproevent
  s.co.nz
 SUMMARY:Research to Start-up Bootcamp 2027 Semester One
 DTSTART;TZID=Pacific/Auckland:20270215T093000
-DTEND;TZID=Pacific/Auckland:20270215T160000
+DTEND;TZID=Pacific/Auckland:20270217T160000
 LOCATION:Kura Matahuna | Unleash Space\, University of Auckland
 DESCRIPTION:Velocity / Centre for Innovation and Entrepreneurship\, Unive
  rsity of Auckland · Students · Workshop\nAccess: Postgraduate & researc
@@ -1727,7 +1730,7 @@ BEGIN:VEVENT
 UID:vuwsa-o-week-2027-2027-02-15@nzproevents.co.nz
 SUMMARY:VUWSA O-Week 2027
 DTSTART;TZID=Pacific/Auckland:20270215T190000
-DTEND;TZID=Pacific/Auckland:20270215T230000
+DTEND;TZID=Pacific/Auckland:20270219T230000
 LOCATION:The Hub\, Victoria University of Wellington\, Kelburn
 DESCRIPTION:VUWSA · Students · Orientation\nAccess: VUW students only (
  check with the organiser)\nVisit website: https://www.vuwsa.org.nz/orient
@@ -1751,7 +1754,7 @@ UID:hauora-maori-noho-marae-wellington-manawatu-and-nelson-2027-02-16@nzp
  roevents.co.nz
 SUMMARY:Hauora Māori Noho Marae (Wellington\, Manawatū and Nelson)
 DTSTART;VALUE=DATE:20270216
-DTEND;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
 LOCATION:Ōrongomai Marae
 DESCRIPTION:Royal NZ College of GPs (RNZCGP) · Health · Workshop\nVisit
   website: https://www.rnzcgp.org.nz/resources/learning-documents/hauora-m
@@ -1837,7 +1840,7 @@ BEGIN:VEVENT
 UID:tuputoa-leadership-wananga-2027-2027-02-16@nzproevents.co.nz
 SUMMARY:TupuToa Leadership Wananga 2027
 DTSTART;TZID=Pacific/Auckland:20270216T090000
-DTEND;TZID=Pacific/Auckland:20270216T193000
+DTEND;TZID=Pacific/Auckland:20270217T193000
 LOCATION:Te Mahurehure Cultural Marae\, 73 Premier Avenue\, Point Chevali
  er\, Auckland 1022
 DESCRIPTION:TupuToa · Young Professionals · Workshop\nVisit website: ht
@@ -2079,7 +2082,7 @@ BEGIN:VEVENT
 UID:2027-sustainable-fuels-symposium-2027-02-18@nzproevents.co.nz
 SUMMARY:2027 Sustainable Fuels Symposium
 DTSTART;VALUE=DATE:20270218
-DTEND;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
 LOCATION:University of Auckland\, Faculty of Business and Economics\, 12 
  Grafton Road
 DESCRIPTION:Bioenergy Association of New Zealand (BANZ) · Energy · Symp
@@ -2467,7 +2470,7 @@ UID:ccnz-auckland-cableprice-excavator-operator-competition-2027-02-20@nz
  proevents.co.nz
 SUMMARY:CCNZ Auckland CablePrice Excavator Operator Competition
 DTSTART;TZID=Pacific/Auckland:20270220T080000
-DTEND;TZID=Pacific/Auckland:20270220T170000
+DTEND;TZID=Pacific/Auckland:20270221T170000
 LOCATION:Franklin A&P Show
 DESCRIPTION:Civil Contractors NZ · Construction · Competition\nVisit we
  bsite: https://civilcontractors.co.nz/ccnz-auckland-cableprice-excavator-
@@ -2539,7 +2542,7 @@ UID:aminz-mediation-skills-intensive-online-february-2027-2027-02-22@nzpr
  oevents.co.nz
 SUMMARY:AMINZ Mediation Skills Intensive | Online | February 2027
 DTSTART;TZID=Pacific/Auckland:20270222T090000
-DTEND;TZID=Pacific/Auckland:20270222T100000
+DTEND;TZID=Pacific/Auckland:20270226T090000
 LOCATION:Online
 DESCRIPTION:Arbitrators and Mediators Institute of NZ (AMINZ) · Law · C
  ourse\nCPD: 10 CPD points (stated by the organiser)\nVisit website: https
@@ -2615,7 +2618,7 @@ BEGIN:VEVENT
 UID:orientation-week-1-2027-02-22@nzproevents.co.nz
 SUMMARY:Orientation Week 1
 DTSTART;VALUE=DATE:20270222
-DTEND;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270227
 LOCATION:University of Waikato Hamilton campus
 DESCRIPTION:University of Waikato · Students · Orientation\nAccess: Wai
  kato students only (check with the organiser)\nVisit website: https://www
@@ -2739,7 +2742,7 @@ UID:introduction-to-public-relations-whats-now-and-what-to-expect-next-20
 SUMMARY:Introduction to Public Relations: What’s now and what to expect
   next
 DTSTART;TZID=Pacific/Auckland:20270223T093000
-DTEND;TZID=Pacific/Auckland:20270223T120000
+DTEND;TZID=Pacific/Auckland:20270225T120000
 LOCATION:Online
 DESCRIPTION:PRINZ · Marketing & Communications · Webinar\nVisit website
  : https://prinz.org.nz/event/introduction-to-public-relations-whats-now-a
@@ -2815,7 +2818,7 @@ BEGIN:VEVENT
 UID:te-matatini-o-nga-taniwha-2027-2027-02-23@nzproevents.co.nz
 SUMMARY:Te Matatini o Ngā Taniwha 2027
 DTSTART;VALUE=DATE:20270223
-DTEND;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270228
 LOCATION:Hopuhopu\, Ngāruawāhia
 DESCRIPTION:Te Matatini · Community · Festival\nVisit website: https://
  www.tematatini.co.nz/the-festival/te-matatini-o-nga-taniwha/
@@ -2844,6 +2847,16 @@ DESCRIPTION:The Law Association · Law · Conference\nCPD: 4 CPD hours (s
  event/the-annual-property-law-conference-2027-livestream/
 URL:https://www.thelawassociation.nz/event/the-annual-property-law-confer
  ence-2027-livestream/
+END:VEVENT
+BEGIN:VEVENT
+UID:aotearoa-nursing-leaders-summit-2027-2027-02-24@nzproevents.co.nz
+SUMMARY:Aotearoa Nursing Leaders' Summit 2027
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270226
+LOCATION:Aotea Centre\, 50 Mayoral Drive\, Auckland 1010
+DESCRIPTION:Brightstar · Health · Conference\nVisit website: https://br
+ ightstar.co.nz/events/nurseleaders/
+URL:https://brightstar.co.nz/events/nurseleaders/
 END:VEVENT
 BEGIN:VEVENT
 UID:ashburton-coffee-catch-up-2027-02-24@nzproevents.co.nz
@@ -3276,7 +3289,7 @@ BEGIN:VEVENT
 UID:isaca-student-summit-2027-2027-02-25@nzproevents.co.nz
 SUMMARY:ISACA Student Summit 2027
 DTSTART;VALUE=DATE:20270225
-DTEND;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
 LOCATION:Online
 DESCRIPTION:ISACA · Tech · Conference\nAccess: Members only (check with
   the organiser)\nVisit website: https://www.isaca.org/training-and-events
@@ -3316,6 +3329,19 @@ DESCRIPTION:Southland Chamber of Commerce · Regional Business · Trainin
  g & Networking\nAccess: Members only (check with the organiser)\nVisit we
  bsite: https://southlandchamber.co.nz/events/events/new-member-mixer-8
 URL:https://southlandchamber.co.nz/events/events/new-member-mixer-8
+END:VEVENT
+BEGIN:VEVENT
+UID:nzppa-19th-annual-payroll-conference-2027-2027-02-25@nzproevents.co.n
+ z
+SUMMARY:NZPPA 19th Annual Payroll Conference 2027
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270227
+LOCATION:Pullman Auckland
+DESCRIPTION:New Zealand Payroll Practitioners Association (NZPPA) · Acco
+ unting · Conference\nVisit website: https://www.nzppa.co.nz/product/nzpp
+ a-19th-annual-payroll-conference-25-26-february-2027-auckland
+URL:https://www.nzppa.co.nz/product/nzppa-19th-annual-payroll-conference-
+ 25-26-february-2027-auckland
 END:VEVENT
 BEGIN:VEVENT
 UID:outlook-2027-2027-02-25@nzproevents.co.nz
@@ -3491,7 +3517,7 @@ UID:lions-district-202d-convention-forum-2027-giving-lions-the-green-ligh
 SUMMARY:Lions District 202D Convention / Forum 2027 - Giving Lions the Gr
  een Light
 DTSTART;TZID=Pacific/Auckland:20270226T180000
-DTEND;TZID=Pacific/Auckland:20270226T190000
+DTEND;TZID=Pacific/Auckland:20270227T180000
 LOCATION:Massey University Sport & Event Centre\, 56 Albany Drive\, Turit
  ea
 DESCRIPTION:Lions Leo NZ (Middle Districts Lions Club) · Young Professio
@@ -3583,7 +3609,7 @@ BEGIN:VEVENT
 UID:clubs-expo-semester-one-2027-03-01@nzproevents.co.nz
 SUMMARY:Clubs Expo Semester One
 DTSTART;VALUE=DATE:20270301
-DTEND;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270305
 LOCATION:City Campus and Grafton Campus\, University of Auckland
 DESCRIPTION:University of Auckland · Students · Clubs Expo\nAccess: UoA
   students only (check with the organiser)\nVisit website: https://www.auc
@@ -3906,6 +3932,17 @@ LOCATION:Christchurch
 DESCRIPTION:Canterbury Tech · Young Professionals · Networking\nVisit w
  ebsite: https://www.startupjobs.nz/events/6977-techtuesday-march-27
 URL:https://www.startupjobs.nz/events/6977-techtuesday-march-27
+END:VEVENT
+BEGIN:VEVENT
+UID:women-in-leadership-summit-wellington-2027-2027-03-02@nzproevents.co.
+ nz
+SUMMARY:Women in Leadership Summit Wellington 2027
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270305
+LOCATION:Wellington
+DESCRIPTION:Women Leaders Institute · Leadership · Conference\nVisit we
+ bsite: https://wellington.womenleadersinstitute.com/
+URL:https://wellington.womenleadersinstitute.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-business-law-careers-expo-2027-03-03@nzproevents.co.nz
@@ -6538,6 +6575,16 @@ DESCRIPTION:Concrete NZ · Construction · Awards\nVisit website: https:/
 URL:https://www.concreteawards.org.nz/award-categories
 END:VEVENT
 BEGIN:VEVENT
+UID:kahui-conference-2027-2027-04-01@nzproevents.co.nz
+SUMMARY:Kāhui Conference 2027
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270403
+LOCATION:Tiakiwai Conference Centre\, National Library of New Zealand
+DESCRIPTION:Collaborative Aotearoa · Health · Conference\nVisit website
+ : https://collab.org.nz/events/conference
+URL:https://collab.org.nz/events/conference
+END:VEVENT
+BEGIN:VEVENT
 UID:managing-mental-health-at-work-2027-04-01@nzproevents.co.nz
 SUMMARY:Managing mental health at work
 DTSTART;TZID=Pacific/Auckland:20270401T090000
@@ -6659,6 +6706,17 @@ DESCRIPTION:Arbitrators and Mediators Institute of NZ (AMINZ) · Law · W
  ebinar\nVisit website: https://www.aminz.org.nz/events/fdr-peer-group-sup
  ervision-04-2027
 URL:https://www.aminz.org.nz/events/fdr-peer-group-supervision-04-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:iconference-2027-2027-04-05@nzproevents.co.nz
+SUMMARY:iConference 2027
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270410
+LOCATION:Wellington
+DESCRIPTION:iSchools / Victoria University of Wellington & Monash Univers
+ ity · Data · Conference\nVisit website: https://www.ischools.org/iconfe
+ rence
+URL:https://www.ischools.org/iconference
 END:VEVENT
 BEGIN:VEVENT
 UID:developu-emerging-leaders-programme-training-day-2027-04-06@nzproeven

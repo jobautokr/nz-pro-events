@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:research-to-start-up-bootcamp-2027-semester-one-2027-02-15@nzproevents.co.nz
 SUMMARY:Research to Start-up Bootcamp 2027 Semester One
 DTSTART;TZID=Pacific/Auckland:20270215T093000
-DTEND;TZID=Pacific/Auckland:20270215T160000
+DTEND;TZID=Pacific/Auckland:20270217T160000
 LOCATION:Kura Matahuna | Unleash Space\, University of Auckland
 DESCRIPTION:Visit website: https://www.auckland.ac.nz/en/cie/programmes-workshops-events/all/research-start-up-bootcamp.html
 END:VEVENT

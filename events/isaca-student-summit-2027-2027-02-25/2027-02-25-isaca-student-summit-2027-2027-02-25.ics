@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:isaca-student-summit-2027-2027-02-25@nzproevents.co.nz
 SUMMARY:ISACA Student Summit 2027
 DTSTART;VALUE=DATE:20270225
-DTEND;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
 LOCATION:Online
 DESCRIPTION:Visit website: https://www.isaca.org/training-and-events/conferences/student-summit
 END:VEVENT

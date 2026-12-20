@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:intern-accelerator-2027-01-25@nzproevents.co.nz
 SUMMARY:Intern Accelerator
 DTSTART;VALUE=DATE:20270125
-DTEND;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270128
 LOCATION:Christchurch
 DESCRIPTION:Visit website: https://www.eia.nz/news-item/26267/2027-events-calendar-now-available
 END:VEVENT

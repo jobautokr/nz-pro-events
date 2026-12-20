@@ -22,8 +22,8 @@ BEGIN:VEVENT
 UID:o-week-27-2027-02-13@nzproevents.co.nz
 SUMMARY:O Week '27
 DTSTART;TZID=Pacific/Auckland:20270213T170000
-DTEND;TZID=Pacific/Auckland:20270213T180000
+DTEND;TZID=Pacific/Auckland:20270305T170000
 LOCATION:Haere-roa\, University of Canterbury
-DESCRIPTION:Visit website: https://ucsa.org.nz/ end time not listed
+DESCRIPTION:Visit website: https://ucsa.org.nz/
 END:VEVENT
 END:VCALENDAR

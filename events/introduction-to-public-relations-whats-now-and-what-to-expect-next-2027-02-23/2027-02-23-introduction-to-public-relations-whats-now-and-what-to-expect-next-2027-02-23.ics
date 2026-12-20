@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:introduction-to-public-relations-whats-now-and-what-to-expect-next-2027-02-23@nzproevents.co.nz
 SUMMARY:Introduction to Public Relations: What’s now and what to expect next
 DTSTART;TZID=Pacific/Auckland:20270223T093000
-DTEND;TZID=Pacific/Auckland:20270223T120000
+DTEND;TZID=Pacific/Auckland:20270225T120000
 LOCATION:Online
 DESCRIPTION:Visit website: https://prinz.org.nz/event/introduction-to-public-relations-whats-now-and-what-to-expect-next/
 END:VEVENT

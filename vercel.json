@@ -39,6 +39,16 @@
       "source": "/events/the-worthies-conference-2027-2027-03-04/",
       "destination": "/events/the-worthies-conference-and-awards-2027-03-04/",
       "statusCode": 301
+    },
+    {
+      "source": "/events/ai-and-the-human-edge-2027-02-10",
+      "destination": "/events/beyond-ai-whats-really-needed-to-thrive-in-practice-2027-02-10/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/ai-and-the-human-edge-2027-02-10/",
+      "destination": "/events/beyond-ai-whats-really-needed-to-thrive-in-practice-2027-02-10/",
+      "statusCode": 301
     }
   ]
 }
