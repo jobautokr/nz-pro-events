@@ -11,7 +11,7 @@ nzpe_quality_gate.py — NZ Pro Events 전수 품질 검증 게이트
   [2] dates        날짜/연도 모순 (캘린더 연도 이탈, 종료일 역전, 비정상 시간 포맷)
   [3] format       온라인/오프라인 모순 (online 플래그 vs 장소, 도시/베뉴 불일치)
   [4] normalize    정규화·중복·오타 (URL·제목 중복, 마오리 장음, 허용 목록 이탈,
-                   산업 트랙(TRACKS) 누락·중복 배정)
+                   산업 트랙(TRACKS) 누락·중복 배정, 산업 의미 분류: 제목·기관명 신호·기관 확정·비정규 라벨)
   [5] claims       하드코딩 수치 & SEO 불일치 (건수 표기, canonical/OG, sitemap lastmod)
   [6] urls         URL/링크 이상 (빈 URL, 스테이징 도메인, 추적 파라미터, 비-HTTPS, 깨진 링크)
   [7] static       정적 페이지 일관성 (index.html JSON vs events/·카테고리 HTML)
@@ -58,8 +58,29 @@ import zipfile
 from dataclasses import dataclass, field
 from typing import Any, Dict, List, Optional, Sequence, Tuple
 
-VERSION = "1.1.0"
+VERSION = "1.2.0"
 GATE_NAME = "nzpe_quality_gate"
+
+# 산업 분류 규칙 단일 원천(nzpe_taxonomy.py). 같은 폴더에 있으면 함께 읽는다.
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+try:
+    from nzpe_taxonomy import (
+        INDUSTRY_LABELS as TAXONOMY_INDUSTRY_LABELS,
+        TAXONOMY_VERSION,
+        ORG_CONFIRMED as TAXONOMY_ORG_CONFIRMED,
+        TITLE_SIGNALS as TAXONOMY_TITLE_SIGNALS,
+        ORG_NAME_SIGNALS as TAXONOMY_ORG_SIGNALS,
+        alias_problems as taxonomy_alias_problems,
+        classify_events as taxonomy_classify_events,
+    )
+except Exception:  # pragma: no cover — 규칙 모듈이 없는 옛 배포본은 구조 검사만 한다
+    TAXONOMY_INDUSTRY_LABELS = {}
+    TAXONOMY_VERSION = "absent"
+    TAXONOMY_ORG_CONFIRMED = []
+    TAXONOMY_TITLE_SIGNALS = []
+    TAXONOMY_ORG_SIGNALS = []
+    taxonomy_alias_problems = None
+    taxonomy_classify_events = None
 
 CATEGORY_TITLES = {
     "eligibility": "[1] 참가 자격/대상 제한 누락",
@@ -1107,6 +1128,19 @@ def extract_js_object_keys(html_text: str, var_name: str) -> Optional[List[str]]
     return keys
 
 
+def extract_js_industry_labels(html_text: str) -> Optional[Dict[str, str]]:
+    """index.html 의 `INDUSTRIES` 맵에서 industry 별 표시 라벨을 뽑는다."""
+    m = re.search(r"(?:var|const|let)\s+INDUSTRIES\s*=\s*\{", html_text)
+    if not m:
+        return None
+    end = html_text.find("\n};", m.start())
+    blob = html_text[m.start(): end if end > 0 else len(html_text)]
+    out: Dict[str, str] = {}
+    for lm in re.finditer(r'"([a-z0-9-]+)"\s*:\s*\{\s*label\s*:\s*"([^"]*)"', blob):
+        out[lm.group(1)] = html_mod.unescape(lm.group(2))
+    return out or None
+
+
 def extract_js_tracks(html_text: str) -> Optional[Dict[str, List[str]]]:
     """index.html 의 `var TRACKS = { ... }` 에서 트랙별 industry 목록을 뽑는다."""
     m = re.search(r"(?:var|const|let)\s+TRACKS\s*=\s*\{", html_text)
@@ -1324,6 +1358,57 @@ def check_normalize(site: Site, idx: Index, gate: Gate, opts: argparse.Namespace
         gate.info(cat, "IND-TRACK-COVERAGE",
                   f"산업 트랙 {len(tracks)}개가 산업 {len(in_tracks)}개를 덮음 / 데이터 산업 {len(idx.industries)}개",
                   "index.html")
+
+    # 4-6b 산업 분류 의미 검증 (2026-12-21, nzpe_taxonomy.py 와 함께)
+    #   - INDUSTRIES 라벨이 정식 라벨과 다르거나 모르는 산업 키가 들어온 경우
+    #   - 비정규 슬러그·별칭(PR, Tourism 등)이 그대로 들어온 경우
+    #   - 제목·기관명 신호 또는 같은 기관 다수 산업과 어긋나는 분류(IND-MISMATCH / IND-ORG-OUTLIER)
+    #   - 기관이 직접 확인해 확정한 산업을 덮어쓴 경우(IND-CONFIRMED-CHANGED, 오류)
+    if TAXONOMY_INDUSTRY_LABELS:
+        js_labels = extract_js_industry_labels(site.index_html)
+        if js_labels is not None:
+            for ind, canonical in TAXONOMY_INDUSTRY_LABELS.items():
+                if ind in js_labels and js_labels[ind] != canonical:
+                    gate.warn(cat, "IND-LABEL-DRIFT",
+                              "INDUSTRIES 라벨이 정식 산업 라벨(nzpe_taxonomy)과 다름",
+                              f"{ind}: {js_labels[ind]!r} != {canonical!r}",
+                              summary=f"{ind}: {js_labels[ind]!r} != {canonical!r}")
+            for ind in sorted(set(js_labels) - set(TAXONOMY_INDUSTRY_LABELS)):
+                gate.warn(cat, "IND-LABEL-UNKNOWN",
+                          "정식 산업 목록(nzpe_taxonomy)에 없는 INDUSTRIES 키",
+                          ind, summary=ind)
+        if taxonomy_alias_problems is not None:
+            for a in taxonomy_alias_problems(idx.events):
+                label = f"{a.get('org')} · {a.get('title')}"
+                if a.get("suggested"):
+                    gate.warn(cat, "IND-ALIAS",
+                              "정규 슬러그 대신 별칭·비정규 표기가 쓰임",
+                              f"{a.get('value')!r} → {a.get('suggested')!r} · {label}",
+                              summary=f"{a.get('value')!r} → {a.get('suggested')!r} · {label}")
+                else:
+                    gate.warn(cat, "IND-UNKNOWN-NAME",
+                              "정식 산업 목록에 없는 industry 값",
+                              f"{a.get('value')!r} · {label}", summary=f"{a.get('value')!r} · {label}")
+        if taxonomy_classify_events is not None:
+            for s in taxonomy_classify_events(idx.events):
+                detail = f"{s['org']} · {s['title']} ({s['from']} → {s['to']})"
+                if s["code"] == "IND-CONFIRMED":
+                    gate.error(cat, "IND-CONFIRMED-CHANGED",
+                               "기관이 직접 확인해 확정한 산업을 데이터가 덮어씀(ORG_CONFIRMED)",
+                               f"{detail} — {s['reason']}", summary=f"{s['org']} → {s['to']}")
+                elif s["code"] == "IND-OUTLIER":
+                    gate.info(cat, "IND-ORG-OUTLIER",
+                              "같은 기관의 다수 산업과 다르고 제목·유형이 자기 산업을 뒷받침하지 않음(검토 항목)",
+                              f"{detail} — {s['reason']}", summary=f"{s['org']} {s['from']} → {s['to']}")
+                else:
+                    gate.warn(cat, "IND-MISMATCH",
+                              "행사 제목·기관명 신호와 산업 분류가 어긋남",
+                              f"{detail} — {s['reason']}",
+                              summary=f"{s['date']} · {s['org']} {s['from']} → {s['to']}")
+        gate.info(cat, "IND-TAXONOMY",
+                  f"산업 분류 규칙 nzpe_taxonomy {TAXONOMY_VERSION} 적용: 산업 {len(TAXONOMY_INDUSTRY_LABELS)}개 · "
+                  f"제목 신호 {len(TAXONOMY_TITLE_SIGNALS)} · 기관명 신호 {len(TAXONOMY_ORG_SIGNALS)} · "
+                  f"기관 확정 {len(TAXONOMY_ORG_CONFIRMED)}", "index.html")
 
     # 4-7 기관명 표기 흔들림
     org_groups: Dict[str, List[str]] = collections.defaultdict(list)

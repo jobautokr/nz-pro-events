@@ -641,8 +641,8 @@ SUMMARY:Code Craft Dunedin - February Meetup (at Startup Dunedin)
 DTSTART;TZID=Pacific/Auckland:20270202T173000
 DTEND;TZID=Pacific/Auckland:20270202T190000
 LOCATION:The Startup Space\, Cnr Leith Bank St and Forth St\, Dunedin
-DESCRIPTION:Code Craft Dunedin / Startup Dunedin · Young Professionals 
- · Networking\nVisit website: https://www.meetup.com/code-craft-dunedin/
+DESCRIPTION:Code Craft Dunedin / Startup Dunedin · Tech · Networking\nV
+ isit website: https://www.meetup.com/code-craft-dunedin/
 URL:https://www.meetup.com/code-craft-dunedin/
 END:VEVENT
 BEGIN:VEVENT
@@ -695,8 +695,8 @@ SUMMARY:TechTuesday - February '27
 DTSTART;TZID=Pacific/Auckland:20270202T170000
 DTEND;TZID=Pacific/Auckland:20270202T193000
 LOCATION:Christchurch
-DESCRIPTION:Canterbury Tech · Young Professionals · Networking\nVisit w
- ebsite: https://www.startupjobs.nz/events/6976-techtuesday-february-27
+DESCRIPTION:Canterbury Tech · Tech · Networking\nVisit website: https:/
+ /www.startupjobs.nz/events/6976-techtuesday-february-27
 URL:https://www.startupjobs.nz/events/6976-techtuesday-february-27
 END:VEVENT
 BEGIN:VEVENT
@@ -1459,8 +1459,8 @@ SUMMARY:YKIA National AI Conference NZ 2027
 DTSTART;TZID=Pacific/Auckland:20270212T083000
 DTEND;TZID=Pacific/Auckland:20270212T170000
 LOCATION:Novotel Auckland Airport\, 35 Tom Pearce Drive
-DESCRIPTION:Young Kiwi in AI · Young Professionals · Conference\nVisit 
- website: https://www.youngkiwisai.nz/conference
+DESCRIPTION:Young Kiwi in AI · Tech · Conference\nVisit website: https:
+ //www.youngkiwisai.nz/conference
 URL:https://www.youngkiwisai.nz/conference
 END:VEVENT
 BEGIN:VEVENT
@@ -1539,8 +1539,8 @@ SUMMARY:Southern Cross Round the Bays Wellington 2027 - fundraise for You
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 LOCATION:Wellington
-DESCRIPTION:Youthline · Young Professionals · Networking\nVisit website
- : https://www.asb.co.nz/community/youthline-mental-health-help.html
+DESCRIPTION:Youthline · Community · Networking\nVisit website: https://
+ www.asb.co.nz/community/youthline-mental-health-help.html
 URL:https://www.asb.co.nz/community/youthline-mental-health-help.html
 END:VEVENT
 BEGIN:VEVENT
@@ -2320,8 +2320,8 @@ SUMMARY:Women in Finance 2027
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 LOCATION:Grand Millennium\, Auckland
-DESCRIPTION:Financial Services Federation · Young Professionals · Netwo
- rking\nVisit website: https://fsf.org.nz/women-in-finance-2027
+DESCRIPTION:Financial Services Federation · Finance · Networking\nVisit
+  website: https://fsf.org.nz/women-in-finance-2027
 URL:https://fsf.org.nz/women-in-finance-2027
 END:VEVENT
 BEGIN:VEVENT
@@ -2522,8 +2522,8 @@ SUMMARY:Southern Cross Round the Bays Christchurch 2027 - fundraise for Y
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 LOCATION:Christchurch
-DESCRIPTION:Youthline · Young Professionals · Networking\nVisit website
- : https://www.asb.co.nz/community/youthline-mental-health-help.html
+DESCRIPTION:Youthline · Community · Networking\nVisit website: https://
+ www.asb.co.nz/community/youthline-mental-health-help.html
 URL:https://www.asb.co.nz/community/youthline-mental-health-help.html
 END:VEVENT
 BEGIN:VEVENT
@@ -3747,8 +3747,8 @@ SUMMARY:Aurora Climate Tech Summit 2027
 DTSTART;TZID=Pacific/Auckland:20270302T091500
 DTEND;TZID=Pacific/Auckland:20270302T183000
 LOCATION:Shed 6\, Wellington
-DESCRIPTION:Creative HQ · Young Professionals · Conference\nVisit websi
- te: https://events.creativehq.co.nz/AuroraClimateTechSummit2027#/
+DESCRIPTION:Creative HQ · Tech · Conference\nVisit website: https://eve
+ nts.creativehq.co.nz/AuroraClimateTechSummit2027#/
 URL:https://events.creativehq.co.nz/AuroraClimateTechSummit2027#/
 END:VEVENT
 BEGIN:VEVENT
@@ -3929,8 +3929,8 @@ SUMMARY:TechTuesday - March '27
 DTSTART;TZID=Pacific/Auckland:20270302T170000
 DTEND;TZID=Pacific/Auckland:20270302T193000
 LOCATION:Christchurch
-DESCRIPTION:Canterbury Tech · Young Professionals · Networking\nVisit w
- ebsite: https://www.startupjobs.nz/events/6977-techtuesday-march-27
+DESCRIPTION:Canterbury Tech · Tech · Networking\nVisit website: https:/
+ /www.startupjobs.nz/events/6977-techtuesday-march-27
 URL:https://www.startupjobs.nz/events/6977-techtuesday-march-27
 END:VEVENT
 BEGIN:VEVENT
@@ -4354,9 +4354,9 @@ SUMMARY:Taranaki Disability Transition Expo 2027
 DTSTART;TZID=Pacific/Auckland:20270305T100000
 DTEND;TZID=Pacific/Auckland:20270305T150000
 LOCATION:TSB Stadium\, 1 Rogan Street\, New Plymouth Central
-DESCRIPTION:Taranaki Disabilities Information Centre Trust · Young Profe
- ssionals · Expo\nVisit website: https://firstport.co.nz/item/event/taran
- aki-disability-transition-expo-2027
+DESCRIPTION:Taranaki Disabilities Information Centre Trust · Community 
+ · Expo\nVisit website: https://firstport.co.nz/item/event/taranaki-disab
+ ility-transition-expo-2027
 URL:https://firstport.co.nz/item/event/taranaki-disability-transition-exp
  o-2027
 END:VEVENT
@@ -4424,8 +4424,8 @@ SUMMARY:Seaweek | Kaupapa Moana 2027 starts
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 LOCATION:Nationwide
-DESCRIPTION:Sir Peter Blake Trust (BLAKE / MERC) · Young Professionals 
- · Seminar\nVisit website: https://seaweek.org.nz/seaweek-2027/
+DESCRIPTION:Sir Peter Blake Trust (BLAKE / MERC) · Environment · Semina
+ r\nVisit website: https://seaweek.org.nz/seaweek-2027/
 URL:https://seaweek.org.nz/seaweek-2027/
 END:VEVENT
 BEGIN:VEVENT
@@ -4434,9 +4434,9 @@ SUMMARY:Southland Big Give 2027
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 LOCATION:Te Anau
-DESCRIPTION:Southland Student Volunteer Army (SVA) · Young Professionals
-  · Volunteering\nVisit website: https://mailchi.mp/f7494d358379/rp7zqhdy
- i9-894?e=73fb52ffe5
+DESCRIPTION:Southland Student Volunteer Army (SVA) · Community · Volunt
+ eering\nVisit website: https://mailchi.mp/f7494d358379/rp7zqhdyi9-894?e=7
+ 3fb52ffe5
 URL:https://mailchi.mp/f7494d358379/rp7zqhdyi9-894?e=73fb52ffe5
 END:VEVENT
 BEGIN:VEVENT
@@ -4446,9 +4446,8 @@ SUMMARY:[Deadline] Youth Week 2027 Grants applications close
 DTSTART;TZID=Pacific/Auckland:20270307T170000
 DTEND;TZID=Pacific/Auckland:20270307T180000
 LOCATION:Online
-DESCRIPTION:Ara Taiohi / Ministry of Youth Development · Young Professio
- nals · Mentoring\nVisit website: https://www.arataiohi.org.nz/youth-week
- /grants
+DESCRIPTION:Ara Taiohi / Ministry of Youth Development · Community · Me
+ ntoring\nVisit website: https://www.arataiohi.org.nz/youth-week/grants
 URL:https://www.arataiohi.org.nz/youth-week/grants
 END:VEVENT
 BEGIN:VEVENT
@@ -4471,8 +4470,8 @@ SUMMARY:Southern Cross Round the Bays Auckland 2027 - fundraise for Youth
 DTSTART;TZID=Pacific/Auckland:20270307T090000
 DTEND;TZID=Pacific/Auckland:20270307T100000
 LOCATION:Quay Street / Tamaki Drive\, Auckland CBD to St Heliers
-DESCRIPTION:Youthline · Young Professionals · Networking\nVisit website
- : https://rtbauckland27.grassrootz.com/youthline-new-zealand
+DESCRIPTION:Youthline · Community · Networking\nVisit website: https://
+ rtbauckland27.grassrootz.com/youthline-new-zealand
 URL:https://rtbauckland27.grassrootz.com/youthline-new-zealand
 END:VEVENT
 BEGIN:VEVENT
@@ -5395,8 +5394,8 @@ SUMMARY:ForestTECH 2027 - Rotorua
 DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270318
 LOCATION:Rotorua
-DESCRIPTION:Innovatek (ForestTECH) · Industry · Conference\nVisit websi
- te: https://innovatek.co.nz/event/foresttech-2027/
+DESCRIPTION:Innovatek (ForestTECH) · Agriculture · Conference\nVisit we
+ bsite: https://innovatek.co.nz/event/foresttech-2027/
 URL:https://innovatek.co.nz/event/foresttech-2027/
 END:VEVENT
 BEGIN:VEVENT
@@ -5518,8 +5517,8 @@ SUMMARY:ASB Polyfest 2027 — Diversity and Pasifika Stages
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 LOCATION:Manukau Sports Bowl\, Auckland
-DESCRIPTION:ASB Polyfest · Young Professionals · Festival\nVisit websit
- e: https://www.instagram.com/p/DXD5VROE_Nt/
+DESCRIPTION:ASB Polyfest · Community · Festival\nVisit website: https:/
+ /www.instagram.com/p/DXD5VROE_Nt/
 URL:https://www.instagram.com/p/DXD5VROE_Nt/
 END:VEVENT
 BEGIN:VEVENT
@@ -5655,9 +5654,9 @@ SUMMARY:NZ Planning Conference 2027 (NZPIC27)
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 LOCATION:Christchurch Town Hall
-DESCRIPTION:NZ Planning Institute · Architecture · Conference\nVisit we
- bsite: https://planning.org.nz/ModularPage?Action=View&ModularPage_id=100
- 0219
+DESCRIPTION:NZ Planning Institute · Urban Development · Conference\nVis
+ it website: https://planning.org.nz/ModularPage?Action=View&ModularPage_i
+ d=1000219
 URL:https://planning.org.nz/ModularPage?Action=View&ModularPage_id=100021
  9
 END:VEVENT
@@ -6042,9 +6041,9 @@ SUMMARY:Pride Youth Ball — Wellington Pride Festival
 DTSTART;TZID=Pacific/Auckland:20270320T183000
 DTEND;TZID=Pacific/Auckland:20270320T223000
 LOCATION:Wellington
-DESCRIPTION:Wellington Pride Festival · Young Professionals · Networkin
- g\nVisit website: https://gayexpress.co.nz/aotearoa-pride-guide/?festival
- =wellington
+DESCRIPTION:Wellington Pride Festival · Community · Networking\nVisit w
+ ebsite: https://gayexpress.co.nz/aotearoa-pride-guide/?festival=wellingto
+ n
 URL:https://gayexpress.co.nz/aotearoa-pride-guide/?festival=wellington
 END:VEVENT
 BEGIN:VEVENT
@@ -7902,8 +7901,8 @@ SUMMARY:TRENZ 2027
 DTSTART;VALUE=DATE:20270511
 DTEND;VALUE=DATE:20270514
 LOCATION:Te Pae Christchurch Convention Centre
-DESCRIPTION:Tourism Industry Aotearoa · Industry · Conference & Trade S
- how\nVisit website: https://www.tia.org.nz/events/trenz/
+DESCRIPTION:Tourism Industry Aotearoa · Hospitality & Tourism · Confere
+ nce & Trade Show\nVisit website: https://www.tia.org.nz/events/trenz/
 URL:https://www.tia.org.nz/events/trenz/
 END:VEVENT
 BEGIN:VEVENT
@@ -9283,8 +9282,8 @@ SUMMARY:HNZ27 Hospitality and Accommodation Conference
 DTSTART;VALUE=DATE:20270621
 DTEND;VALUE=DATE:20270623
 LOCATION:New Zealand International Convention Centre (NZICC)
-DESCRIPTION:Hospitality NZ · Industry · Conference\nVisit website: http
- s://www.hospitality.org.nz/whats-on/hnz27-conference
+DESCRIPTION:Hospitality NZ · Hospitality & Tourism · Conference\nVisit 
+ website: https://www.hospitality.org.nz/whats-on/hnz27-conference
 URL:https://www.hospitality.org.nz/whats-on/hnz27-conference
 END:VEVENT
 BEGIN:VEVENT
@@ -9380,8 +9379,8 @@ SUMMARY:Hospitality New Zealand Breakfast at Fine Food New Zealand
 DTSTART;TZID=Pacific/Auckland:20270623T090000
 DTEND;TZID=Pacific/Auckland:20270623T100000
 LOCATION:Auckland
-DESCRIPTION:Hospitality NZ · Industry · Breakfast Event\nVisit website:
-  https://www.hospitality.org.nz/whats-on/hnz27-conference
+DESCRIPTION:Hospitality NZ · Hospitality & Tourism · Breakfast Event\nV
+ isit website: https://www.hospitality.org.nz/whats-on/hnz27-conference
 URL:https://www.hospitality.org.nz/whats-on/hnz27-conference
 END:VEVENT
 BEGIN:VEVENT

@@ -49,6 +49,16 @@
       "source": "/events/ai-and-the-human-edge-2027-02-10/",
       "destination": "/events/beyond-ai-whats-really-needed-to-thrive-in-practice-2027-02-10/",
       "statusCode": 301
+    },
+    {
+      "source": "/christchurch-young-professionals-events",
+      "destination": "/christchurch-events/",
+      "statusCode": 301
+    },
+    {
+      "source": "/christchurch-young-professionals-events/",
+      "destination": "/christchurch-events/",
+      "statusCode": 301
     }
   ]
 }
