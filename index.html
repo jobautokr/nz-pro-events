@@ -136,67 +136,36 @@ img{max-width:100%}
 .container{max-width:1264px;margin:0 auto;padding:0 24px}
 
 /* ============ hero ============ */
-.hero{margin-top:16px}
+/* Compact single-row hero: headline and summary on the left, live counts and
+   the checked date on the right. The calendar sits directly underneath so the
+   first screen on a laptop shows the search box and the calendar itself. */
+.hero{margin-top:12px}
 .hero-card{
-  position:relative;background:var(--navy);color:#fff;border-radius:16px;
-  padding:30px 32px 28px;overflow:hidden;
-  display:grid;grid-template-columns:minmax(0,1.42fr) minmax(330px,.58fr);gap:38px;align-items:center;
+  position:relative;background:var(--navy);color:#fff;border-radius:14px;
+  padding:16px 24px 15px;overflow:hidden;
+  display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:center;
 }
 .hero-copy{min-width:0}
+.hero-meta{display:flex;flex-direction:column;align-items:flex-end;gap:7px;min-width:0}
 .hero-card::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:var(--gold);opacity:.9}
 .eyebrow{
-  display:flex;align-items:center;gap:10px;margin:0 0 14px;
-  font-size:11.5px;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:#e0c489;
+  display:flex;align-items:center;gap:10px;margin:0 0 5px;
+  font-size:10.5px;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:#e0c489;
 }
 .eyebrow::before{content:"";width:22px;height:1px;background:#e0c489;opacity:.7}
 .hero h1{
-  font-family:var(--serif);font-weight:600;font-size:clamp(30px,2.95vw,44px);
-  line-height:1.07;letter-spacing:-.015em;margin:0 0 10px;max-width:17em;
+  font-family:var(--serif);font-weight:600;font-size:clamp(24px,2.45vw,34px);
+  line-height:1.08;letter-spacing:-.015em;margin:0 0 4px;max-width:26em;
 }
 .hero h1 em{font-style:normal;color:#e8cf9b}
-.lede{margin:0;color:rgba(255,255,255,.76);font-size:15px;line-height:1.5;max-width:56ch}
-.hero-stats{display:flex;flex-wrap:wrap;align-items:center;gap:0;margin:20px 0 0;padding:0;list-style:none}
-.hero-stats li{display:flex;align-items:baseline;gap:7px;padding:0 18px 0 0;margin:0 18px 0 0;border-right:1px solid rgba(255,255,255,.16)}
+.lede{margin:0;color:rgba(255,255,255,.76);font-size:13.5px;line-height:1.45;max-width:80ch}
+.hero-stats{display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-end;gap:0;margin:0;padding:0;list-style:none}
+.hero-stats li{display:flex;align-items:baseline;gap:6px;padding:0 12px 0 0;margin:0 12px 0 0;border-right:1px solid rgba(255,255,255,.16);white-space:nowrap}
 .hero-stats li:last-child{border-right:0;margin-right:0;padding-right:0}
-.hero-stats b{font-size:19px;font-weight:650;letter-spacing:-.01em;font-variant-numeric:tabular-nums}
-.hero-stats span{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:rgba(255,255,255,.6);font-weight:600}
-.hero-checked{margin:18px 0 0;font-size:12px;color:rgba(255,255,255,.55);display:flex;align-items:center;gap:6px}
+.hero-stats b{font-size:17px;font-weight:650;letter-spacing:-.01em;font-variant-numeric:tabular-nums}
+.hero-stats span{font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:rgba(255,255,255,.6);font-weight:600}
+.hero-checked{margin:0;font-size:11.5px;color:rgba(255,255,255,.55);display:flex;align-items:center;gap:6px;white-space:nowrap}
 .hero-checked svg{flex:none;opacity:.8}
-/* hero subscribe card: weekly email digest + one-click full calendar feed */
-.hero-sub{
-  background:#fff;color:var(--ink);border-radius:12px;padding:16px 18px 15px;
-  display:flex;flex-direction:column;gap:9px;align-self:center;min-width:0;
-  box-shadow:0 10px 30px rgba(4,14,26,.22);
-}
-.hsub-eyebrow{margin:0;font-size:10px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--gold-ink)}
-.hsub-title{font-family:var(--serif);font-size:21px;font-weight:600;line-height:1.15;letter-spacing:-.01em;margin:0}
-.hsub-note{margin:0;font-size:12.5px;line-height:1.45;color:var(--muted)}
-.hsubform{display:grid;gap:7px;min-width:0}
-.hsubrow{display:flex;gap:7px;min-width:0}
-.hsubrow input[type="email"]{
-  flex:1 1 0;width:0;min-width:0;height:40px;border:1px solid var(--line);border-radius:9px;
-  background:#fff;color:var(--ink);padding:0 11px;font-size:14px;
-}
-.hsubrow input[type="email"]:focus{outline:none;border-color:var(--navy);box-shadow:0 0 0 3px rgba(15,36,56,.10)}
-.hsubbtn{
-  flex:none;height:40px;padding:0 15px;border:0;border-radius:9px;background:var(--navy);color:#fff;
-  font-size:13.5px;font-weight:650;white-space:nowrap;
-}
-.hsubbtn:hover{background:var(--navy-2)}
-.hsubcheck{display:flex;align-items:flex-start;gap:7px;font-size:11.5px;line-height:1.4;color:#55657a;cursor:pointer}
-.hsubcheck input{width:16px;height:16px;margin:1px 0 0;accent-color:var(--navy);flex:none}
-.hsubstatus{margin:0;font-size:12px;font-weight:600;color:var(--gold-ink)}
-.hsubstatus:empty{display:none}
-.hsubcal{border-top:1px solid var(--line-soft);padding-top:9px;display:grid;gap:6px}
-.hsubcal-label{margin:0;font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
-.hsubcal-row{display:flex;gap:6px;flex-wrap:wrap}
-.hsubcalbtn{
-  display:inline-flex;align-items:center;justify-content:center;gap:5px;min-height:34px;padding:0 11px;
-  border:1px solid var(--line);border-radius:8px;background:#fff;color:#22344a;
-  font-size:12px;font-weight:600;text-decoration:none;white-space:nowrap;cursor:pointer;
-}
-.hsubcalbtn:hover{border-color:var(--navy);color:var(--navy);background:#f4f7fb}
-.hsubcal-note{margin:0;font-size:11px;line-height:1.35;color:var(--muted)}
 .searchfield{position:relative;display:block}
 .searchfield svg{position:absolute;left:12px;top:50%;transform:translateY(-50%);color:#8492a6;pointer-events:none}
 .searchfield input{
@@ -279,7 +248,6 @@ img{max-width:100%}
 .fcond input{margin-top:2px}
 .fcond.on{background:#eef4fb}
 .fcond.on .fctext b{color:var(--navy)}
-.feedbtn[aria-pressed="true"]{background:var(--gold-wash);border-color:#e3cd9f;color:var(--gold-ink)}
 .pillbtn:disabled{opacity:.45;cursor:default}
 .pillbtn:disabled:hover{border-color:var(--line);background:inherit}
 .mtrack{font-weight:700;font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:#4b5d73;margin-top:2px}
@@ -386,6 +354,7 @@ img{max-width:100%}
 }
 .dayhead h2{font-family:var(--serif);font-size:25px;font-weight:600;margin:0;letter-spacing:-.012em}
 .dayhead span{font-size:13px;color:var(--muted);font-weight:550}
+.dayempty{margin-top:18px}
 .cards{display:grid;gap:14px;align-items:start}
 @media (min-width:820px){.cards{grid-template-columns:1fr 1fr}}
 .card{
@@ -680,62 +649,6 @@ img{max-width:100%}
 }
 .orgmonthhead span{font-family:var(--sans);font-size:12.5px;font-weight:600;color:var(--muted)}
 
-/* ============ on the horizon (upcoming highlights) ============ */
-.horizon{
-  margin-top:14px;background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);
-  box-shadow:0 1px 2px rgba(15,36,56,.04);padding:15px 20px 17px;
-}
-.horizon-head{
-  display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;
-  padding:0 2px 11px;border-bottom:1px solid var(--line-soft);
-}
-.horizon-head .eyebrow{margin:0;color:var(--gold-ink);font-size:10.5px}
-.horizon-head .eyebrow::before{background:var(--gold);opacity:.6}
-.horizon-head h2{font-family:var(--serif);font-size:20px;font-weight:600;margin:0;letter-spacing:-.01em}
-.horizon-note{margin:0 0 0 auto;font-size:12px;font-weight:600;color:#8492a6;letter-spacing:.02em;font-variant-numeric:tabular-nums}
-.horizon-ctl{display:inline-flex;align-items:center;gap:6px;margin-left:6px;align-self:center}
-.hctl{width:30px;height:30px;display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--line);background:#fff;border-radius:8px;color:var(--navy);font-size:19px;line-height:1;padding:0 0 2px}
-.hctl:hover:not(:disabled){background:#f1f5fa;border-color:#c5d1e0}
-.hctl:disabled{opacity:.35;cursor:default}
-.horizon-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
-.horizon-list > li{display:flex;min-width:0}
-.horizon-list > li + li{border-left:1px solid var(--line-soft)}
-.hl{
-  display:flex;flex-direction:column;gap:6px;width:100%;text-align:left;
-  background:none;border:0;border-radius:8px;padding:13px 18px 5px;margin:0;
-  font-family:inherit;color:inherit;transition:background .15s ease;
-}
-@media (prefers-reduced-motion:reduce){.hl{transition:none}}
-.hl:hover{background:#f9fbfd}
-.hl:focus-visible{outline-offset:-2px}
-.horizon-list > li:first-child .hl{padding-left:2px}
-.horizon-list > li:last-child .hl{padding-right:2px}
-.hl-date{
-  font-size:11px;font-weight:700;letter-spacing:.11em;text-transform:uppercase;
-  color:var(--gold-ink);font-variant-numeric:tabular-nums;
-}
-.hl-title{
-  font-family:var(--serif);font-size:15.5px;font-weight:600;line-height:1.3;color:var(--navy);
-  letter-spacing:-.005em;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;
-}
-.hl-ind{
-  display:inline-flex;align-items:center;gap:6px;font-size:10px;font-weight:700;
-  letter-spacing:.09em;text-transform:uppercase;color:#4b5d73;
-}
-.hl-ind i{width:6px;height:6px;border-radius:50%;background:var(--c,#64748b);flex:none}
-.hl-meta{display:flex;align-items:center;gap:8px;min-width:0;margin-top:auto;padding-top:3px}
-.hl-org{
-  font-size:12px;font-weight:550;color:var(--muted);white-space:nowrap;
-  overflow:hidden;text-overflow:ellipsis;min-width:0;flex:1 1 auto;
-}
-.hl-fmt{
-  flex:none;display:inline-flex;align-items:center;gap:4px;max-width:100%;
-  font-size:10.5px;font-weight:650;color:#41536b;background:#f2f5fa;border-radius:4px;padding:2px 6px;
-  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
-}
-.hl-fmt svg{flex:none;opacity:.75}
-.hl-fmt.online{background:#eaf4f2;color:#0f6b62}
-
 /* ============ for organisers ============ */
 .organisers{
   scroll-margin-top:96px;
@@ -826,33 +739,6 @@ img{max-width:100%}
 .sharenotice button{border:1px solid #8cc7b5;background:#fff;border-radius:7px;padding:6px 10px;font-size:12.5px;font-weight:650;color:#0f6652}
 .sharenotice button.dismiss{border:0;background:none;text-decoration:underline;color:#14514a;padding:6px 2px}
 
-.feedsheet{max-width:640px;padding-top:0}
-.feedsheet > .sheet-head{
-  position:sticky;top:0;z-index:5;background:#fff;
-  margin:0 -22px;padding:8px 22px 12px;border-bottom:1px solid var(--line-soft);
-}
-.feedstatusrow{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:14px 0 4px}
-.feedsummary{font-size:12.5px;color:var(--muted);font-weight:550}
-.feedlabel{margin:16px 0 7px;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#8492a6}
-.feedrow{display:flex;flex-wrap:wrap;gap:6px}
-.feedpicked{
-  display:inline-flex;align-items:center;gap:5px;min-height:32px;padding:0 10px;border-radius:999px;
-  border:1px solid var(--line);background:#fff;font-size:12.5px;font-weight:550;color:#33465c;white-space:nowrap;
-}
-.feedpicked .n{font-size:10.5px;font-weight:600;color:#8b98a9;font-variant-numeric:tabular-nums}
-.feedpicked .tdot{width:5px;height:5px;border-radius:50%;background:var(--c,#8492a6);flex:none}
-.feedpicked[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:#fff}
-.feedpicked[aria-pressed="true"] .n{color:rgba(255,255,255,.7)}
-.feedpicked[aria-pressed="true"] .tdot{background:#fff;opacity:.9}
-.feedpreset{background:var(--gold-wash);border-color:#e3cd9f;color:var(--gold-ink);font-weight:600}
-.feedpreset:hover{background:#f6ead0}
-.feedfoot{
-  display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:20px;padding:14px 0 2px;
-  border-top:1px solid var(--line-soft);position:sticky;bottom:-24px;background:#fff;
-}
-.feedfoot .org-primary{flex:0 0 auto;min-width:150px;height:44px;padding:0 18px}
-.feedfoot .pillbtn{background:#fff}
-
 .toast{
   position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(16px);z-index:300;
   background:var(--navy);color:#fff;padding:11px 16px;border-radius:10px;font-size:13.5px;font-weight:600;
@@ -873,8 +759,9 @@ img{max-width:100%}
   .trow.mainrow .savedtoggle{padding:0 9px}
 }
 @media (max-width:1120px){
-  .hero-card{padding:24px 26px;grid-template-columns:minmax(0,1.3fr) minmax(300px,.7fr);gap:28px}
-  .hero h1{font-size:clamp(28px,3.1vw,38px)}
+  .hero-card{padding:14px 20px 13px;gap:18px}
+  .hero h1{font-size:clamp(23px,2.6vw,30px)}
+  .hero-stats li{padding-right:10px;margin-right:10px}
   .brand{gap:10px}
 }
 @media (max-width:980px){
@@ -884,16 +771,6 @@ img{max-width:100%}
   .newsletter{padding:26px 26px;gap:24px}
   .nlrow{flex-wrap:wrap}
   .nlbtn{width:100%}
-}
-/* Between the phone layout and a full desktop row, four highlights in a line
-   squeeze the organiser names away, so they sit two by two instead. */
-@media (min-width:861px) and (max-width:1179px){
-  .horizon-list{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .horizon-list > li + li{border-left:0}
-  .horizon-list > li:nth-child(2n){border-left:1px solid var(--line-soft)}
-  .horizon-list > li:nth-child(n+3){border-top:1px solid var(--line-soft)}
-  .horizon-list > li:nth-child(odd) .hl{padding-left:2px}
-  .horizon-list > li:nth-child(even) .hl{padding-right:2px}
 }
 @media (max-width:860px){
   .topbar-inner{height:56px;padding:0 16px;gap:12px}
@@ -910,29 +787,25 @@ img{max-width:100%}
   .nav-cta{margin:6px 0 0;text-align:center;padding:12px}
   .container{padding:0 16px}
 
-  /* hero: copy first, then the subscribe card stacked beneath it */
-  .hero{margin-top:12px}
-  .hero-card{padding:20px 18px 18px;border-radius:12px;grid-template-columns:minmax(0,1fr);gap:14px;align-items:stretch}
-  .hero-sub{padding:14px 14px 13px;gap:8px}
-  .hsub-title{font-size:19px}
-  .hsub-note{font-size:12px}
+  /* hero: compact copy first, counts and checked date in a row beneath it */
+  .hero{margin-top:10px}
+  .hero-card{padding:14px 16px 13px;border-radius:12px;grid-template-columns:minmax(0,1fr);gap:10px;align-items:stretch}
   .hero-card::before{height:2px}
-  .eyebrow{font-size:10px;letter-spacing:.13em;margin:0 0 8px}
+  .eyebrow{font-size:9.5px;letter-spacing:.13em;margin:0 0 4px}
   .eyebrow::before{width:14px}
-  .hero h1{font-size:clamp(25px,7.2vw,30px);line-height:1.08;margin:0 0 8px}
-  .lede{font-size:13px;line-height:1.45;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
-  .hero-stats{margin-top:16px;flex-wrap:wrap;row-gap:9px}
-  .hero-stats li{padding-right:12px;margin-right:12px}
-  .hero-stats b{font-size:15px}
-  .hero-stats span{font-size:10px}
-  .hero-checked{margin-top:14px;font-size:11px}
-  .hsubrow input[type="email"]{height:42px;font-size:16px}
-  .hsubbtn{height:42px}
+  .hero h1{font-size:clamp(23px,6.6vw,28px);line-height:1.08;margin:0 0 4px}
+  .lede{font-size:12.5px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .hero-meta{flex-direction:row;flex-wrap:wrap;align-items:center;justify-content:flex-start;gap:6px 12px}
+  .hero-stats{margin:0;flex-wrap:wrap;row-gap:6px;justify-content:flex-start}
+  .hero-stats li{padding-right:10px;margin-right:10px}
+  .hero-stats b{font-size:14px}
+  .hero-stats span{font-size:9.5px}
+  .hero-checked{margin:0;font-size:10.5px}
   .searchfield input{height:42px;font-size:14.5px}
 
   /* toolbar: two field rows + one horizontally scrolling filter strip */
   #browse{scroll-margin-top:64px}
-  .toolbar{position:relative;z-index:60;margin-top:12px;background:transparent;border-bottom:0}
+  .toolbar{position:relative;top:auto;z-index:60;margin-top:12px;background:transparent;border-bottom:0}
   .toolbar-inner{padding:0 16px}
   .trow{flex-wrap:wrap;gap:7px}
   .trow + .trow{margin-top:7px}
@@ -957,7 +830,6 @@ img{max-width:100%}
   .trow.mainrow .seg button{padding:0 9px}
   .trow.mainrow .seg button svg{display:block;width:15px;height:15px}
   .trow.mainrow .seglbl{display:none}
-  .trow.mainrow .savedtext,.trow.mainrow .fset{display:none}
   .trow.mainrow .savedtoggle,.trow.mainrow .pillbtn{gap:4px}
   .trow.mainrow .savedtoggle,.trow.mainrow .pillbtn,.trow.mainrow #clear{flex:0 0 auto}
   .toggle{min-height:30px;font-size:12px;padding:0 9px}
@@ -1019,34 +891,8 @@ img{max-width:100%}
   .foot-legal{padding:12px 16px 22px;font-size:11px}
   .sheetgrid,.citygrid{grid-template-columns:1fr}
   .sheet{padding:8px 18px 22px}
-  .feedsheet{padding-top:0}
-  .feedsheet > .sheet-head{margin:0 -18px;padding:8px 18px 12px}
   .sheet h2{font-size:20px}
   .calrow{grid-template-columns:1fr}
-
-  /* on the horizon: one swipeable strip of compact cards */
-  .horizon{margin-top:16px;padding:12px 14px 13px;border-radius:12px}
-  .horizon-head{padding:0 0 9px;gap:8px}
-  .horizon-head .eyebrow{font-size:9.5px}
-  .horizon-head h2{font-size:17px}
-  .horizon-note{margin:0;width:auto;flex:1 1 auto;font-size:11px}
-  .horizon-ctl{margin-left:auto;gap:0}
-  /* 44px touch target with the 32px bordered key drawn inside it */
-  .hctl{position:relative;width:44px;height:44px;border:0;border-radius:0;background:transparent;isolation:isolate}
-  .hctl::before{content:"";position:absolute;left:6px;top:6px;width:32px;height:32px;border:1px solid var(--line);border-radius:8px;background:#fff;z-index:-1}
-  .hctl:hover:not(:disabled){border-color:transparent;background:transparent}
-  .hctl:hover:not(:disabled)::before{border-color:#c5d1e0;background:#f1f5fa}
-  .horizon-list{
-    display:flex;gap:9px;overflow-x:auto;scroll-snap-type:x mandatory;
-    -webkit-overflow-scrolling:touch;scrollbar-width:none;padding-bottom:2px;
-  }
-  .horizon-list::-webkit-scrollbar{display:none}
-  .horizon-list > li{flex:0 0 78%;border-left:0;scroll-snap-align:start}
-  .hl{border:1px solid var(--line-soft);border-radius:10px;padding:11px 12px 10px;gap:5px;min-height:118px}
-  .horizon-list > li:first-child .hl,
-  .horizon-list > li:last-child .hl{padding-left:12px;padding-right:12px}
-  .hl-title{font-size:14.5px;-webkit-line-clamp:2}
-  .hl-org{font-size:11.5px}
 
   .organisers{margin-top:26px;grid-template-columns:1fr;padding:20px 18px 21px;gap:16px;border-radius:12px}
   .organisers h2{font-size:21px}
@@ -1083,8 +929,26 @@ img{max-width:100%}
   .brand-nz{font-size:15.5px}
   .brand-rule{height:15px}
   .brand-sub{font-size:13.5px}
-  .hero h1{font-size:25px}
+  .hero h1{font-size:23px}
   .hero-stats li:nth-child(2){border-right:0}
+}
+
+/* ============ desktop calendar: month grid on the left, the selected day's
+   events on the right, so picking a date never needs a scroll ============ */
+@media (min-width:960px){
+  #calview{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:18px;align-items:start}
+  #calview .calwrap{min-width:0}
+  #calview .day{min-height:108px;padding:6px 6px 5px}
+  #daysection{position:sticky;top:186px;max-height:calc(100vh - 202px);overflow:auto;min-width:0;padding-right:2px}
+  #daysection .dayhead{margin:0 0 10px;padding:0 2px 10px}
+  #daysection .dayhead h2{font-size:20px}
+  #daysection .dayhead span{font-size:12px}
+  #daysection .cards{grid-template-columns:1fr;gap:10px}
+  #daysection .card{grid-template-columns:46px minmax(0,1fr);gap:12px;padding:13px 44px 14px 13px}
+  #daysection .datechip{padding-right:10px}
+  #daysection .datechip .dn{font-size:22px}
+  #daysection .card h3{font-size:15px;line-height:1.34}
+  #daysection .dayempty{margin-top:0}
 }
 </style>
 <script>
@@ -1124,53 +988,13 @@ window.va = window.va || function () { (window.vaq = window.vaq || []).push(argu
     <section class="hero-card" aria-labelledby="herotitle">
       <div class="hero-copy">
         <p class="eyebrow">Aotearoa New Zealand</p>
-        <h1 id="herotitle">Professional events,<br /><em>one calendar.</em></h1>
+        <h1 id="herotitle">Professional events, <em>one calendar.</em></h1>
         <p class="lede">Conferences, webinars, workshops and networking nights from New Zealand’s professional bodies and universities, month by month.</p>
+      </div>
+      <div class="hero-meta">
         <ul class="hero-stats" id="herstats"></ul>
         <p class="hero-checked"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7.5v5l3.5 2"/></svg>Listings checked 21 December 2026</p>
       </div>
-      <aside class="hero-sub" aria-labelledby="hsubtitle">
-        <p class="hsub-eyebrow">Weekly digest &amp; calendar</p>
-        <h2 class="hsub-title" id="hsubtitle">Never miss a deadline</h2>
-        <p class="hsub-note">A free weekly email of new NZ professional events and closing dates. No spam, no account needed.</p>
-        <form class="hsubform" id="herosignupform" action="https://buttondown.com/api/emails/embed-subscribe/nzproevents" method="post" target="_blank">
-          <label class="sr" for="heroemail">Email address</label>
-          <div class="hsubrow">
-            <input type="email" id="heroemail" name="email" placeholder="you@example.com" autocomplete="email" inputmode="email" required />
-            <button type="submit" class="hsubbtn">Subscribe</button>
-          </div>
-          <input type="hidden" name="embed" value="1" />
-          <label class="hsubcheck" for="heronewsletter">
-            <input type="checkbox" id="heronewsletter" />
-            <span>Yes, email me the NZ Pro Events newsletter.</span>
-          </label>
-          <p class="hsubstatus" id="herosignupstatus" aria-live="polite"></p>
-        </form>
-        <div class="hsubcal">
-          <p class="hsubcal-label">Add the full calendar</p>
-          <div class="hsubcal-row">
-            <a class="hsubcalbtn" href="https://calendar.google.com/calendar/render?cid=webcal%3A%2F%2Fwww.nzproevents.co.nz%2Fnz-pro-events.ics" target="_blank" rel="noopener">Google Calendar</a>
-            <button type="button" class="hsubcalbtn" id="herowebcal" data-webcal="webcal://www.nzproevents.co.nz/nz-pro-events.ics">Apple / Outlook</button>
-            <a class="hsubcalbtn" href="/nz-pro-events.ics" download>Download .ics</a>
-          </div>
-          <p class="hsubcal-note">All events in one feed. New listings appear automatically.</p>
-        </div>
-      </aside>
-    </section>
-  </div>
-
-  <div class="container" id="horizonrow">
-    <section class="horizon" id="horizon" aria-labelledby="horizontitle">
-      <div class="horizon-head">
-        <p class="eyebrow">On the horizon</p>
-        <h2 id="horizontitle">Coming up</h2>
-        <p class="horizon-note" id="horizonnote"></p>
-        <div class="horizon-ctl" role="group" aria-label="Coming up pages">
-          <button type="button" class="hctl" id="horizonprev" aria-label="Previous coming up events" title="Previous" disabled>&lsaquo;</button>
-          <button type="button" class="hctl" id="horizonnext" aria-label="Next coming up events" title="Next">&rsaquo;</button>
-        </div>
-      </div>
-      <ol class="horizon-list" id="horizonlist"></ol>
     </section>
   </div>
 
@@ -1231,9 +1055,9 @@ window.va = window.va || function () { (window.vaq = window.vaq || []).push(argu
         </div>
         <div class="field mdwrap" id="filterfield">
           <button type="button" class="msel filterbtn" id="filterbtn" aria-haspopup="true" aria-expanded="false" aria-controls="filterpop"><span class="msellbl" id="filterlabel">Filters</span><span class="fcount hidden" id="filtercount">0</span></button>
-          <div class="mpop hidden" id="filterpop" role="group" aria-label="More filters">
+          <div class="mpop hidden" id="filterpop" role="group" aria-label="Filters">
             <div class="mpop-head">
-              <span class="mpop-title">More filters</span>
+              <span class="mpop-title">Filters</span>
               <button type="button" class="mpop-act" data-mpopclear="cond">Clear</button>
             </div>
             <div class="mpop-body" id="condopts">
@@ -1249,8 +1073,6 @@ window.va = window.va || function () { (window.vaq = window.vaq || []).push(argu
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8L3.6 9.7l5.8-.8z"/></svg>
           <span class="savedlbl"><span class="savedtext">Saved </span>(<span id="savedcount">0</span>)</span>
         </button>
-        <button type="button" class="pillbtn gold feedbtn" id="feedtoggle" aria-pressed="false" title="Set up filters you can switch on in one tap">Set up My Feed</button>
-        <button type="button" class="pillbtn hidden feedbtn" id="feededit" title="Change the filters in My Feed">Edit</button>
         <button type="button" class="pillbtn hidden" id="savedics" title="Download all saved events as one calendar file">Download .ics</button>
         <button type="button" class="clearbtn hidden" id="clear">Clear</button>
         </div>
@@ -1418,40 +1240,6 @@ window.va = window.va || function () { (window.vaq = window.vaq || []).push(argu
       <input type="search" id="dirq" placeholder="Search organisations…" aria-label="Search organisations" />
     </label>
     <div class="dirlist" id="dirlist"></div>
-  </div>
-</div>
-
-<!-- my feed -->
-<div class="overlay" id="feedoverlay">
-  <div class="sheet feedsheet" role="dialog" aria-modal="true" aria-labelledby="feedtitle">
-    <div class="grab" aria-hidden="true"></div>
-    <div class="sheet-head">
-      <div>
-        <h2 id="feedtitle">My Feed</h2>
-        <p>Pick any mix of tracks, industries, cities and conditions. Your choices stay on this device.</p>
-      </div>
-      <button type="button" class="closebtn" id="feedclose" aria-label="Close">✕</button>
-    </div>
-    <div class="feedstatusrow">
-      <button type="button" class="toggle" id="feedapplytoggle" aria-pressed="false">Apply My Feed</button>
-      <span class="feedsummary" id="feedsummary"></span>
-    </div>
-    <p class="feedlabel">Quick presets</p>
-    <div class="feedrow" id="feedpresets"></div>
-    <p class="feedlabel">Tracks</p>
-    <div class="feedrow" id="feedtracks"></div>
-    <p class="feedlabel">Industries</p>
-    <div class="feedrow" id="feedinds"></div>
-    <p class="feedlabel">Cities</p>
-    <div class="feedrow" id="feedcities"></div>
-    <p class="feedlabel">Event types</p>
-    <div class="feedrow" id="feedtypes"></div>
-    <p class="feedlabel">Conditions</p>
-    <div class="feedrow" id="feedconds" role="group" aria-label="Conditions"></div>
-    <div class="feedfoot">
-      <button type="button" class="pillbtn" id="feedclear">Clear feed</button>
-      <button type="button" class="org-primary" id="feedsave">Save and apply</button>
-    </div>
   </div>
 </div>
 
@@ -1748,8 +1536,8 @@ var CITY_COUNTS={};
 EVENTS.forEach(function(e){if(e.city)CITY_COUNTS[e.city]=(CITY_COUNTS[e.city]||0)+1;});
 var CITIES=Object.keys(CITY_COUNTS).sort(function(a,b){return CITY_COUNTS[b]-CITY_COUNTS[a]||a.localeCompare(b);});
 
-/* ---------- saved events + my feed storage (no login, localStorage only) ---------- */
-var STORE_SAVED="nzpe_saved_v1", STORE_FEED="nzpe_feed_v1";
+/* ---------- saved events (no login, localStorage only) ---------- */
+var STORE_SAVED="nzpe_saved_v1";
 function lsGet(k){try{return window.localStorage.getItem(k);}catch(err){return null;}}
 function lsSet(k,v){try{window.localStorage.setItem(k,v);}catch(err){}}
 var savedList=[], savedMap={};
@@ -1775,65 +1563,6 @@ function toggleSaved(e){
   else {savedMap[k]=1; savedList.push(k);}
   saveSaved();
   return !!savedMap[k];
-}
-function normFeed(f){
-  f=f&&typeof f==="object"?f:{};
-  function arr(x,ok){
-    if(!Array.isArray(x)) return [];
-    var out=[];
-    x.forEach(function(v){if(ok(v)&&out.indexOf(v)<0) out.push(v);});
-    return out;
-  }
-  return {
-    on:!!f.on,
-    tracks:arr(f.tracks,function(v){return Object.prototype.hasOwnProperty.call(TRACKS,v);}),
-    industries:arr(f.industries,function(v){return Object.prototype.hasOwnProperty.call(INDUSTRIES,v);}),
-    cities:arr(f.cities,function(v){return CITIES.indexOf(v)>=0;}),
-    types:arr(f.types,function(v){return v!=="all"&&Object.prototype.hasOwnProperty.call(TYPE_BY_ID,v);}),
-    online:!!f.online, cpd:!!f.cpd, free:!!f.free,
-    students:!!f.students, members:!!f.members
-  };
-}
-function feedRules(f){
-  if(!f) return 0;
-  return f.tracks.length+f.industries.length+f.cities.length+f.types.length+
-    (f.online?1:0)+(f.cpd?1:0)+(f.free?1:0)+(f.students?1:0)+(f.members?1:0);
-}
-function feedToShare(f){
-  return {on:f.on?1:0,t:f.tracks,i:f.industries,c:f.cities,y:f.types,
-    o:f.online?1:0,d:f.cpd?1:0,r:f.free?1:0,s:f.students?1:0,m:f.members?1:0};
-}
-function feedFromShare(f){
-  f=f||{};
-  return normFeed({on:!!f.on,tracks:f.t,industries:f.i,cities:f.c,types:f.y,
-    online:f.o,cpd:f.d,free:f.r,students:f.s,members:f.m});
-}
-var feedPrefs=normFeed(null);
-function loadFeed(){
-  var raw=lsGet(STORE_FEED);
-  try{feedPrefs=normFeed(raw?JSON.parse(raw):null);}catch(err){feedPrefs=normFeed(null);}
-  if(feedRules(feedPrefs)===0) feedPrefs.on=false;
-}
-function saveFeed(){lsSet(STORE_FEED,JSON.stringify(feedPrefs));}
-function feedOnNow(){return !!(feedPrefs.on&&feedRules(feedPrefs)>0);}
-function matchesFeed(e){
-  if(!feedPrefs.on) return true;
-  var f=feedPrefs;
-  if(f.tracks.length||f.industries.length){
-    var hit=(f.tracks.length&&f.tracks.indexOf(TRACK_OF[e.industry])>=0)||
-            (f.industries.length&&f.industries.indexOf(e.industry)>=0);
-    if(!hit) return false;
-  }
-  if(f.cities.length&&f.cities.indexOf(e.city)<0) return false;
-  if(f.types.length&&!f.types.some(function(t){return e.tags.indexOf(t)>=0;})) return false;
-  if(f.online&&!e.online) return false;
-  if(f.cpd&&!e.cpd) return false;
-  if(f.free&&!e.free) return false;
-  if(f.students||f.members){
-    var okElig=(f.students&&e.elig&&e.elig.kind==="student")||(f.members&&e.elig&&e.elig.kind==="member");
-    if(!okElig) return false;
-  }
-  return true;
 }
 
 /* ---------- state ---------- */
@@ -1878,7 +1607,6 @@ function matches(e,ignoreMonth,ignoreType){
       (e.elig?e.elig.label:"")).toLowerCase();
     if(hay.indexOf(state.q)<0) return false;
   }
-  if(!matchesFeed(e)) return false;
   return true;
 }
 /* tracks and single industries combine into one allowed set: picking a track or
@@ -1891,7 +1619,7 @@ function industryScope(){
   return Object.keys(set);
 }
 function filtered(){return EVENTS.filter(function(e){return matches(e,false,false);});}
-function anyFilter(){return state.types.length>0||state.online||state.free||state.cpd||state.elig.length>0||state.cities.length>0||state.q||state.inds.length>0||state.tracks.length>0||state.savedOnly||feedOnNow();}
+function anyFilter(){return state.types.length>0||state.online||state.free||state.cpd||state.elig.length>0||state.cities.length>0||state.q||state.inds.length>0||state.tracks.length>0||state.savedOnly;}
 
 /* ---------- icons ---------- */
 var pinSvg='<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg>';
@@ -1954,103 +1682,10 @@ function emptyHtml(){
   return '<div class="empty"><b>No events match</b>Try another month, city or industry.<br />'+buttons+'</div>';
 }
 
-/* ---------- on the horizon (upcoming highlights) ----------
-   Four notable, varied listings from today onward, chosen from the event data
-   itself: one per month, industry and place first, then the next best of what
-   is left. Nothing is shown about an event beyond its own fields. */
-var NOTABLE_TYPES={
-  "Conference":4,"Conference & Expo":4,"Expo & Conference":4,"Conference & Trade Show":3,
-  "Summit":4,"Forum":3,"Symposium":3,"Awards":3,"Awards & Networking":3,"Awards Dinner":3,
-  "Gala & Awards":3,"Festival":3,"Expo":3,"Careers Expo":2,"Careers Fair":2,
-  "Launch & Networking":2,"Competition":1,"Seminar":1,"Careers":1,"Orientation":1
-};
+/* ---------- dates ---------- */
 function isoDay(d){
   function two(n){return (n<10?"0":"")+n;}
   return d.getFullYear()+"-"+two(d.getMonth()+1)+"-"+two(d.getDate());
-}
-function fmtBadge(e){
-  var online=!!(e.online||e.attendance==="online"||e.attendance==="hybrid");
-  var label;
-  if(e.attendance==="hybrid") label="Hybrid"+(e.city?" · "+e.city:"");
-  else if(online) label="Online"+(e.city&&e.city!=="Online"?" · "+e.city:"");
-  else label=e.city||"In person";
-  return {label:label,online:online};
-}
-function highlightScore(e,soonest){
-  var s=NOTABLE_TYPES[e.type]||0;
-  if(/\b(summit|conference|symposium|forum|awards|gala|festival|expo|national)\b/.test(e.title.toLowerCase())) s+=2;
-  if(e.startMin!=null) s+=1;
-  if(e.online) s+=1;
-  if(e.elig) s-=2;
-  /* the nearest months lead: this strip answers "what is coming next", not "what is biggest" */
-  if(soonest!=null) s+=Math.max(0,3-(e.month-soonest))*2;
-  return s;
-}
-function highlightPicks(count){
-  /* Coming up: every event still ahead, nearest date first. On the same day the
-     more notable event leads. count keeps the old call shape (slice) if given. */
-  var today=isoDay(new Date());
-  var pool=EVENTS.filter(function(e){return (e.end_date||e.date)>=today;});
-  if(!pool.length) pool=EVENTS.slice();
-  var soonest=pool.reduce(function(m,e){return m==null||e.month<m?e.month:m;},null);
-  var ranked=pool.map(function(e){return {e:e,s:highlightScore(e,soonest)};});
-  ranked.sort(function(a,b){
-    return (a.e.date<b.e.date?-1:a.e.date>b.e.date?1:0) ||
-           (b.s-a.s) ||
-           (a.e.title<b.e.title?-1:a.e.title>b.e.title?1:0);
-  });
-  var picks=ranked.map(function(r){return r.e;});
-  return count?picks.slice(0,count):picks;
-}
-/* On the horizon sits between the hero and the toolbar at every width, so phones
-   see Coming up before the browse list instead of at the bottom of the page. */
-function placeHorizon(){
-  var row=document.getElementById("horizonrow");
-  var bar=document.getElementById("browse");
-  if(!row||!bar) return;
-  if(row.nextElementSibling!==bar) bar.parentNode.insertBefore(row,bar);
-}
-var horizonAll=[], horizonPage=0, HORIZON_PER_PAGE=4;
-function horizonRangeLabel(first,last){
-  if(!first||!last) return "";
-  if(first.month===last.month) return MONTHS[first.month].name+" 2027";
-  return MONTHS[first.month].short+" – "+MONTHS[last.month].short+" 2027";
-}
-function drawHorizon(){
-  var list=document.getElementById("horizonlist");
-  if(!list) return;
-  var total=horizonAll.length, per=HORIZON_PER_PAGE;
-  var pages=Math.max(1,Math.ceil(total/per));
-  if(horizonPage>pages-1) horizonPage=pages-1;
-  if(horizonPage<0) horizonPage=0;
-  var start=horizonPage*per, items=horizonAll.slice(start,start+per);
-  var note=document.getElementById("horizonnote");
-  if(note&&items.length) note.textContent=(start+1)+"–"+(start+items.length)+" / "+total+" · "+horizonRangeLabel(items[0],items[items.length-1]);
-  var prev=document.getElementById("horizonprev"), next=document.getElementById("horizonnext");
-  if(prev) prev.disabled=(horizonPage<=0);
-  if(next) next.disabled=(horizonPage>=pages-1);
-  list.innerHTML=items.map(function(e){
-    var i=ind(e), d=new Date(2027,e.month-1,e.day), badge=fmtBadge(e);
-    var dow=d.toLocaleDateString("en-NZ",{weekday:"short"});
-    return '<li><button type="button" class="hl" data-hlid="'+e.id+'" '+
-      'aria-label="'+esc(e.title)+", "+esc(dow+" "+d.getDate()+" "+MONTHS[e.month].name)+", "+esc(e.org)+'">'+
-      '<span class="hl-date">'+esc(dow)+" "+d.getDate()+" "+esc(MONTHS[e.month].short)+'</span>'+
-      '<span class="hl-title">'+esc(e.title)+'</span>'+
-      '<span class="hl-ind" style="--c:'+i.color+'"><i aria-hidden="true"></i>'+esc(i.label)+'</span>'+
-      '<span class="hl-meta"><span class="hl-org">'+esc(e.org)+'</span>'+
-      '<span class="hl-fmt'+(badge.online?" online":"")+'">'+(badge.online?screenSvg:pinSvg)+esc(badge.label)+'</span></span>'+
-    '</button></li>';
-  }).join("");
-  list.scrollLeft=0;
-}
-function renderHighlights(){
-  var list=document.getElementById("horizonlist"), row=document.getElementById("horizonrow");
-  if(!list||!row) return;
-  horizonAll=highlightPicks();
-  if(!horizonAll.length){ row.classList.add("hidden"); return; }
-  row.classList.remove("hidden");
-  horizonPage=0;
-  drawHorizon();
 }
 
 /* ---------- organiser mail ----------
@@ -2212,7 +1847,6 @@ function syncMultiSelects(){
 function render(){
   var open=!!state.org;
   document.querySelector(".hero").classList.toggle("hidden",open);
-  document.getElementById("horizonrow").classList.toggle("hidden",open);
   document.getElementById("browse").classList.toggle("hidden",open);
   document.getElementById("calview").parentNode.classList.toggle("hidden",open);
   document.getElementById("bandrow").classList.toggle("hidden",open);
@@ -2229,11 +1863,6 @@ function render(){
   document.getElementById("savedbtn").setAttribute("aria-pressed",String(state.savedOnly));
   document.getElementById("savedcount").textContent=savedList.length;
   document.getElementById("savedics").classList.toggle("hidden",savedList.length===0);
-  var feedN=feedRules(feedPrefs);
-  document.getElementById("feedtoggle").setAttribute("aria-pressed",String(feedOnNow()));
-  document.getElementById("feedtoggle").innerHTML=feedN?("My Feed (<span id=\"feedcount\">"+feedN+"</span>)"):'<span class="fset">Set up </span>My Feed';
-  document.getElementById("feedtoggle").title=feedN?(feedOnNow()?"My Feed is on — press to switch it off":"Press to apply your saved My Feed filters"):"Choose a few filters once, then switch them on in one tap";
-  document.getElementById("feededit").classList.toggle("hidden",!feedN);
   document.getElementById("calview").classList.toggle("hidden",state.view!=="cal");
   document.getElementById("listview").classList.toggle("hidden",state.view!=="list");
   document.getElementById("calmonth").textContent=MONTHS[state.month].name+" 2027";
@@ -2246,7 +1875,6 @@ function render(){
   var parts=[];
   if(state.savedOnly) parts.push(list.length+" saved event"+(list.length===1?"":"s"));
   else parts.push(list.length+(list.length===1?" event":" events")+" in "+MONTHS[state.month].name);
-  if(feedOnNow()) parts.push("My Feed");
   if(state.tracks.length) parts.push(state.tracks.map(function(t){return TRACKS[t]?TRACKS[t].label:t;}).join(" + "));
   if(state.inds.length) parts.push(state.inds.map(function(k){return INDUSTRIES[k]?INDUSTRIES[k].label:k;}).join(" + "));
   if(state.types.length) parts.push(state.types.map(function(id){return TYPE_BY_ID[id]?TYPE_BY_ID[id].label:id;}).join(" + "));
@@ -2273,10 +1901,17 @@ function render(){
   if(state.view==="cal") renderCal(list); else renderList(list);
 }
 
+function firstEventDay(list){
+  /* Initial pick: the month's first event day still ahead of today, or the
+     first day with events when the month is in the past. */
+  var today=isoDay(new Date());
+  for(var i=0;i<list.length;i++){ if(list[i].date>=today) return list[i].day; }
+  return list.length?list[0].day:null;
+}
 function renderCal(list){
   var byDay={};
   list.forEach(function(e){(byDay[e.day]=byDay[e.day]||[]).push(e);});
-  if(state.selDay==null || !byDay[state.selDay]) state.selDay=list.length?list[0].day:null;
+  if(state.selDay==null || !byDay[state.selDay]) state.selDay=firstEventDay(list);
   var days=MONTHS[state.month].days, html="";
   for(var b0=0;b0<MONTHS[state.month].offset;b0++) html+='<span class="day blank" aria-hidden="true"></span>';
   for(var d=1;d<=days;d++){
@@ -2298,7 +1933,7 @@ function renderCal(list){
   document.getElementById("grid").innerHTML=html;
 
   var sec=document.getElementById("daysection");
-  if(!list.length){ sec.innerHTML='<div style="margin-top:18px">'+emptyHtml()+'</div>'; return; }
+  if(!list.length){ sec.innerHTML='<div class="dayempty">'+emptyHtml()+'</div>'; return; }
   var evs2=byDay[state.selDay]||[];
   var dObj=new Date(2027,state.month-1,state.selDay);
   sec.innerHTML='<div class="dayhead"><h2>'+dObj.toLocaleDateString("en-NZ",{weekday:"long",day:"numeric",month:"long"})+'</h2>'+
@@ -2339,18 +1974,6 @@ function toast(msg){
 function rebuildSavedMap(){
   savedMap={}; savedList.forEach(function(k){savedMap[k]=1;});
 }
-function feedFromPart(p){
-  p=p||{};
-  return normFeed({on:true,tracks:p.tracks||[],industries:p.industries||[],cities:p.cities||[],types:p.types||[],
-    online:!!p.online,cpd:!!p.cpd,free:!!p.free,students:!!p.students,members:!!p.members});
-}
-var FEED_PRESETS=[
-  {id:"akl-tech-fin",label:"Auckland Tech & Finance",p:{industries:["tech","finance"],cities:["Auckland"]}},
-  {id:"free",label:"Free only",p:{free:true}},
-  {id:"online-cpd",label:"Online & CPD",p:{online:true,cpd:true}},
-  {id:"akl-net",label:"Auckland networking",p:{cities:["Auckland"],types:["networking"]}},
-  {id:"students-career",label:"Students & Career",p:{tracks:["students-career"]}}
-];
 function activeChipHtml(label,rm,cls){
   return '<span class="afchip'+(cls?' '+cls:'')+'">'+esc(label)+
     '<button type="button" class="x" data-rm="'+escRaw(rm)+'" aria-label="Remove filter '+esc(label)+'">×</button></span>';
@@ -2358,19 +1981,6 @@ function activeChipHtml(label,rm,cls){
 function renderFilterBar(){
   var out=[];
   if(state.savedOnly) out.push(activeChipHtml("Saved only","saved","saved"));
-  if(feedOnNow()){
-    out.push(activeChipHtml("My Feed","feedoff","gold"));
-    var f=feedPrefs;
-    f.tracks.forEach(function(t){out.push(activeChipHtml(TRACKS[t]?TRACKS[t].label:t,"ft:"+t,"gold"));});
-    f.industries.forEach(function(k){out.push(activeChipHtml(INDUSTRIES[k]?INDUSTRIES[k].label:k,"fi:"+k,"gold"));});
-    f.cities.forEach(function(c){out.push(activeChipHtml(c,"fc:"+c,"gold"));});
-    f.types.forEach(function(id){out.push(activeChipHtml(TYPE_BY_ID[id]?TYPE_BY_ID[id].label:id,"fy:"+id,"gold"));});
-    if(f.online) out.push(activeChipHtml("Online only","fcond:online","gold"));
-    if(f.cpd) out.push(activeChipHtml("CPD accredited","fcond:cpd","gold"));
-    if(f.free) out.push(activeChipHtml("Free only","fcond:free","gold"));
-    if(f.students) out.push(activeChipHtml("Students","fcond:students","gold"));
-    if(f.members) out.push(activeChipHtml("Members","fcond:members","gold"));
-  }
   state.tracks.forEach(function(t){ out.push(activeChipHtml((TRACKS[t]?TRACKS[t].label:t)+" track","track:"+t)); });
   state.inds.forEach(function(k){ out.push(activeChipHtml(INDUSTRIES[k]?INDUSTRIES[k].label:k,"ind:"+k)); });
   state.types.forEach(function(id){ out.push(activeChipHtml(TYPE_BY_ID[id]?TYPE_BY_ID[id].label:id,"type:"+id)); });
@@ -2387,23 +1997,7 @@ function renderFilterBar(){
 }
 function removeFilter(code){
   code=code||"";
-  var isFeedRm=(code==="feedoff")||
-    (code.indexOf("ft:")===0)||(code.indexOf("fi:")===0)||(code.indexOf("fc:")===0)||
-    (code.indexOf("fy:")===0)||(code.indexOf("fcond:")===0);
   if(code==="saved"){ state.savedOnly=false; }
-  else if(code==="feedoff"){ feedPrefs.on=false; }
-  else if(code.indexOf("ft:")===0){ feedPrefs.tracks=feedPrefs.tracks.filter(function(x){return x!==code.slice(3);}); }
-  else if(code.indexOf("fi:")===0){ feedPrefs.industries=feedPrefs.industries.filter(function(x){return x!==code.slice(3);}); }
-  else if(code.indexOf("fc:")===0){ feedPrefs.cities=feedPrefs.cities.filter(function(x){return x!==code.slice(3);}); }
-  else if(code.indexOf("fy:")===0){ feedPrefs.types=feedPrefs.types.filter(function(x){return x!==code.slice(5);}); }
-  else if(code.indexOf("fcond:")===0){
-    var c=code.slice(6);
-    if(c==="online") feedPrefs.online=false;
-    else if(c==="cpd") feedPrefs.cpd=false;
-    else if(c==="free") feedPrefs.free=false;
-    else if(c==="students") feedPrefs.students=false;
-    else if(c==="members") feedPrefs.members=false;
-  }
   else if(code.indexOf("track:")===0){ state.tracks=state.tracks.filter(function(x){return x!==code.slice(6);}); }
   else if(code.indexOf("ind:")===0){ state.inds=state.inds.filter(function(x){return x!==code.slice(4);}); }
   else if(code.indexOf("type:")===0){ state.types=state.types.filter(function(x){return x!==code.slice(5);}); }
@@ -2414,10 +2008,6 @@ function removeFilter(code){
   else if(code==="students"){ state.elig=state.elig.filter(function(x){return x!=="student";}); }
   else if(code==="members"){ state.elig=state.elig.filter(function(x){return x!=='member';}); }
   else if(code==="q"){ state.q=""; var qe=document.getElementById("q"); if(qe) qe.value=""; }
-  if(isFeedRm){
-    if(feedRules(feedPrefs)===0) feedPrefs.on=false;
-    saveFeed();
-  }
   state.selDay=null;
   render();
 }
@@ -2426,111 +2016,9 @@ function toggleArr(arr,v){
   if(i>=0) arr.splice(i,1); else arr.push(v);
 }
 
-/* My Feed modal */
-var feedOverlay=document.getElementById("feedoverlay"), feedDraft=null, feedLastFocus=null;
-function feedChipHtml(label,key,active,color){
-  return '<button type="button" class="feedpicked" data-fpick="'+escRaw(key)+'" aria-pressed="'+String(!!active)+'">'+
-    (color?'<i class="tdot" style="--c:'+color+'" aria-hidden="true"></i>':'')+'<span>'+esc(label)+'</span></button>';
-}
-function renderFeedModal(){
-  if(!feedDraft) return;
-  var n=feedRules(feedDraft);
-  var at=document.getElementById("feedapplytoggle");
-  at.setAttribute("aria-pressed",String(!!feedDraft.on));
-  at.textContent=feedDraft.on?"My Feed is on":"Apply My Feed";
-  document.getElementById("feedsummary").textContent=n+" filter"+(n===1?"":"s")+" selected"+(feedDraft.on?" · applied":" · off");
-  document.getElementById("feedpresets").innerHTML=FEED_PRESETS.map(function(p){
-    return '<button type="button" class="feedpicked feedpreset" data-fpreset="'+p.id+'">'+esc(p.label)+'</button>';
-  }).join("");
-  document.getElementById("feedtracks").innerHTML=TRACK_ORDER.map(function(t){
-    return feedChipHtml(TRACKS[t].label+" ("+TRACK_COUNTS[t]+")","track:"+t,feedDraft.tracks.indexOf(t)>=0,TRACKS[t].color);
-  }).join("");
-  document.getElementById("feedinds").innerHTML=IND_ORDER.map(function(k){
-    return feedChipHtml(INDUSTRIES[k].label+" ("+IND_COUNTS[k]+")","ind:"+k,feedDraft.industries.indexOf(k)>=0,INDUSTRIES[k].color);
-  }).join("");
-  document.getElementById("feedcities").innerHTML=CITIES.map(function(c){
-    return feedChipHtml(c+" ("+CITY_COUNTS[c]+")","city:"+c,feedDraft.cities.indexOf(c)>=0);
-  }).join("");
-  document.getElementById("feedtypes").innerHTML=EVENT_TYPES.filter(function(t){return t.id!=="all";}).map(function(t){
-    return feedChipHtml(t.short||t.label,"type:"+t.id,feedDraft.types.indexOf(t.id)>=0);
-  }).join("");
-  var conds=[["online","Online only"],["cpd","CPD accredited"],["free","Free only"],["students","Students"],["members","Members"]];
-  document.getElementById("feedconds").innerHTML=conds.map(function(c){
-    return feedChipHtml(c[1],"cond:"+c[0],!!feedDraft[c[0]]);
-  }).join("");
-}
-function openFeedModal(){
-  feedLastFocus=document.activeElement;
-  feedDraft=JSON.parse(JSON.stringify(feedPrefs));
-  renderFeedModal();
-  feedOverlay.classList.add("open");
-  document.body.style.overflow="hidden";
-  setTimeout(function(){var el=feedOverlay.querySelector(".feedpicked"); if(el) el.focus();},60);
-}
-function closeFeedModal(){
-  feedOverlay.classList.remove("open");
-  releaseScroll();
-  if(feedLastFocus&&feedLastFocus.focus&&document.contains(feedLastFocus)) feedLastFocus.focus();
-}
-function commitFeedDraft(){
-  if(!feedDraft) return;
-  feedPrefs=normFeed(feedDraft);
-  /* Save and apply always switches the feed on when it has rules to run. */
-  if(feedRules(feedPrefs)===0) feedPrefs.on=false;
-  else feedPrefs.on=true;
-  saveFeed();
-  state.selDay=null;
-  closeFeedModal();
-  render();
-  var n=feedRules(feedPrefs);
-  if(feedPrefs.on) toast("My Feed is on: "+n+" filter"+(n===1?"":"s")+" applied.");
-  else toast("My Feed saved on this device.");
-}
-feedOverlay.addEventListener("click",function(ev){
-  if(ev.target===feedOverlay){ closeFeedModal(); return; }
-  var preset=ev.target.closest("[data-fpreset]");
-  if(preset){
-    var id=preset.getAttribute("data-fpreset"), p=null;
-    for(var i=0;i<FEED_PRESETS.length;i++) if(FEED_PRESETS[i].id===id) p=FEED_PRESETS[i];
-    if(p){ feedDraft=feedFromPart(p.p); renderFeedModal(); }
-    return;
-  }
-  var pick=ev.target.closest("[data-fpick]");
-  if(pick&&feedDraft){
-    var key=pick.getAttribute("data-fpick"), parts=key.split(":"), kind=parts[0], val=parts.slice(1).join(":");
-    if(kind==="track") toggleArr(feedDraft.tracks,val);
-    else if(kind==="ind") toggleArr(feedDraft.industries,val);
-    else if(kind==="city") toggleArr(feedDraft.cities,val);
-    else if(kind==="type") toggleArr(feedDraft.types,val);
-    else if(kind==="cond"){ feedDraft[val]=!feedDraft[val]; }
-    renderFeedModal();
-  }
-});
-document.getElementById("feedclose").addEventListener("click",closeFeedModal);
-document.getElementById("feedapplytoggle").addEventListener("click",function(){
-  if(!feedDraft) return;
-  feedDraft.on=!feedDraft.on;
-  renderFeedModal();
-});
-document.getElementById("feedclear").addEventListener("click",function(){
-  if(!feedDraft) return;
-  feedDraft=normFeed({on:false});
-  renderFeedModal();
-});
-document.getElementById("feedsave").addEventListener("click",commitFeedDraft);
-document.getElementById("feededit").addEventListener("click",openFeedModal);
-document.getElementById("feedtoggle").addEventListener("click",function(){
-  if(feedRules(feedPrefs)===0){ openFeedModal(); return; }
-  feedPrefs.on=!feedPrefs.on;
-  saveFeed(); state.selDay=null; render();
-  var n=feedRules(feedPrefs);
-  toast(feedPrefs.on?("My Feed on: "+n+" filter"+(n===1?"":"s")+" applied."):"My Feed off. Showing all events again.");
-});
-
 /* Saved toggle and bulk .ics */
 function resetOtherFiltersKeepSaved(){
   state.types=[]; state.online=false; state.free=false; state.cpd=false; state.elig=[]; state.cities=[]; state.q=""; state.inds=[]; state.tracks=[];
-  if(feedPrefs.on){ feedPrefs.on=false; saveFeed(); }
   var qe=document.getElementById("q"); if(qe) qe.value="";
   state.selDay=null;
 }
@@ -2557,7 +2045,7 @@ document.getElementById("savedics").addEventListener("click",function(){
   toast("Downloaded "+evs.length+" saved event"+(evs.length===1?"":"s")+" as one .ics calendar file.");
 });
 
-/* Share link (saved events + My Feed preferences) */
+/* Share link (saved events carried in ?m=) */
 function b64urlDecode(str){
   var x=String(str).replace(/-/g,"+").replace(/_/g,"/");
   while(x.length%4) x+="=";
@@ -2577,55 +2065,35 @@ function parseShareParam(){
       var e=byHash[h];
       if(e){var k=eventKey(e); if(keys.indexOf(k)<0) keys.push(k);}
     });
-    return {keys:keys,feed:feedFromShare(obj.f)};
+    return {keys:keys};
   }catch(err){return null;}
-}
-function mergeFeed(a,b){
-  return normFeed({on:a.on||b.on,
-    tracks:a.tracks.concat(b.tracks),industries:a.industries.concat(b.industries),
-    cities:a.cities.concat(b.cities),types:a.types.concat(b.types),
-    online:a.online||b.online,cpd:a.cpd||b.cpd,free:a.free||b.free,
-    students:a.students||b.students,members:a.members||b.members});
 }
 function showShareNotice(imported,added){
   var el=document.getElementById("sharenotice");
-  var n=imported.keys.length, fr=feedRules(imported.feed);
+  var n=imported.keys.length;
   var msg="This link carried "+(n?n+" saved event"+(n===1?"":"s"):"no saved events")+
-    (fr?" and My Feed ("+fr+" filter"+(fr===1?"":"s")+")":"")+
     ". It was merged with what was already on this device"+
     (added?" ("+added+" new saved event"+(added===1?"":"s")+" added)":"")+". ";
   el.innerHTML='<span>'+esc(msg)+'</span><button type="button" id="uselinkonly">Use link only</button><button type="button" class="dismiss" id="sharenoticedismiss">Keep merged</button>';
   el.classList.remove("hidden");
   document.getElementById("uselinkonly").addEventListener("click",function(){
     savedList=imported.keys.slice(); rebuildSavedMap(); saveSaved();
-    feedPrefs=imported.feed; saveFeed();
     el.classList.add("hidden"); state.selDay=null; render();
-    toast("Using the saved events and My Feed from the link.");
+    toast("Using the saved events from the link.");
   });
   document.getElementById("sharenoticedismiss").addEventListener("click",function(){ el.classList.add("hidden"); });
 }
 function initPersonal(){
   loadSaved();
-  loadFeed();
   var imported=parseShareParam();
   if(imported){
-    if(feedRules(imported.feed)===0) imported.feed.on=false;
     var hadSaved=savedList.slice();
-    var hasExisting=hadSaved.length>0||feedRules(feedPrefs)>0;
-    if(!hasExisting){
-      savedList=imported.keys.slice(); rebuildSavedMap();
-      feedPrefs=imported.feed;
-      saveSaved(); saveFeed();
-      var bits=[];
-      if(imported.keys.length) bits.push(imported.keys.length+" saved event"+(imported.keys.length===1?"":"s"));
-      if(feedRules(feedPrefs)>0) bits.push("My Feed ("+feedRules(feedPrefs)+" filter"+(feedRules(feedPrefs)===1?"":"s")+")");
-      toast(bits.length?"Restored "+bits.join(" and ")+" from this link.":"No saved events or My Feed filters were found in this link.");
+    if(!hadSaved.length){
+      savedList=imported.keys.slice(); rebuildSavedMap(); saveSaved();
+      toast(imported.keys.length?("Restored "+imported.keys.length+" saved event"+(imported.keys.length===1?"":"s")+" from this link."):"No saved events were found in this link.");
     }else{
       var added=imported.keys.filter(function(k){return hadSaved.indexOf(k)<0;});
-      savedList=hadSaved.concat(added); rebuildSavedMap();
-      if(feedRules(feedPrefs)===0) feedPrefs=imported.feed;
-      else if(feedRules(imported.feed)>0) feedPrefs=mergeFeed(feedPrefs,imported.feed);
-      saveSaved(); saveFeed();
+      savedList=hadSaved.concat(added); rebuildSavedMap(); saveSaved();
       showShareNotice(imported,added.length);
     }
     try{
@@ -2758,7 +2226,7 @@ function openCities(){
   },60);
 }
 function closeAllOverlays(){
-  ["overlay","pickeroverlay","orgdiroverlay","cityoverlay","feedoverlay"].forEach(function(id){
+  ["overlay","pickeroverlay","orgdiroverlay","cityoverlay"].forEach(function(id){
     var el=document.getElementById(id);
     if(el) el.classList.remove("open");
   });
@@ -3078,8 +2546,6 @@ document.addEventListener("click",function(ev){
   if(ev.target.closest("[data-all]")){ state.inds=[]; state.tracks=[]; render(); return; }
   var mail=ev.target.closest("[data-mail]");
   if(mail){ ev.preventDefault(); openOrganiserMail(mail.getAttribute("data-mail")); return; }
-  var hl=ev.target.closest("[data-hlid]");
-  if(hl){ openSheet(byId[+hl.getAttribute("data-hlid")]); return; }
   var rmBtn=ev.target.closest("[data-rm]");
   if(rmBtn){ removeFilter(rmBtn.getAttribute("data-rm")); return; }
   if(ev.target.closest("#afclear")){ clearFilters(); return; }
@@ -3245,14 +2711,13 @@ function syncConditions(){
   });
   var n=(state.free?1:0)+(state.online?1:0)+(state.cpd?1:0)+state.elig.length;
   var lbl=document.getElementById("filterlabel"), badge=document.getElementById("filtercount");
-  if(lbl) lbl.textContent=n?"More filters":"Filters";
+  if(lbl) lbl.textContent="Filters";
   if(badge){ badge.textContent=n; badge.classList.toggle("hidden",!n); }
   var fb=document.getElementById("filterbtn");
   if(fb) fb.setAttribute("aria-pressed",String(!!n));
 }
 function clearFilters(){
   state.types=[]; state.online=false; state.free=false; state.cpd=false; state.elig=[]; state.cities=[]; state.q=""; state.inds=[]; state.tracks=[]; state.savedOnly=false; state.selDay=null;
-  if(feedPrefs.on){ feedPrefs.on=false; saveFeed(); }
   document.getElementById("q").value="";
   render();
 }
@@ -3270,13 +2735,6 @@ document.getElementById("q").addEventListener("keydown",function(ev){
   ev.preventDefault();
   applySearchInput(this);
   this.blur();
-});
-document.getElementById("horizonprev").addEventListener("click",function(){
-  if(horizonPage>0){ horizonPage--; drawHorizon(); }
-});
-document.getElementById("horizonnext").addEventListener("click",function(){
-  var pages=Math.max(1,Math.ceil(horizonAll.length/HORIZON_PER_PAGE));
-  if(horizonPage<pages-1){ horizonPage++; drawHorizon(); }
 });
 document.getElementById("pickerclose").addEventListener("click",closeAllOverlays);
 document.getElementById("cityclose").addEventListener("click",closeAllOverlays);
@@ -3333,12 +2791,6 @@ function wireSignupForm(formId,emailId,checkId,statusId,errorColor){
   });
 }
 wireSignupForm("signupform","signupemail","newsletter","signupstatus","#f3d8a8");
-wireSignupForm("herosignupform","heroemail","heronewsletter","herosignupstatus","#a5471b");
-/* webcal:// hands the feed to Apple Calendar or Outlook as a live subscription */
-var heroWebcal=document.getElementById("herowebcal");
-if(heroWebcal) heroWebcal.addEventListener("click",function(){
-  window.location.href=heroWebcal.getAttribute("data-webcal");
-});
 
 /* ---------- deep link ---------- */
 function syncOrgFromHash(){
@@ -3368,13 +2820,6 @@ if(deepOrg && ORGS[deepOrg]) state.org=deepOrg;
   state.month=(pick===null)?want:pick;
 })();
 initPersonal();
-placeHorizon();
-var placeTimer;
-window.addEventListener("resize",function(){
-  clearTimeout(placeTimer);
-  placeTimer=setTimeout(placeHorizon,150);
-});
-renderHighlights();
 render();
 </script>
 </body>
