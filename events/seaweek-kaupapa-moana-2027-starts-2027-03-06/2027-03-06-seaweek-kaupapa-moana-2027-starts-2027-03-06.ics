@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:seaweek-kaupapa-moana-2027-starts-2027-03-06@nzproevents.co.nz
 SUMMARY:Seaweek | Kaupapa Moana 2027 starts
 DTSTART;VALUE=DATE:20270306
-DTEND;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270315
 LOCATION:Nationwide
 DESCRIPTION:Visit website: https://seaweek.org.nz/seaweek-2027/
 END:VEVENT

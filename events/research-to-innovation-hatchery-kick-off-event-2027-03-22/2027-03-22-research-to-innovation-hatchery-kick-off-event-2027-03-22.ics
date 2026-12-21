@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:research-to-innovation-hatchery-kick-off-event-2027-03-22@nzproevents.co.nz
 SUMMARY:Research to Innovation Hatchery Kick-off Event
 DTSTART;TZID=Pacific/Auckland:20270322T093000
-DTEND;TZID=Pacific/Auckland:20270322T160000
+DTEND;TZID=Pacific/Auckland:20270323T160000
 LOCATION:Auckland
 DESCRIPTION:Visit website: https://www.auckland.ac.nz/en/cie/programmes-workshops-events/all/research-innovation-hatchery.html
 END:VEVENT

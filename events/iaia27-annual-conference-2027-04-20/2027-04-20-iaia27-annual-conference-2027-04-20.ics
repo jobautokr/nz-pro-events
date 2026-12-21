@@ -19,11 +19,11 @@ RRULE:FREQ=YEARLY;BYMONTH=4;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:residential-development-summit-2027-2027-03-18@nzproevents.co.nz
-SUMMARY:Residential Development Summit 2027
-DTSTART;TZID=Pacific/Auckland:20270318T074500
-DTEND;TZID=Pacific/Auckland:20270318T181500
-LOCATION:New Zealand International Convention Centre
-DESCRIPTION:Visit website: https://www.propertynz.co.nz/residential-development-summit
+UID:iaia27-annual-conference-2027-04-20@nzproevents.co.nz
+SUMMARY:IAIA27 Annual Conference
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270424
+LOCATION:Te Pae Christchurch Convention Centre
+DESCRIPTION:Visit website: https://2027.iaia.org/
 END:VEVENT
 END:VCALENDAR

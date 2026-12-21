@@ -59,6 +59,26 @@
       "source": "/christchurch-young-professionals-events/",
       "destination": "/christchurch-events/",
       "statusCode": 301
+    },
+    {
+      "source": "/events/maximum-occupancy-new-zealand-2027-2027-03-17",
+      "destination": "/events/maximum-occupancy-new-zealand-2027-2027-03-10/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/maximum-occupancy-new-zealand-2027-2027-03-17/",
+      "destination": "/events/maximum-occupancy-new-zealand-2027-2027-03-10/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/residential-development-summit-2027-2027-03-18",
+      "destination": "/events/residential-development-summit-2027-2027-03-17/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/residential-development-summit-2027-2027-03-18/",
+      "destination": "/events/residential-development-summit-2027-2027-03-17/",
+      "statusCode": 301
     }
   ]
 }

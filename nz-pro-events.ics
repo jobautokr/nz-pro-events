@@ -3849,7 +3849,7 @@ BEGIN:VEVENT
 UID:hauora-maori-noho-marae-2027-03-02@nzproevents.co.nz
 SUMMARY:Hauora Māori Noho Marae
 DTSTART;VALUE=DATE:20270302
-DTEND;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
 LOCATION:Te Aroha Pā Marae
 DESCRIPTION:Royal NZ College of GPs (RNZCGP) · Health · Workshop\nVisit
   website: https://www.rnzcgp.org.nz/resources/learning-documents/hauora-m
@@ -4178,7 +4178,7 @@ BEGIN:VEVENT
 UID:hauora-maori-noho-marae-2027-03-04@nzproevents.co.nz
 SUMMARY:Hauora Māori Noho Marae
 DTSTART;VALUE=DATE:20270304
-DTEND;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
 LOCATION:Papakura Marae
 DESCRIPTION:Royal NZ College of GPs (RNZCGP) · Health · Workshop\nVisit
   website: https://www.rnzcgp.org.nz/resources/learning-documents/hauora-m
@@ -4377,7 +4377,7 @@ BEGIN:VEVENT
 UID:wellington-pride-festival-2027-2027-03-05@nzproevents.co.nz
 SUMMARY:Wellington Pride Festival 2027
 DTSTART;VALUE=DATE:20270305
-DTEND;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270322
 LOCATION:Various venues\, Wellington
 DESCRIPTION:Wellington Pride Festival · Community · Festival\nVisit web
  site: https://www.wellingtonpridefestival.com/important-dates
@@ -4422,7 +4422,7 @@ BEGIN:VEVENT
 UID:seaweek-kaupapa-moana-2027-starts-2027-03-06@nzproevents.co.nz
 SUMMARY:Seaweek | Kaupapa Moana 2027 starts
 DTSTART;VALUE=DATE:20270306
-DTEND;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270315
 LOCATION:Nationwide
 DESCRIPTION:Sir Peter Blake Trust (BLAKE / MERC) · Environment · Semina
  r\nVisit website: https://seaweek.org.nz/seaweek-2027/
@@ -4817,7 +4817,7 @@ BEGIN:VEVENT
 UID:hapori-aotearoa-2027-2027-03-10@nzproevents.co.nz
 SUMMARY:Hapori Aotearoa 2027
 DTSTART;VALUE=DATE:20270310
-DTEND;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
 LOCATION:All Saints\, Burwood\, Ōtautahi Christchurch
 DESCRIPTION:Inspiring Communities · Community · Conference\nVisit websi
  te: https://inspiringcommunities.org.nz/training/hapori-aotearoa-2027/
@@ -4827,7 +4827,7 @@ BEGIN:VEVENT
 UID:hauora-maori-noho-marae-2027-03-10@nzproevents.co.nz
 SUMMARY:Hauora Māori Noho Marae
 DTSTART;VALUE=DATE:20270310
-DTEND;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
 LOCATION:Wheke\, Rāpaki Marae
 DESCRIPTION:Royal NZ College of GPs (RNZCGP) · Health · Workshop\nVisit
   website: https://www.rnzcgp.org.nz/resources/learning-documents/hauora-m
@@ -4869,6 +4869,16 @@ DESCRIPTION:Engineering New Zealand · Engineering · Webinar\nCPD: 6 CPD
  .org/w/ipenzc/courses/5545-interviewing-skills-for-managers/9926
 URL:https://pd.engineeringnz.org/w/ipenzc/courses/5545-interviewing-skill
  s-for-managers/9926
+END:VEVENT
+BEGIN:VEVENT
+UID:maximum-occupancy-new-zealand-2027-2027-03-10@nzproevents.co.nz
+SUMMARY:Maximum Occupancy New Zealand 2027
+DTSTART;TZID=Pacific/Auckland:20270310T090000
+DTEND;TZID=Pacific/Auckland:20270310T190000
+LOCATION:Grand Millennium Auckland
+DESCRIPTION:Maximum Occupancy · Hospitality & Tourism · Conference\nVis
+ it website: https://maximumoccupancy.com.au/auckland
+URL:https://maximumoccupancy.com.au/auckland
 END:VEVENT
 BEGIN:VEVENT
 UID:producer-statements-practice-and-liability-2027-03-10@nzproevents.co.
@@ -4914,7 +4924,7 @@ UID:tbi-nz-2027-traumatic-brain-injury-through-the-lifespan-2027-03-10@nz
  proevents.co.nz
 SUMMARY:TBI NZ 2027 - Traumatic Brain Injury Through the Lifespan
 DTSTART;VALUE=DATE:20270310
-DTEND;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
 LOCATION:Te Pae Christchurch Convention Centre
 DESCRIPTION:Laura Fergusson Brain Injury Trust · Health · Conference\nV
  isit website: https://www.braininjuryconference.nz/
@@ -5087,8 +5097,8 @@ DTEND;TZID=Pacific/Auckland:20270311T140000
 LOCATION:Online
 DESCRIPTION:The Law Association · Law · Webinar\nCPD: 1 CPD hour (state
  d by the organiser)\nVisit website: https://www.thelawassociation.nz/even
- t/property-case-law-update-2026/
-URL:https://www.thelawassociation.nz/event/property-case-law-update-2026/
+ t/property-case-law-update/
+URL:https://www.thelawassociation.nz/event/property-case-law-update/
 END:VEVENT
 BEGIN:VEVENT
 UID:tikanga-maori-in-legal-practice-litigation-decision-making-land-law-a
@@ -5178,7 +5188,7 @@ UID:new-zealand-pain-society-annual-scientific-meeting-2027-2027-03-12@nz
  proevents.co.nz
 SUMMARY:New Zealand Pain Society Annual Scientific Meeting 2027
 DTSTART;VALUE=DATE:20270312
-DTEND;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
 LOCATION:Novotel Tainui Hamilton
 DESCRIPTION:New Zealand Pain Society · Health · Conference\nVisit websi
  te: https://www.nzps27.nz/
@@ -5210,7 +5220,7 @@ BEGIN:VEVENT
 UID:pasifika-festival-2027-2027-03-13@nzproevents.co.nz
 SUMMARY:Pasifika Festival 2027
 DTSTART;VALUE=DATE:20270313
-DTEND;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
 LOCATION:Western Springs Park\, 99 Motions Road\, Western Springs
 DESCRIPTION:Auckland Council Events / Tātaki Auckland Unlimited · Commu
  nity · Festival\nVisit website: https://www.aucklandnz.com/pasifika
@@ -5311,7 +5321,7 @@ UID:hawke-s-bay-pia-march-meeting-tbc-2027-03-15@nzproevents.co.nz
 SUMMARY:Hawke's Bay PIA March Meeting (TBC)
 DTSTART;TZID=Pacific/Auckland:20270315T183000
 DTEND;TZID=Pacific/Auckland:20270315T193000
-LOCATION:Napier
+LOCATION:Taradale Town Hall\, 8 Meeanee Road\, Taradale\, Napier
 DESCRIPTION:NZ Property Investors Federation · Property · Regional Meet
  ing\nVisit website: https://hawkesbay.nzpif.org.nz/events/view/66035
 URL:https://hawkesbay.nzpif.org.nz/events/view/66035
@@ -5479,7 +5489,7 @@ UID:strive-to-thrive-new-zealand-2027-the-short-term-rental-summit-auckla
 SUMMARY:STRIVE to Thrive New Zealand 2027: The Short-Term Rental Summit A
  uckland
 DTSTART;TZID=Pacific/Auckland:20270316T093000
-DTEND;TZID=Pacific/Auckland:20270316T103000
+DTEND;TZID=Pacific/Auckland:20270317T093000
 LOCATION:Auckland
 DESCRIPTION:STRIVE to Thrive · Property · Summit\nVisit website: https:
  //striveconference.com
@@ -5622,20 +5632,10 @@ SUMMARY:Marlborough PIA March Meeting: Life's Adventurers and Directions
  of an Investor
 DTSTART;TZID=Pacific/Auckland:20270317T190000
 DTEND;TZID=Pacific/Auckland:20270317T200000
-LOCATION:Blenheim
+LOCATION:Ray White\, 64 Queen Street\, Blenheim Central\, Blenheim 7201
 DESCRIPTION:NZ Property Investors Federation · Property · Regional Meet
- ing\nVisit website: https://www.nzpif.org.nz/events/view/66141
-URL:https://www.nzpif.org.nz/events/view/66141
-END:VEVENT
-BEGIN:VEVENT
-UID:maximum-occupancy-new-zealand-2027-2027-03-17@nzproevents.co.nz
-SUMMARY:Maximum Occupancy New Zealand 2027
-DTSTART;TZID=Pacific/Auckland:20270317T090000
-DTEND;TZID=Pacific/Auckland:20270317T190000
-LOCATION:Grand Millennium Auckland
-DESCRIPTION:Maximum Occupancy · Hospitality & Tourism · Conference\nVis
- it website: https://maximumoccupancy.com.au/auckland
-URL:https://maximumoccupancy.com.au/auckland
+ ing\nVisit website: https://marlborough.nzpif.org.nz/events/view/66141/
+URL:https://marlborough.nzpif.org.nz/events/view/66141/
 END:VEVENT
 BEGIN:VEVENT
 UID:maori-leadership-summit-2027-2027-03-17@nzproevents.co.nz
@@ -5659,6 +5659,16 @@ DESCRIPTION:NZ Planning Institute · Urban Development · Conference\nVis
  d=1000219
 URL:https://planning.org.nz/ModularPage?Action=View&ModularPage_id=100021
  9
+END:VEVENT
+BEGIN:VEVENT
+UID:residential-development-summit-2027-2027-03-17@nzproevents.co.nz
+SUMMARY:Residential Development Summit 2027
+DTSTART;TZID=Pacific/Auckland:20270317T074500
+DTEND;TZID=Pacific/Auckland:20270318T181500
+LOCATION:New Zealand International Convention Centre
+DESCRIPTION:Property Council NZ · Property · Summit\nVisit website: htt
+ ps://www.propertynz.co.nz/residential-development-summit
+URL:https://www.propertynz.co.nz/residential-development-summit
 END:VEVENT
 BEGIN:VEVENT
 UID:residential-development-summit-2027-pre-summit-tour-2027-03-17@nzproe
@@ -5690,7 +5700,7 @@ UID:south-canterbury-pia-members-meeting-2027-03-17@nzproevents.co.nz
 SUMMARY:South Canterbury PIA Members' Meeting
 DTSTART;TZID=Pacific/Auckland:20270317T191500
 DTEND;TZID=Pacific/Auckland:20270317T201500
-LOCATION:Timaru
+LOCATION:Caroline Bay Community Lounge\, Timaru Port\, Timaru 7910
 DESCRIPTION:NZ Property Investors Federation · Property · Regional Meet
  ing\nAccess: Members only (check with the organiser)\nVisit website: http
  s://south-canterbury.nzpif.org.nz/events/view/65153
@@ -5852,7 +5862,7 @@ UID:national-excavator-operator-competition-finals-2027-03-18@nzproevents
  .co.nz
 SUMMARY:National Excavator Operator Competition Finals
 DTSTART;VALUE=DATE:20270318
-DTEND;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270321
 LOCATION:Central District Field Days
 DESCRIPTION:Civil Contractors NZ · Construction · Competition\nVisit we
  bsite: https://civilcontractors.co.nz/excavator-operator-competition/1092
@@ -5882,16 +5892,6 @@ DESCRIPTION:Engineering New Zealand · Engineering · Course\nCPD: 7.5 CP
  z.org/w/ipenzc/courses/5479-pile-design-fundamentals-online/9831
 URL:https://pd.engineeringnz.org/w/ipenzc/courses/5479-pile-design-fundam
  entals-online/9831
-END:VEVENT
-BEGIN:VEVENT
-UID:residential-development-summit-2027-2027-03-18@nzproevents.co.nz
-SUMMARY:Residential Development Summit 2027
-DTSTART;TZID=Pacific/Auckland:20270318T074500
-DTEND;TZID=Pacific/Auckland:20270318T181500
-LOCATION:New Zealand International Convention Centre
-DESCRIPTION:Property Council NZ · Property · Summit\nVisit website: htt
- ps://www.propertynz.co.nz/residential-development-summit
-URL:https://www.propertynz.co.nz/residential-development-summit
 END:VEVENT
 BEGIN:VEVENT
 UID:site-tour-inside-beca-s-new-wellington-workspace-2027-03-18@nzproeven
@@ -6003,7 +6003,7 @@ BEGIN:VEVENT
 UID:rethinking-leadership-hui-2027-2027-03-19@nzproevents.co.nz
 SUMMARY:Rethinking Leadership Hui 2027
 DTSTART;VALUE=DATE:20270319
-DTEND;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270322
 LOCATION:Auckland
 DESCRIPTION:Asia New Zealand Foundation Leadership Network · Young Profe
  ssionals · Workshop\nVisit website: https://www.asianz.org.nz/rethinking
@@ -6033,6 +6033,26 @@ DESCRIPTION:NZ Bar Association · Law · Course\nCPD: 12 CPD points (stat
  ing-openings-and-closings-wellington
 URL:https://nzbar.org.nz/events-2/mastering-openings-and-closings-welling
  ton
+END:VEVENT
+BEGIN:VEVENT
+UID:nzlca-conference-2027-2027-03-20@nzproevents.co.nz
+SUMMARY:NZLCA Conference 2027
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270405
+LOCATION:Online
+DESCRIPTION:New Zealand Lactation Consultants Association (NZLCA) · Heal
+ th · Conference\nVisit website: https://www.nzlca.org.nz/2027-conference
+URL:https://www.nzlca.org.nz/2027-conference
+END:VEVENT
+BEGIN:VEVENT
+UID:nzlca-masterclass-weekend-auckland-2027-03-20@nzproevents.co.nz
+SUMMARY:NZLCA Masterclass Weekend - Auckland
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270322
+LOCATION:North Shore Hospital\, Takapuna\, Auckland
+DESCRIPTION:New Zealand Lactation Consultants Association (NZLCA) · Heal
+ th · Workshop\nVisit website: https://www.nzlca.org.nz/2027-conference
+URL:https://www.nzlca.org.nz/2027-conference
 END:VEVENT
 BEGIN:VEVENT
 UID:pride-youth-ball-wellington-pride-festival-2027-03-20@nzproevents.co.
@@ -6071,7 +6091,7 @@ BEGIN:VEVENT
 UID:asbestos-2027-conference-road-to-removal-2027-03-22@nzproevents.co.nz
 SUMMARY:ASBESTOS 2027 Conference - Road to Removal
 DTSTART;VALUE=DATE:20270322
-DTEND;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270325
 LOCATION:Te Pae Christchurch Convention Centre
 DESCRIPTION:FAMANZ (Faculty of Asbestos Management Australia and New Zeal
  and) · Safety · Conference\nVisit website: https://asbestosconference.c
@@ -6092,7 +6112,7 @@ BEGIN:VEVENT
 UID:national-cyber-security-summit-2027-2027-03-22@nzproevents.co.nz
 SUMMARY:National Cyber Security Summit 2027
 DTSTART;TZID=Pacific/Auckland:20270322T083000
-DTEND;TZID=Pacific/Auckland:20270322T151500
+DTEND;TZID=Pacific/Auckland:20270323T151500
 LOCATION:Tākina Wellington Convention and Exhibition Centre
 DESCRIPTION:Tech New Zealand / Brightstar · Tech · Conference\nVisit we
  bsite: https://technewzealand.org.nz/our-conferences/
@@ -6103,7 +6123,7 @@ UID:research-to-innovation-hatchery-kick-off-event-2027-03-22@nzproevents
  .co.nz
 SUMMARY:Research to Innovation Hatchery Kick-off Event
 DTSTART;TZID=Pacific/Auckland:20270322T093000
-DTEND;TZID=Pacific/Auckland:20270322T160000
+DTEND;TZID=Pacific/Auckland:20270323T160000
 LOCATION:Auckland
 DESCRIPTION:Centre for Innovation and Entrepreneurship\, University of Au
  ckland · Students · Workshop\nAccess: Postgraduate & research staff onl
@@ -6116,9 +6136,9 @@ BEGIN:VEVENT
 UID:co-op-exchange-inside-risk-resilience-and-the-unknown-with-fmg-2027-0
  3-23@nzproevents.co.nz
 SUMMARY:Co-op Exchange: Inside risk\, resilience and the unknown with FMG
-DTSTART;VALUE=DATE:20270323
-DTEND;VALUE=DATE:20270324
-LOCATION:FMG offices
+DTSTART;TZID=Pacific/Auckland:20270323T160000
+DTEND;TZID=Pacific/Auckland:20270323T180000
+LOCATION:FMG Insurance\, 10 Waterloo Quay\, Wellington
 DESCRIPTION:Co-operative Business NZ · Leadership · Leadership Exchange
  \nAccess: Invitation only (check with the organiser)\nVisit website: http
  s://nz.coop/events/coop-exchange-inside-risk-with-fmg
@@ -6176,7 +6196,7 @@ BEGIN:VEVENT
 UID:hauora-maori-noho-marae-2027-03-23@nzproevents.co.nz
 SUMMARY:Hauora Māori Noho Marae
 DTSTART;VALUE=DATE:20270323
-DTEND;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270325
 LOCATION:Ngā Hau e Whā Cambridge Community Marae
 DESCRIPTION:Royal NZ College of GPs (RNZCGP) · Health · Workshop\nVisit
   website: https://www.rnzcgp.org.nz/resources/learning-documents/hauora-m
@@ -6303,13 +6323,15 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ema-connect-auckland-march-2027-2027-03-24@nzproevents.co.nz
 SUMMARY:EMA Connect Auckland (March 2027)
-DTSTART;TZID=Pacific/Auckland:20270324T093000
-DTEND;TZID=Pacific/Auckland:20270324T113000
+DTSTART;TZID=Pacific/Auckland:20270324T090000
+DTEND;TZID=Pacific/Auckland:20270324T110000
 LOCATION:EMA Business Hub\, 145 Khyber Pass Road\, Grafton
 DESCRIPTION:EMA (Employers and Manufacturers Association) · Industry · 
  Networking & Briefing\nVisit website: https://learn.ema.co.nz/w/events/68
- 6-ema-connect-auckland-march-2027
-URL:https://learn.ema.co.nz/w/events/686-ema-connect-auckland-march-2027
+ 6-ema-connect-auckland-planning-for-an-ageing-and-multigenerational-workf
+ orce
+URL:https://learn.ema.co.nz/w/events/686-ema-connect-auckland-planning-fo
+ r-an-ageing-and-multigenerational-workforce
 END:VEVENT
 BEGIN:VEVENT
 UID:intellectual-property-ai-matauranga-maori-and-commercialisation-2027-
@@ -6376,7 +6398,7 @@ UID:alphabet-southland-s-queer-and-allies-networking-space-2027-03-25@nzp
 SUMMARY:Alphabet - Southland's queer and allies networking space
 DTSTART;TZID=Pacific/Auckland:20270325T170000
 DTEND;TZID=Pacific/Auckland:20270325T190000
-LOCATION:Invercargill
+LOCATION:360 Bar\, The Langlands Hotel\, Don Street\, Invercargill
 DESCRIPTION:Southland Chamber of Commerce · Regional Business · Trainin
  g & Networking\nVisit website: https://southlandchamber.co.nz/events/even
  ts/alphabet-southlands-queer-and-allies-networking-space-4
@@ -6411,13 +6433,15 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ema-connect-hamilton-march-2027-2027-03-25@nzproevents.co.nz
 SUMMARY:EMA Connect Hamilton (March 2027)
-DTSTART;TZID=Pacific/Auckland:20270325T093000
-DTEND;TZID=Pacific/Auckland:20270325T113000
+DTSTART;TZID=Pacific/Auckland:20270325T090000
+DTEND;TZID=Pacific/Auckland:20270325T110000
 LOCATION:Ruakura Conference Centre
 DESCRIPTION:EMA (Employers and Manufacturers Association) · Industry · 
  Networking & Briefing\nVisit website: https://learn.ema.co.nz/w/events/68
- 2-ema-connect-hamilton-march-2027
-URL:https://learn.ema.co.nz/w/events/682-ema-connect-hamilton-march-2027
+ 2-ema-connect-hamilton-planning-for-an-ageing-and-multigenerational-workf
+ orce
+URL:https://learn.ema.co.nz/w/events/682-ema-connect-hamilton-planning-fo
+ r-an-ageing-and-multigenerational-workforce
 END:VEVENT
 BEGIN:VEVENT
 UID:hr-employment-essentials-2027-03-25@nzproevents.co.nz
@@ -6641,6 +6665,17 @@ URL:https://www.nzda.org.nz/education/courses-events/nzrc-core-immediate-
  adult-and-child-23
 END:VEVENT
 BEGIN:VEVENT
+UID:ranzcog-aotearoa-asm-2027-2027-04-02@nzproevents.co.nz
+SUMMARY:RANZCOG Aotearoa ASM 2027
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270406
+LOCATION:Napier War Memorial Centre\, 48 Marine Parade\, Napier
+DESCRIPTION:RANZCOG (Royal Australian and New Zealand College of Obstetri
+ cians and Gynaecologists) · Health · Conference\nVisit website: https:/
+ /ranzcog.edu.au/news/events/aotearoa-asm-2027/
+URL:https://ranzcog.edu.au/news/events/aotearoa-asm-2027/
+END:VEVENT
+BEGIN:VEVENT
 UID:nz-triage-course-new-plymouth-2027-04-03@nzproevents.co.nz
 SUMMARY:NZ Triage Course - New Plymouth
 DTSTART;TZID=Pacific/Auckland:20270403T080000
@@ -6652,6 +6687,16 @@ DESCRIPTION:NZ Nurses Organisation (NZNO) · Health · Course\nVisit webs
  ourse-new-plymouth-april-2027-3-apr-2027
 URL:https://www.nzno.org.nz/get_involved/event_calendar/3408/nz-triage-co
  urse-new-plymouth-april-2027-3-apr-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:nzlca-masterclass-weekend-christchurch-2027-04-03@nzproevents.co.nz
+SUMMARY:NZLCA Masterclass Weekend - Christchurch
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270405
+LOCATION:Aviva\, Christchurch Central
+DESCRIPTION:New Zealand Lactation Consultants Association (NZLCA) · Heal
+ th · Workshop\nVisit website: https://www.nzlca.org.nz/2027-conference
+URL:https://www.nzlca.org.nz/2027-conference
 END:VEVENT
 BEGIN:VEVENT
 UID:nzrc-core-advanced-2027-04-03@nzproevents.co.nz
@@ -6982,8 +7027,10 @@ DTSTART;TZID=Pacific/Auckland:20270408T123000
 DTEND;TZID=Pacific/Auckland:20270408T170000
 LOCATION:Auckland
 DESCRIPTION:The Law Association · Law · Conference\nVisit website: http
- s://www.thelawassociation.nz/events/list/page/2/
-URL:https://www.thelawassociation.nz/events/list/page/2/
+ s://www.thelawassociation.nz/event/strata-unit-titles-conference-2027-in-
+ person/
+URL:https://www.thelawassociation.nz/event/strata-unit-titles-conference-
+ 2027-in-person/
 END:VEVENT
 BEGIN:VEVENT
 UID:strata-unit-titles-conference-2027-livestream-2027-04-08@nzproevents.
@@ -6993,8 +7040,10 @@ DTSTART;TZID=Pacific/Auckland:20270408T123000
 DTEND;TZID=Pacific/Auckland:20270408T170000
 LOCATION:Online
 DESCRIPTION:The Law Association · Law · Conference\nVisit website: http
- s://www.thelawassociation.nz/events/list/page/2/
-URL:https://www.thelawassociation.nz/events/list/page/2/
+ s://www.thelawassociation.nz/event/strata-unit-titles-conference-2027-liv
+ estream/
+URL:https://www.thelawassociation.nz/event/strata-unit-titles-conference-
+ 2027-livestream/
 END:VEVENT
 BEGIN:VEVENT
 UID:commercial-fisher-workshop-napier-2027-04-09@nzproevents.co.nz
@@ -7254,6 +7303,16 @@ DESCRIPTION:Global Institute · Tech · Conference\nAccess: Restricted au
 URL:https://www.globalinstitute.academy/ailearn-aotearoa-2027
 END:VEVENT
 BEGIN:VEVENT
+UID:iaia27-annual-conference-2027-04-20@nzproevents.co.nz
+SUMMARY:IAIA27 Annual Conference
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270424
+LOCATION:Te Pae Christchurch Convention Centre
+DESCRIPTION:International Association for Impact Assessment (IAIA) · Env
+ ironment · Conference\nVisit website: https://2027.iaia.org/
+URL:https://2027.iaia.org/
+END:VEVENT
+BEGIN:VEVENT
 UID:negligence-and-liability-for-engineers-2027-04-20@nzproevents.co.nz
 SUMMARY:Negligence and Liability for Engineers
 DTSTART;TZID=Pacific/Auckland:20270420T090000
@@ -7348,6 +7407,18 @@ DESCRIPTION:NZ Dental Association (NZDA) · Health · Webinar\nVisit webs
  bct-what-a-dental-practitioner-should-know-zoom
 URL:https://www.nzda.org.nz/education/courses-events/interpretation-of-cb
  ct-what-a-dental-practitioner-should-know-zoom
+END:VEVENT
+BEGIN:VEVENT
+UID:62nd-isocarp-world-planning-congress-wpc62-2027-04-27@nzproevents.co.
+ nz
+SUMMARY:62nd ISOCARP World Planning Congress (WPC62)
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270501
+LOCATION:Tākina Wellington Convention & Exhibition Centre
+DESCRIPTION:ISOCARP (International Society of City and Regional Planners)
+  · Urban Development · Conference\nVisit website: https://isocarp.org/w
+ pc62/
+URL:https://isocarp.org/wpc62/
 END:VEVENT
 BEGIN:VEVENT
 UID:ai-literacy-and-training-2027-04-28@nzproevents.co.nz
@@ -7485,6 +7556,16 @@ LOCATION:Grand Millennium Hotel\, Auckland
 DESCRIPTION:NZ Nurses Organisation (NZNO) · Health · Conference\nVisit 
  website: https://confer.eventsair.com/pnc2027/
 URL:https://confer.eventsair.com/pnc2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:bpw-new-zealand-national-conference-2027-2027-05-01@nzproevents.co.nz
+SUMMARY:BPW New Zealand National Conference 2027
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270503
+LOCATION:Lawson Field Theatre\, Gisborne
+DESCRIPTION:BPW New Zealand (Business and Professional Women) · Leadersh
+ ip · Conference\nVisit website: https://www.bpwnz.org.nz/conference2027
+URL:https://www.bpwnz.org.nz/conference2027
 END:VEVENT
 BEGIN:VEVENT
 UID:core-advanced-2027-05-01@nzproevents.co.nz
@@ -7847,6 +7928,16 @@ LOCATION:Bruce Pulman Park
 DESCRIPTION:Infrastructure NZ · Infrastructure · Event\nVisit website: 
  https://www.girlsininfrastructure.org.nz/
 URL:https://www.girlsininfrastructure.org.nz/
+END:VEVENT
+BEGIN:VEVENT
+UID:nzssd-annual-scientific-meeting-2027-2027-05-11@nzproevents.co.nz
+SUMMARY:NZSSD Annual Scientific Meeting 2027
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270515
+LOCATION:Blenheim
+DESCRIPTION:New Zealand Society for the Study of Diabetes (NZSSD) · Heal
+ th · Conference\nVisit website: https://www.nzssdasm.nz/
+URL:https://www.nzssdasm.nz/
 END:VEVENT
 BEGIN:VEVENT
 UID:practical-employment-law-2027-05-11@nzproevents.co.nz
@@ -10668,6 +10759,19 @@ LOCATION:Auckland Showgrounds
 DESCRIPTION:XPO Exhibitions · Industry · Expo\nVisit website: https://f
  oodtechpacktech.co.nz/
 URL:https://foodtechpacktech.co.nz/
+END:VEVENT
+BEGIN:VEVENT
+UID:aka-raupapa-national-freight-and-supply-chain-superhui-2027-2027-09-2
+ 2@nzproevents.co.nz
+SUMMARY:Aka Raupapa National Freight and Supply Chain Superhui 2027
+DTSTART;VALUE=DATE:20270922
+DTEND;VALUE=DATE:20270924
+LOCATION:Due Drop Events Centre\, 770 Great South Road\, Manukau\, Auckla
+ nd
+DESCRIPTION:Brightstar / Tainui Group Holdings (TGH) · Operations & Proc
+ urement · Conference\nVisit website: https://brightstar.co.nz/events/aka
+ -raupapa/
+URL:https://brightstar.co.nz/events/aka-raupapa/
 END:VEVENT
 BEGIN:VEVENT
 UID:the-property-conference-2027-2027-09-22@nzproevents.co.nz

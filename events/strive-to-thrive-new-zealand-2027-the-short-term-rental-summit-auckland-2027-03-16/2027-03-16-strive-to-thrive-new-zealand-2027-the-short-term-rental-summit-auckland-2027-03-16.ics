@@ -22,8 +22,8 @@ BEGIN:VEVENT
 UID:strive-to-thrive-new-zealand-2027-the-short-term-rental-summit-auckland-2027-03-16@nzproevents.co.nz
 SUMMARY:STRIVE to Thrive New Zealand 2027: The Short-Term Rental Summit Auckland
 DTSTART;TZID=Pacific/Auckland:20270316T093000
-DTEND;TZID=Pacific/Auckland:20270316T103000
+DTEND;TZID=Pacific/Auckland:20270317T093000
 LOCATION:Auckland
-DESCRIPTION:Visit website: https://striveconference.com end time not listed
+DESCRIPTION:Visit website: https://striveconference.com
 END:VEVENT
 END:VCALENDAR

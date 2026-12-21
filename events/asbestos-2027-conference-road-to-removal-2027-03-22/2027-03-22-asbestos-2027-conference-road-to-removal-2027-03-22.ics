@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:asbestos-2027-conference-road-to-removal-2027-03-22@nzproevents.co.nz
 SUMMARY:ASBESTOS 2027 Conference - Road to Removal
 DTSTART;VALUE=DATE:20270322
-DTEND;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270325
 LOCATION:Te Pae Christchurch Convention Centre
 DESCRIPTION:Visit website: https://asbestosconference.com/
 END:VEVENT

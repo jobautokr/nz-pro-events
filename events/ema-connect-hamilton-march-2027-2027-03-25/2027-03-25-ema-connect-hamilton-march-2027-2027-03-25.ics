@@ -21,9 +21,9 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:ema-connect-hamilton-march-2027-2027-03-25@nzproevents.co.nz
 SUMMARY:EMA Connect Hamilton (March 2027)
-DTSTART;TZID=Pacific/Auckland:20270325T093000
-DTEND;TZID=Pacific/Auckland:20270325T113000
+DTSTART;TZID=Pacific/Auckland:20270325T090000
+DTEND;TZID=Pacific/Auckland:20270325T110000
 LOCATION:Ruakura Conference Centre
-DESCRIPTION:Visit website: https://learn.ema.co.nz/w/events/682-ema-connect-hamilton-march-2027
+DESCRIPTION:Visit website: https://learn.ema.co.nz/w/events/682-ema-connect-hamilton-planning-for-an-ageing-and-multigenerational-workforce
 END:VEVENT
 END:VCALENDAR

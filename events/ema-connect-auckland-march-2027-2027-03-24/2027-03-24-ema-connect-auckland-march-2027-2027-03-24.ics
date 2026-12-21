@@ -21,9 +21,9 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:ema-connect-auckland-march-2027-2027-03-24@nzproevents.co.nz
 SUMMARY:EMA Connect Auckland (March 2027)
-DTSTART;TZID=Pacific/Auckland:20270324T093000
-DTEND;TZID=Pacific/Auckland:20270324T113000
+DTSTART;TZID=Pacific/Auckland:20270324T090000
+DTEND;TZID=Pacific/Auckland:20270324T110000
 LOCATION:EMA Business Hub\, 145 Khyber Pass Road\, Grafton
-DESCRIPTION:Visit website: https://learn.ema.co.nz/w/events/686-ema-connect-auckland-march-2027
+DESCRIPTION:Visit website: https://learn.ema.co.nz/w/events/686-ema-connect-auckland-planning-for-an-ageing-and-multigenerational-workforce
 END:VEVENT
 END:VCALENDAR

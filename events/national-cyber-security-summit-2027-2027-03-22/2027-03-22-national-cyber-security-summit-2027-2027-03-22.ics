@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:national-cyber-security-summit-2027-2027-03-22@nzproevents.co.nz
 SUMMARY:National Cyber Security Summit 2027
 DTSTART;TZID=Pacific/Auckland:20270322T083000
-DTEND;TZID=Pacific/Auckland:20270322T151500
+DTEND;TZID=Pacific/Auckland:20270323T151500
 LOCATION:Tākina Wellington Convention and Exhibition Centre
 DESCRIPTION:Visit website: https://technewzealand.org.nz/our-conferences/
 END:VEVENT

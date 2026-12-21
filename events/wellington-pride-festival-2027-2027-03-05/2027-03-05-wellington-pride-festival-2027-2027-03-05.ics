@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:wellington-pride-festival-2027-2027-03-05@nzproevents.co.nz
 SUMMARY:Wellington Pride Festival 2027
 DTSTART;VALUE=DATE:20270305
-DTEND;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270322
 LOCATION:Various venues\, Wellington
 DESCRIPTION:Visit website: https://www.wellingtonpridefestival.com/important-dates
 END:VEVENT
