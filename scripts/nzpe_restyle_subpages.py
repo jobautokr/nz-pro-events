@@ -570,7 +570,7 @@ def targets(root: str):
             if os.path.isfile(os.path.join(root, rel)):
                 out.append((rel, "event"))
     for name in sorted(os.listdir(root)):
-        if name.endswith("-events") and name != "events":
+        if name.endswith("-events") and name not in ("events", "free-events"):
             rel = f"{name}/index.html"
             if os.path.isfile(os.path.join(root, rel)):
                 out.append((rel, "category"))

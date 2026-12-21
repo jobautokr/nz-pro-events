@@ -718,7 +718,7 @@ def load_site(path: str, gate: Gate) -> Optional[Site]:
         full = os.path.join(root, name)
         if not os.path.isdir(full) or name in ("events", ".git"):
             continue
-        if not name.endswith("-events"):
+        if not name.endswith("-events") or name == "free-events":
             continue
         page = os.path.join(full, "index.html")
         if os.path.isfile(page):
@@ -1565,7 +1565,7 @@ def check_claims(site: Site, idx: Index, gate: Gate, opts: argparse.Namespace) -
         seo_check("events/index.html", site.pages["events/index.html"].text, "/events")
     for dirname, rel in site.category_dirs.items():
         seo_check(rel, site.pages[rel].text, "/" + dirname)
-    for static in ("about", "privacy", "terms", "disclaimer", "submit"):
+    for static in ("about", "privacy", "terms", "disclaimer", "submit", "free-events"):
         rel = f"{static}/index.html"
         if rel in site.pages:
             seo_check(rel, site.pages[rel].text, "/" + static)
@@ -1610,7 +1610,7 @@ def check_claims(site: Site, idx: Index, gate: Gate, opts: argparse.Namespace) -
         expected |= {f"{base}/events/{s}/" for s in site.event_dirs}
         expected |= {f"{base}/{d}/" for d in site.category_dirs}
         # 사이트 정보 페이지(있는 경우에만)
-        for static in ("about", "privacy", "terms", "disclaimer", "submit"):
+        for static in ("about", "privacy", "terms", "disclaimer", "submit", "free-events"):
             if (Path(site.root) / static / "index.html").is_file():
                 expected.add(f"{base}/{static}/")
         loc_set = {u.rstrip("/") + "/" for u in locs}

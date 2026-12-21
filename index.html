@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<meta name="description" content="Professional events across New Zealand in one calendar — law, property, health, tech, students, young professionals and more." />
+<meta name="description" content="970+ verified professional events across New Zealand in one free calendar: conferences, workshops, webinars and networking across 31 industries." />
 <link rel="canonical" href="https://www.nzproevents.co.nz/" />
 <link rel="alternate" type="text/calendar" title="NZ Pro Events calendar feed" href="/nz-pro-events.ics" />
 <title>NZ Professional Events | New Zealand events calendar</title>
@@ -12,18 +12,18 @@
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="NZ Professional Events" />
 <meta property="og:title" content="NZ Professional Events | New Zealand events calendar" />
-<meta property="og:description" content="Professional events across New Zealand in one calendar — law, property, health, tech, students, young professionals and more." />
+<meta property="og:description" content="970+ verified professional events across New Zealand in one free calendar: conferences, workshops, webinars and networking across 31 industries." />
 <meta property="og:url" content="https://www.nzproevents.co.nz/" />
 <meta property="og:image" content="https://www.nzproevents.co.nz/og-image.png" />
 <meta property="og:image:type" content="image/png" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="627" />
-<meta property="og:image:alt" content="NZ Professional Events: gold compass mark and serif wordmark on navy, with the headline “Professional events, one calendar.”" />
+<meta property="og:image:alt" content="NZ Professional Events on navy and gold: the headline “Professional events, one calendar.” beside a February 2027 mini calendar and sample event cards." />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="NZ Professional Events | New Zealand events calendar" />
-<meta name="twitter:description" content="Professional events across New Zealand in one calendar — law, property, health, tech, students, young professionals and more." />
+<meta name="twitter:description" content="970+ verified professional events across New Zealand in one free calendar: conferences, workshops, webinars and networking across 31 industries." />
 <meta name="twitter:image" content="https://www.nzproevents.co.nz/og-image.png" />
-<meta name="twitter:image:alt" content="NZ Professional Events: gold compass mark and serif wordmark on navy, with the headline “Professional events, one calendar.”" />
+<meta name="twitter:image:alt" content="NZ Professional Events on navy and gold: the headline “Professional events, one calendar.” beside a February 2027 mini calendar and sample event cards." />
 <meta name="mobile-web-app-capable" content="yes" />
 <meta name="apple-mobile-web-app-capable" content="yes" />
 <meta name="apple-mobile-web-app-status-bar-style" content="default" />
@@ -108,7 +108,7 @@ img{max-width:100%}
 .brand:hover .brand-rule{background:var(--gold)}
 .nav{display:flex;align-items:center;gap:2px;margin-left:auto}
 .nav-item{
-  border:0;background:none;border-radius:7px;padding:9px 12px;
+  display:inline-block;text-decoration:none;border:0;background:none;border-radius:7px;padding:9px 12px;
   font-size:14.5px;font-weight:550;color:#33465c;white-space:nowrap;line-height:1;
 }
 .nav-item:hover{background:#f1f5fa;color:var(--navy)}
@@ -961,7 +961,7 @@ window.va = window.va || function () { (window.vaq = window.vaq || []).push(argu
 
 <header class="topbar">
   <div class="topbar-inner">
-    <a class="brand" href="#top" aria-label="NZ Professional Events — home">
+    <a class="brand" href="/" aria-label="NZ Professional Events home">
       <span class="brand-logo" aria-hidden="true">
         <svg viewBox="0 0 30 30" focusable="false" role="presentation">
           <rect width="30" height="30" rx="7.5" fill="#0f2438"/>
@@ -972,11 +972,9 @@ window.va = window.va || function () { (window.vaq = window.vaq || []).push(argu
       <span class="brand-word" aria-hidden="true"><span class="brand-nz">NZ</span><span class="brand-rule"></span><span class="brand-sub">Professional Events</span></span>
     </a>
     <nav class="nav" id="mainnav" aria-label="Site">
-      <button type="button" class="nav-item" data-nav="calendar">Calendar</button>
-      <button type="button" class="nav-item" data-nav="industries">Industries</button>
-      <button type="button" class="nav-item" data-nav="cities">Cities</button>
-      <button type="button" class="nav-item" data-nav="orgs">Organisations</button>
-      <button type="button" class="nav-item" data-nav="report">Report / Submit</button>
+      <a class="nav-item" href="/free-events/">Free Only</a>
+      <a class="nav-item" href="/submit/">Submit</a>
+      <a class="nav-item" href="/about/">About</a>
       <button type="button" class="nav-cta" data-nav="newsletter">Newsletter</button>
     </nav>
     <button type="button" class="hamburger" id="navtoggle" aria-expanded="false" aria-controls="mainnav" aria-label="Open menu"><span aria-hidden="true"></span></button>
@@ -1535,6 +1533,71 @@ function indsInTrack(t){
 var CITY_COUNTS={};
 EVENTS.forEach(function(e){if(e.city)CITY_COUNTS[e.city]=(CITY_COUNTS[e.city]||0)+1;});
 var CITIES=Object.keys(CITY_COUNTS).sort(function(a,b){return CITY_COUNTS[b]-CITY_COUNTS[a]||a.localeCompare(b);});
+/* Three large cities are split into broad regions with the same two-level
+   checkbox UI as the industry tracks. Other cities stay a single checkbox.
+   Every venue string below was read as written; where the area is not clear
+   from it (no venue, a citywide event, or a venue with no district in its
+   name) the listing goes to Venue TBC rather than being guessed. */
+var CITY_REGIONS={
+  "Auckland":{regions:[
+    {id:"central",label:"CBD & Central"},
+    {id:"north",label:"North Shore"},
+    {id:"west",label:"West Auckland"},
+    {id:"south-east",label:"South & East Auckland"},
+    {id:"tbc",label:"Venue TBC"}
+  ]},
+  "Wellington":{regions:[
+    {id:"central",label:"CBD & Central"},
+    {id:"hutt",label:"Hutt Valley"},
+    {id:"kapiti",label:"Kapiti & Porirua"},
+    {id:"outer",label:"Outer Suburbs"},
+    {id:"tbc",label:"Venue TBC"}
+  ]},
+  "Christchurch":{regions:[
+    {id:"central",label:"Central City"},
+    {id:"west",label:"Ilam & West"},
+    {id:"addington",label:"Addington & Surrounds"},
+    {id:"tbc",label:"Venue TBC"}
+  ]}
+};
+var CITY_REGION_MAP={"Auckland":{"Precinct Flex, Wynyard Quarter":"central","Foundation On George, 8 George Street, Newmarket, Auckland 1023":"central","Auckland Showgrounds":"central","Flat Bush Library, 5 William Ralph Road, Flat Bush":"south-east","Grand Millennium Auckland":"central","New Zealand International Convention Centre":"central","New Zealand International Convention Centre (NZICC)":"central","Pullman Hotel Auckland":"central","Rydges Auckland":"tbc","Aotea Centre":"central","Cordis Auckland":"central","Cordis Auckland, 83 Symonds Street":"central","Dental Artistry Academy, 38 Broadway, Newmarket":"central","EMA Business Hub, 145 Khyber Pass Road, Grafton":"central","Grand Millennium Hotel":"central","Hilton Auckland":"central","NZICC":"central","Rydges, Auckland":"tbc","Shed 10, Queen's Wharf":"central","Sutherland Lounge, Cinema Road, Hobsonville, Auckland":"west","The Law Association of New Zealand, Vero Centre":"central","The Law Association, Level 18 Vero Centre, 48 Shortland Street":"central","The Maritime Room, Princes Wharf, Auckland CBD, Auckland 1010":"central","The Occidental, 6/8 Vulcan Lane, Auckland CBD":"central","Viaduct Events Centre":"central","Waipuna Hotel & Conference Centre":"south-east","501-B09 Robb Lecture Theatre, Grafton Campus":"central","79/85 Westhaven Drive, St Marys Bay, Auckland":"central","Albert Park, 33-43 Princes Street, Auckland CBD":"central","Alfred Street, Auckland CBD":"central","Alfred Street, University of Auckland City Campus":"central","Aotea Centre, 50 Mayoral Drive, Auckland 1010":"central","Aotea Centre, Aotea Square and venues across Auckland":"tbc","Auckland Bowling Club, Parnell":"central","Auckland City Hospital, 2 Park Road, Grafton":"central","Auckland University of Technology (AUT), Auckland, New Zealand":"tbc","Auckland waterfront":"central","AUT campuses":"tbc","AUT Events Centre":"central","AUT North Campus, Auckland":"north","B201 Main Atrium, 10 Symonds Street, City Campus":"central","B201, 10 Symonds St, City Campus":"central","B:Hive, Smales Farm, 72-74 Taharoto Road, Takapuna":"north","Beca - Auckland, 124 Halsey Street, Wynyard Quarter":"central","BNZ Auckland HQ":"central","BNZ Partner Centre, Level 3, 55 Corinthian Drive, Albany":"north","Bruce Pulman Park":"south-east","City Campus and Grafton Campus, University of Auckland":"central","Cliftons Conference Centre":"central","Cliftons Conference Centre, 45 Queen Street":"central","Cordis Hotel, 83 Symonds Street":"central","Cordis Hotel, 83 Symonds Street, Auckland":"central","Coyle Park, 528 Point Chevalier Road, Point Chevalier":"central","Crowne Plaza Auckland":"central","Daily Bread - Britomart, 13 Galway Street, Britomart":"central","Deloitte, 1 Queen Street":"central","Deloitte, Deloitte Centre, Level 20, 1 Queen Street, Auckland":"central","Dental Artistry Academy, 38 Broadway, Newmarket, Auckland":"central","Dental Artistry, 38 Broadway, Newmarket, Auckland":"central","DLA Piper, Level 15, PwC Tower, 15 Customs Street West":"central","Due Drop Event Centre":"south-east","Eden Park":"central","Ellerslie Events Centre":"south-east","Engineering Building 401-439 Lecture Theatre, University of Auckland":"central","Fisher & Paykel Auditorium, University of Auckland":"central","Formosa Golf Resort, Beachlands":"south-east","General Library 109-B10, University of Auckland":"central","Goode Brothers, Shop 5, NorthWest Shopping Mall, Maki Street, Auckland, 0814":"west","Grafton Campus Atrium":"central","Grand Millennium Auckland, 71 Mayoral Drive, Auckland":"central","Grand Millennium Hotel, Auckland":"central","Grand Millennium, Auckland":"central","Harrison Grierson Auckland, Level 4, 96 St Georges Bay Road":"central","Hilton Auckland, 147 Quay Street, Auckland CBD":"central","Hilton Auckland, Princes Wharf, 147 Quay Street, Auckland CBD":"central","Hilton Hotel, Auckland Viaduct":"central","Hotel De Brett, 2 High Street, Auckland":"central","Huapai Golf Club":"west","Jacobs - Auckland, 12-16 Nicholls Lane, Parnell":"central","KPMG Auckland, 18 Viaduct Harbour Avenue":"central","Kura Matahuna | Unleash Space, University of Auckland":"central","La Zeppa, 33 Drake Street, Freemans Bay":"central","Law Society Auckland Branch":"central","LIFE Central":"central","Manukau Sports Bowl, 1 Te Irirangi Drive, Manukau":"south-east","Manukau Sports Bowl, Auckland":"south-east","Marketing Association, 69 St Georges Bay Road, Parnell":"central","Marketing Association, 69 St Georges Bay Road, Parnell, Auckland":"central","Massey University Auckland campus":"north","Mission Bay Tap Room, 71 Tamaki Drive, Mission Bay":"south-east","MOTAT":"central","Mt Eden Village Centre, 449 Mount Eden Road, Mount Eden":"central","MUFG Pension & Market Services, Level 30 PwC Tower, Auckland CBD":"central","Mövenpick Auckland, 8 Customs Street East, Auckland 1010":"central","Naumi Hotel Auckland Airport, 153 Kirkbride Road, Māngere":"south-east","New Zealand International Convention Centre (NZICC), 101 Hobson Street, Auckland":"central","New Zealand International Convention Centre, 101 Hobson Street":"central","New Zealand International Convention Centre, 101 Hobson Street, Auckland City":"central","New Zealand Super Fund, Level 1, 12 Queen Street, Auckland CBD":"central","Novotel Auckland Airport, 35 Tom Pearce Drive":"south-east","NZGBC Office, 205 Queen St":"central","NZGBC, Tower 1 Level 2, 205 Queen Street":"central","Ocean Live Park, Wynyard Basin":"central","Olympic Park, New Lynn":"west","Owen G Glenn Building, University of Auckland, 12 Grafton Road":"central","Paloma, 77 Cook Street, Auckland":"central","Papakura Marae":"south-east","Parnell Community Centre, 545 Parnell Road, Parnell":"central","Parrs Park, West Auckland":"west","Patch Cafe, 36 Lorne Street, Auckland Central":"central","Pavilion Kitchen, 48 Shortland Street, Auckland CBD 1010":"central","Pavilion Kitchen, Vero Centre":"central","Ponsonby Road, Ponsonby":"central","Pullman Auckland":"central","Pullman Auckland Hotel & Apartments":"central","Pullman Hotel":"central","PwC Tower (Commercial Bay), Level 27, 15 Customs Street West":"central","Quay Street / Tamaki Drive, Auckland CBD to St Heliers":"tbc","Radisson RED, 33 Lorne Street, Auckland CBD":"central","REINZ Centre of Excellence, 155 Khyber Pass Road, Level 2":"central","Room C, The EMA, 145 Khyber Pass Road, Grafton":"central","Russell McVeagh, Vero Centre":"central","School of Medicine, University of Auckland":"central","Shed 10":"central","Shed 10, Queens Wharf":"central","Sir Owen G Glenn Building, 12 Grafton Road, City Campus":"central","SO/ Auckland":"central","Stride Boardroom, Level 12, 34 Shortland St":"central","Te Atatū Peninsula Community Hub, 595 Te Atatū Road":"west","Te Mahurehure Cultural Marae, 73 Premier Avenue, Point Chevalier, Auckland 1022":"central","The Bloc Café, 20 Normanby Road, Mount Eden":"central","The Icehouse, Textile Centre, Level 4, 117 Saint Georges Bay Road, Auckland 1052":"central","The Law Association of New Zealand, Level 18, Vero Centre, 48 Shortland Street, Auckland Central":"central","The Lula Inn, 149 Quay Street, Auckland":"central","The Maritime Room, Auckland":"central","The Northern Club":"central","The Pantry, Park Hyatt Auckland, 99 Halsey Street, Auckland Central":"central","The Pullman":"central","Time Out, Mt Eden":"central","University of Auckland City Campus":"central","University of Auckland City Campus main stage":"central","University of Auckland, Faculty of Business and Economics, 12 Grafton Road":"central","Vesbar, AUT City Campus, 55 Wellesley Street East":"central","Viaduct Events Centre, 171 Halsey Street":"central","Viaduct Events Centre, Jellicoe Harbour and Wynyard Wharf, Wynyard Quarter":"central","Waiorea Community Recycling Centre, 990 Great North Road, Western Springs":"central","Wero Whitewater Park, 770 Great South Road, Auckland, 2104":"south-east","Western Springs Park, 99 Motions Road, Western Springs":"central","Willow Park Convention Centre, 1 Hostel Access Road, Eastern Beach":"south-east"},"Wellington":{"180 Degrees Cafe & Bistro, 12a Marine Parade, Paraparaumu Beach":"kapiti","Trade Me, 2 Market Lane, Wellington Central":"central","Picnic Café, Botanic Gardens":"central","Rutherford House, 33 Bunny Street, Pipitea":"central","Datacom Centre, Level 12":"central","Kōraunui Stokes Valley Neighbourhood Hub, 186 Stokes Valley Road, Stokes Valley":"hutt","Kanteen Cafe, 7 Waterloo Quay, Wellington":"central","Medical Assurance Society, Level 3, PWC Centre":"central","Ōrongomai Marae":"hutt","Brentwood Hotel, Kilbirnie, Wellington":"outer","Royal Port Nicholson Yacht Club, 103 Oriental Parade, Wellington":"central","St Peters Church 'Garden Room', 211 Willis Street, Wellington":"central","Wellington Quarter Hotel":"central","Royal Wellington Golf Club":"hutt","Simulation Suite, Wellington Hospital, Riddiford Street, Newtown":"outer","Simulation Suite, Level 9, Clinical Support Block, Wellington Hospital, Riddiford Street, Newtown, Wellington":"outer","BDO Wellington, Level 1 Chartered Accountants House, 50 Customhouse Quay":"central","BDO Wellington, Level 1, Chartered Accountants House, 50 Customhouse Quay":"central","Massey University Wellington campus":"central","Kelburn campus, Victoria University of Wellington":"central","The Hub, Victoria University of Wellington, Kelburn":"central","Deloitte, Level 12, 20 Customhouse Quay, Wellington":"central","Rydges Wellington":"tbc","Law Society Wellington Branch":"central","Te Papa Tongarewa":"central","Astoria Espresso & Wine Bar, Wellington":"central","Brewtown":"hutt","Te Papa":"central","Shed 6, Wellington":"central","Harbourside Function Venue, 4 Taranaki Street":"central","Harbourside Function Centre, 4 Taranaki Street":"central","Intercontinental Wellington, 2 Grey St":"central","Tākina Wellington Convention & Exhibition Centre":"central","Various venues, Wellington":"tbc","KPMG Wellington, 44 Bowen Street, Thorndon":"central","Museum of New Zealand Te Papa Tongarewa, 55 Cable Street":"central","Dentons Kensington Swan, Level 4, 40 Bowen Street":"central","Precinct Flex, Bowen Street":"central","Courtenay Place / Dixon Street, Wellington CBD":"central","Odlins Plaza, 97 Jervois Quay, Wellington":"central","Tākina Wellington Convention and Exhibition Centre":"central","The Wellington Club":"central","ANZ Centre, Level 18, 171 Featherston Street, Wellington":"central","55 Molesworth Street":"central","Wellington High Court":"central","FMG offices":"central","Circa Theatre Wellington, 1 Taranaki Street, Te Aro, Wellington":"central","Museum of New Zealand Te Papa Tongarewa, 55 Cable Street, Wellington":"central","Te Wharewaka o Pōneke, 2 Taranaki Street, Wellington":"central","Tiakiwai Conference Centre, National Library of New Zealand":"central","Carnmore Hotel Lower Hutt":"hutt","Lower Hutt Events Centre":"hutt","Willeston Conference Centre":"central","Museum of New Zealand Te Papa Tongarewa":"central","Wellington CBD":"central","Tākina Wellington Convention and Exhibition Centre, 50 Cable Street":"central","Tākina Convention & Exhibition Centre":"central","Te Papa Museum, Wellington":"central","Pastoral House":"central","Rutherford House, Pipitea campus, Victoria University of Wellington":"central","Te Papa, 55 Cable Street, Te Aro":"central","Victoria University of Wellington, 23 Lambton Quay, Pipitea":"central"},"Christchurch":{"Scoundrel, 375 St Asaph Street, Christchurch":"central","University of Canterbury":"west","Coriander's City, 222 Saint Asaph Street, Christchurch":"central","Westend Stories, 93C Cambridge Terrace, Christchurch Central":"central","Ministry of Awesome":"central","Hornby Club, Christchurch":"west","EPIC Innovation, 76/106 Manchester Street, Christchurch":"central","The George, 50 Park Terrace, Christchurch Central City":"central","Vivace Espresso, 151 Cambridge Terrace":"central","Harewood Golf Club":"west","Manawa Building, 276 Antigua Street, Christchurch":"central","Haere-roa, University of Canterbury":"west","University of Canterbury, Ilam":"west","Anderson Lloyd, 33 Cathedral Square":"central","Rydges Latimer Hotel, 30 Latimer Square":"central","Craft Embassy, Level 1, 126 Oxford Terrace":"central","The Christchurch Club, 154 Worcester Street, Latimer Square":"central","Rātā building, Ilam campus, University of Canterbury":"west","All Saints, Burwood, Ōtautahi Christchurch":"addington","Te Pae Christchurch Convention Centre":"central","Wheke, Rāpaki Marae":"tbc","Christchurch Town Hall":"central","Davis Ogilvie Christchurch office, Level 1/24 Moorhouse Avenue, Addington, Christchurch":"addington","Addington Raceway and Events Centre, 75 Jack Hinton Drive, Christchurch":"addington","TSB Space – Tūranga, Christchurch":"central","Wolfbrook Arena, Christchurch":"addington","Addington Raceway":"addington","Chateau on the Park, Christchurch":"west","Rydges Latimer Square, Christchurch":"central","The Christchurch Club, 154 Worcester Street, Latimer Square, Christchurch 8011":"central","Christchurch Town Hall, 86 Kilmore Street, Christchurch":"central"}};
+function cityRegionId(e){
+  if(!e||!CITY_REGIONS[e.city]) return null;
+  var m=CITY_REGION_MAP[e.city]||{};
+  return m[e.venue||""]||"tbc";
+}
+var CITY_REGION_COUNTS={};
+Object.keys(CITY_REGIONS).forEach(function(c){
+  CITY_REGION_COUNTS[c]={};
+  CITY_REGIONS[c].regions.forEach(function(r){CITY_REGION_COUNTS[c][r.id]=0;});
+});
+EVENTS.forEach(function(e){
+  var r=cityRegionId(e);
+  if(r) CITY_REGION_COUNTS[e.city][r]++;
+});
+function cityToken(city,rid){return city+"::"+rid;}
+function cityTokenCity(t){var x=String(t),i=x.indexOf("::");return i>=0?x.slice(0,i):x;}
+function cityTokenRegion(t){var x=String(t),i=x.indexOf("::");return i>=0?x.slice(i+2):null;}
+function cityRegionLabel(city,rid){
+  var def=CITY_REGIONS[city];
+  if(def){for(var i=0;i<def.regions.length;i++){if(def.regions[i].id===rid) return def.regions[i].label;}}
+  return rid;
+}
+function cityTokenLabel(t){
+  var rid=cityTokenRegion(t);
+  return rid===null?cityTokenCity(t):cityTokenCity(t)+" \u00b7 "+cityRegionLabel(cityTokenCity(t),rid);
+}
+function cityMatches(e){
+  if(!state.cities.length) return true;
+  if(!e.city) return false;
+  for(var i=0;i<state.cities.length;i++){
+    var t=state.cities[i], tc=cityTokenCity(t), rid=cityTokenRegion(t);
+    if(tc!==e.city) continue;
+    if(rid===null || rid===cityRegionId(e)) return true;
+  }
+  return false;
+}
+
 
 /* ---------- saved events (no login, localStorage only) ---------- */
 var STORE_SAVED="nzpe_saved_v1";
@@ -1599,7 +1662,7 @@ function matches(e,ignoreMonth,ignoreType){
   if(state.free && !e.free) return false;
   if(state.cpd && !e.cpd) return false;
   if(state.elig.length && !(e.elig && state.elig.indexOf(e.elig.kind)>=0)) return false;
-  if(state.cities.length && state.cities.indexOf(e.city)<0) return false;
+  if(state.cities.length && !cityMatches(e)) return false;
   if(state.q){
     var hay=(e.title+" "+e.org+" "+(e.city||"")+" "+(e.venue||"")+" "+ind(e).label+" "+
       (e.note||"")+" "+(e.eligibility||"")+" "+
@@ -1727,6 +1790,14 @@ function openOrganiserMail(kind){
         return '<label class="mchk mind"><input type="checkbox" data-mind="'+esc(k)+'" /><span>'+esc(INDUSTRIES[k].label)+'</span><span class="n">'+IND_COUNTS[k]+'</span></label>';
       }).join("")+'</div></div>':"");
   document.getElementById("cityopts").innerHTML=CITIES.map(function(c){
+    if(CITY_REGIONS[c]){
+      var rows=CITY_REGIONS[c].regions.map(function(r){
+        return '<label class="mchk mind"><input type="checkbox" data-mcity="'+esc(cityToken(c,r.id))+'" /><span>'+esc(r.label)+'</span><span class="n">'+CITY_REGION_COUNTS[c][r.id]+'</span></label>';
+      }).join("");
+      return '<div class="mgroup">'+
+        '<label class="mchk mtrack citytrack"><input type="checkbox" data-mcity-group="'+esc(c)+'" /><i aria-hidden="true"></i><span>'+esc(c)+'</span><span class="n">'+CITY_COUNTS[c]+'</span></label>'+
+        '<div class="minds">'+rows+'</div></div>';
+    }
     return '<label class="mchk"><input type="checkbox" data-mcity="'+esc(c)+'" /><span>'+esc(c)+'</span><span class="n">'+CITY_COUNTS[c]+'</span></label>';
   }).join("");
 
@@ -1806,7 +1877,7 @@ function syncMultiSelects(){
     else if(trN===1) il.textContent=TRACKS[state.tracks[0]]?TRACKS[state.tracks[0]].label:state.tracks[0];
     else il.textContent=INDUSTRIES[state.inds[0]]?INDUSTRIES[state.inds[0]].label:state.inds[0];
   }
-  if(cl) cl.textContent=state.cities.length===0?"All locations":(state.cities.length===1?state.cities[0]:state.cities.length+" selected");
+  if(cl) cl.textContent=state.cities.length===0?"All locations":(state.cities.length===1?cityTokenLabel(state.cities[0]):state.cities.length+" selected");
   document.querySelectorAll("#indopts input[data-mind]").forEach(function(cb){
     var k=cb.getAttribute("data-mind");
     var inTrack=state.tracks.indexOf(TRACK_OF[k])>=0;
@@ -1831,15 +1902,25 @@ function syncMultiSelects(){
     var lab=cb.parentElement;
     if(lab){ lab.classList.toggle("on",whole); lab.classList.toggle("partial",!whole&&some>0); }
   });
+  document.querySelectorAll("#cityopts input[data-mcity-group]").forEach(function(cb){
+    var city=cb.getAttribute("data-mcity-group"), def=CITY_REGIONS[city];
+    var whole=state.cities.indexOf(city)>=0;
+    var some=def?def.regions.filter(function(r){return state.cities.indexOf(cityToken(city,r.id))>=0;}).length:0;
+    cb.checked=whole;
+    cb.indeterminate=!whole && some>0;
+    var lab=cb.parentElement;
+    if(lab){ lab.classList.toggle("on",whole); lab.classList.toggle("partial",!whole&&some>0); }
+  });
   document.querySelectorAll("#cityopts input[data-mcity]").forEach(function(cb){
-    var c=cb.getAttribute("data-mcity"), on=state.cities.indexOf(c)>=0;
+    var t=cb.getAttribute("data-mcity"), city=cityTokenCity(t), rid=cityTokenRegion(t);
+    var on=rid===null ? state.cities.indexOf(t)>=0 : (state.cities.indexOf(city)>=0 || state.cities.indexOf(t)>=0);
     cb.checked=on; if(cb.parentElement) cb.parentElement.classList.toggle("on",on);
   });
   var tl=document.getElementById("typelabel");
   if(tl) tl.textContent=state.types.length===0?"All types":(state.types.length===1?(TYPE_BY_ID[state.types[0]]?TYPE_BY_ID[state.types[0]].label:state.types[0]):state.types.length+" selected");
   var ib=document.getElementById("indbtn"), cb2=document.getElementById("citybtn"), tb=document.getElementById("typebtn");
   if(ib) ib.title=(state.tracks.map(function(t){return TRACKS[t]?TRACKS[t].label+" track":t;}).concat(state.inds.map(function(k){return INDUSTRIES[k]?INDUSTRIES[k].label:k;}))).join(", ")||"All industries";
-  if(cb2) cb2.title=state.cities.length?state.cities.join(", "):"All locations";
+  if(cb2) cb2.title=state.cities.length?state.cities.map(cityTokenLabel).join(", "):"All locations";
   if(tb) tb.title=state.types.length?state.types.map(function(id){return TYPE_BY_ID[id]?TYPE_BY_ID[id].label:id;}).join(", "):"All types";
 }
 
@@ -1883,7 +1964,7 @@ function render(){
   if(state.cpd) parts.push("CPD accredited");
   if(state.elig.indexOf("student")>=0) parts.push("Students");
   if(state.elig.indexOf("member")>=0) parts.push("Members");
-  if(state.cities.length) parts.push(state.cities.join(" + "));
+  if(state.cities.length) parts.push(state.cities.map(cityTokenLabel).join(" + "));
   if(state.q) parts.push("“"+state.q+"”");
   document.getElementById("resultline").textContent=parts.join("  ·  ")+"  ·  "+
     (state.view==="cal"?"tap a day for its events":"tap a card for details");
@@ -1895,7 +1976,8 @@ function render(){
     b.setAttribute("aria-pressed",String(sel));
   });
   document.querySelectorAll(".cityrow").forEach(function(b){
-    b.classList.toggle("sel",state.cities.indexOf(b.getAttribute("data-city"))>=0);
+    var cityKey=b.getAttribute("data-city");
+    b.classList.toggle("sel",state.cities.some(function(t){return cityTokenCity(t)===cityKey;}));
   });
 
   if(state.view==="cal") renderCal(list); else renderList(list);
@@ -1989,7 +2071,7 @@ function renderFilterBar(){
   if(state.cpd) out.push(activeChipHtml("CPD accredited","cpd"));
   if(state.elig.indexOf("student")>=0) out.push(activeChipHtml("Students","students"));
   if(state.elig.indexOf("member")>=0) out.push(activeChipHtml("Members","members"));
-  state.cities.forEach(function(c){ out.push(activeChipHtml(c,"city:"+c)); });
+  state.cities.forEach(function(c){ out.push(activeChipHtml(cityTokenLabel(c),"city:"+c)); });
   if(state.q) out.push(activeChipHtml("Search: “"+state.q+"”","q"));
   if(anyFilter()) out.push('<button type="button" class="afclear" id="afclear">Clear all</button>');
   document.getElementById("activechips").innerHTML=out.length?out.join(""):'';
@@ -2535,7 +2617,9 @@ document.addEventListener("click",function(ev){
   var cityRow=ev.target.closest(".cityrow");
   if(cityRow){
     var cityVal=cityRow.getAttribute("data-city")||"";
-    toggleArr(state.cities,cityVal);
+    var hadWhole=state.cities.indexOf(cityVal)>=0;
+    state.cities=state.cities.filter(function(t){return cityTokenCity(t)!==cityVal;});
+    if(!hadWhole && cityVal) state.cities.push(cityVal);
     state.selDay=null;
     render();
     return;
@@ -2654,9 +2738,37 @@ document.getElementById("indopts").addEventListener("change",function(ev){
   }
   state.selDay=null; render();
 });
+function toggleCityLeaf(tok){
+  var city=cityTokenCity(tok);
+  if(!CITY_REGIONS[city]){ toggleArr(state.cities,tok); return; }
+  var def=CITY_REGIONS[city];
+  if(state.cities.indexOf(city)>=0){
+    /* whole city was on: unticking one region leaves the other regions on */
+    state.cities=state.cities.filter(function(t){return cityTokenCity(t)!==city;});
+    def.regions.forEach(function(r){
+      var lt=cityToken(city,r.id);
+      if(lt!==tok) state.cities.push(lt);
+    });
+    return;
+  }
+  var i=state.cities.indexOf(tok);
+  if(i>=0) state.cities.splice(i,1); else state.cities.push(tok);
+  var all=def.regions.every(function(r){return state.cities.indexOf(cityToken(city,r.id))>=0;});
+  if(all){
+    state.cities=state.cities.filter(function(t){return cityTokenCity(t)!==city;});
+    state.cities.push(city);
+  }
+}
 document.getElementById("cityopts").addEventListener("change",function(ev){
+  var grp=ev.target.closest("input[data-mcity-group]");
+  if(grp){
+    var city=grp.getAttribute("data-mcity-group");
+    state.cities=state.cities.filter(function(t){return cityTokenCity(t)!==city;});
+    if(grp.checked) state.cities.push(city);
+    state.selDay=null; render(); return;
+  }
   var cb=ev.target.closest("input[data-mcity]"); if(!cb) return;
-  toggleArr(state.cities,cb.getAttribute("data-mcity")); state.selDay=null; render();
+  toggleCityLeaf(cb.getAttribute("data-mcity")); state.selDay=null; render();
 });
 document.getElementById("typeopts").addEventListener("change",function(ev){
   var cb=ev.target.closest("input[data-mtype]"); if(!cb) return;
