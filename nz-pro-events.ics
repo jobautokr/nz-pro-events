@@ -3871,6 +3871,17 @@ URL:https://www.hrnz.org.nz/whats-on/event/s/hr-foundations---fundamental
  s-for-hr-mastery1304983321
 END:VEVENT
 BEGIN:VEVENT
+UID:imac-symposium-2027-2027-03-02@nzproevents.co.nz
+SUMMARY:IMAC Symposium 2027
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+LOCATION:Rydges Wellington Airport
+DESCRIPTION:Immunisation Advisory Centre (IMAC) · Health · Symposium\nV
+ isit website: https://immune.org.nz/news/imac-symposium-2027---save-the-d
+ ate
+URL:https://immune.org.nz/news/imac-symposium-2027---save-the-date
+END:VEVENT
+BEGIN:VEVENT
 UID:introduction-to-ai-in-procurement-aus-nz-2027-03-02@nzproevents.co.nz
 SUMMARY:Introduction to AI in Procurement - Aus & NZ
 DTSTART;VALUE=DATE:20270302
@@ -4799,6 +4810,17 @@ DESCRIPTION:University of Waikato Careers & Employability · Students ·
  Careers Fair\nAccess: Waikato students only (check with the organiser)\nV
  isit website: https://www.waikato.ac.nz/industry-partners/employers/
 URL:https://www.waikato.ac.nz/industry-partners/employers/
+END:VEVENT
+BEGIN:VEVENT
+UID:downstream-2027-2027-03-10@nzproevents.co.nz
+SUMMARY:Downstream 2027
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270312
+LOCATION:Tākina Wellington Convention & Exhibition Centre\, 50 Cable Str
+ eet\, Te Aro\, Wellington 6011
+DESCRIPTION:Freeman Media · Energy · Conference\nVisit website: https:/
+ /downstream.co.nz/
+URL:https://downstream.co.nz/
 END:VEVENT
 BEGIN:VEVENT
 UID:financial-skills-for-non-financial-managers-2027-03-10@nzproevents.co
@@ -6983,6 +7005,17 @@ DESCRIPTION:Engineering New Zealand · Engineering · Conference\nVisit w
 URL:https://pd.engineeringnz.org/w/ipenzc/upcoming//page-2
 END:VEVENT
 BEGIN:VEVENT
+UID:kiwibank-new-zealander-of-the-year-awards-gala-2027-2027-04-08@nzproe
+ vents.co.nz
+SUMMARY:Kiwibank New Zealander of the Year Awards Gala 2027
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+LOCATION:Viaduct Events Centre\, Auckland
+DESCRIPTION:Kiwibank New Zealander of the Year Awards · Community · Gal
+ a & Awards\nVisit website: https://nzawards.org.nz/gala/
+URL:https://nzawards.org.nz/gala/
+END:VEVENT
+BEGIN:VEVENT
 UID:marketing-smarter-with-ai-digital-tools-2027-04-08@nzproevents.co.nz
 SUMMARY:Marketing Smarter with AI & Digital Tools
 DTSTART;TZID=Pacific/Auckland:20270408T090000
@@ -7283,7 +7316,7 @@ UID:international-building-physics-conference-2027-ibpc-2027-2027-04-19@n
  zproevents.co.nz
 SUMMARY:International Building Physics Conference 2027 (IBPC 2027)
 DTSTART;VALUE=DATE:20270419
-DTEND;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270423
 LOCATION:Wellington
 DESCRIPTION:BRANZ · Construction · Conference\nVisit website: https://w
  ww.branz.co.nz/branz-services/about-us/events/international-building-phys
@@ -7579,6 +7612,19 @@ DESCRIPTION:NZ Dental Association (NZDA) · Health · Course\nVisit websi
 URL:https://www.nzda.org.nz/education/courses-events/core-advanced-236
 END:VEVENT
 BEGIN:VEVENT
+UID:national-travel-industry-awards-2027-ntia-2027-2027-05-01@nzproevents
+ .co.nz
+SUMMARY:National Travel Industry Awards 2027 (NTIA 2027)
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+LOCATION:New Zealand International Convention Centre\, Auckland
+DESCRIPTION:Travel Agents Association of New Zealand (TAANZ) · Hospitali
+ ty & Tourism · Awards\nVisit website: https://taanz.org.nz/national-trav
+ el-industry-awards/ntia27/nominations
+URL:https://taanz.org.nz/national-travel-industry-awards/ntia27/nominatio
+ ns
+END:VEVENT
+BEGIN:VEVENT
 UID:paediatric-virtual-symposium-2027-psig-virtual-symposium-new-to-paeds
  -2027-05-01@nzproevents.co.nz
 SUMMARY:Paediatric Virtual Symposium 2027 (PSIG Virtual Symposium 'New to
@@ -7672,6 +7718,16 @@ LOCATION:Online
 DESCRIPTION:HRNZ · HR & People · Course\nVisit website: https://www.hrn
  z.org.nz/
 URL:https://www.hrnz.org.nz/
+END:VEVENT
+BEGIN:VEVENT
+UID:natural-health-products-nz-summit-2027-2027-05-04@nzproevents.co.nz
+SUMMARY:Natural Health Products NZ Summit 2027
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270507
+LOCATION:Wellington
+DESCRIPTION:Natural Health Products New Zealand · Industry · Summit\nVi
+ sit website: https://naturalhealthproducts.nz/events/calendar-of-events/
+URL:https://naturalhealthproducts.nz/events/calendar-of-events/
 END:VEVENT
 BEGIN:VEVENT
 UID:presentation-essentials-6-session-training-programme-online-in-person
@@ -7796,7 +7852,7 @@ BEGIN:VEVENT
 UID:nz-tech-rally-2027-conference-2027-05-06@nzproevents.co.nz
 SUMMARY:NZ Tech Rally 2027 conference
 DTSTART;TZID=Pacific/Auckland:20270506T083000
-DTEND;TZID=Pacific/Auckland:20270506T190000
+DTEND;TZID=Pacific/Auckland:20270507T190000
 LOCATION:Tākina Wellington Convention and Exhibition Centre
 DESCRIPTION:NZ Tech Rally · Tech · Conference\nVisit website: https://e
  vents.humanitix.com/nz-tech-rally-2027
@@ -8138,7 +8194,7 @@ BEGIN:VEVENT
 UID:change-management-essentials-2027-05-14@nzproevents.co.nz
 SUMMARY:Change Management Essentials
 DTSTART;VALUE=DATE:20270514
-DTEND;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270522
 LOCATION:Online
 DESCRIPTION:HRNZ · HR & People · Course\nVisit website: https://www.hrn
  z.org.nz/whats-on/event/s/change-management-essentials3988935908
@@ -8156,6 +8212,19 @@ DESCRIPTION:NZ Dental Association (NZDA) · Health · Course\nVisit websi
  ne-grafting-course-4
 URL:https://www.nzda.org.nz/education/courses-events/the-total-implant-bo
  ne-grafting-course-4
+END:VEVENT
+BEGIN:VEVENT
+UID:new-zealand-dairy-industry-awards-national-final-awards-dinner-2027-2
+ 027-05-15@nzproevents.co.nz
+SUMMARY:New Zealand Dairy Industry Awards National Final Awards Dinner 20
+ 27
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+LOCATION:Christchurch
+DESCRIPTION:New Zealand Dairy Industry Awards (NZDIA) · Agriculture · A
+ wards Dinner\nVisit website: https://www.dairyindustryawards.co.nz/enteri
+ ng/
+URL:https://www.dairyindustryawards.co.nz/entering/
 END:VEVENT
 BEGIN:VEVENT
 UID:aminz-mediation-skills-intensive-wellington-2027-05-17@nzproevents.co
@@ -8183,7 +8252,7 @@ BEGIN:VEVENT
 UID:techweek27-2027-05-17@nzproevents.co.nz
 SUMMARY:Techweek27
 DTSTART;VALUE=DATE:20270517
-DTEND;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270524
 LOCATION:Online
 DESCRIPTION:Tech New Zealand (NZTech) · Tech · Festival\nVisit website:
   https://techweek.co.nz/
@@ -8276,7 +8345,7 @@ BEGIN:VEVENT
 UID:overhead-line-designers-forum-2027-05-19@nzproevents.co.nz
 SUMMARY:Overhead Line Designers Forum
 DTSTART;VALUE=DATE:20270519
-DTEND;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
 LOCATION:Rotorua
 DESCRIPTION:Electricity Industry Association (EIA) · Energy · Forum\nVi
  sit website: https://www.eia.nz/news-item/26267/2027-events-calendar-now-
@@ -8299,7 +8368,7 @@ BEGIN:VEVENT
 UID:stormwater-conference-expo-2027-2027-05-19@nzproevents.co.nz
 SUMMARY:Stormwater Conference & Expo 2027
 DTSTART;VALUE=DATE:20270519
-DTEND;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270522
 LOCATION:Tākina Wellington Convention and Exhibition Centre
 DESCRIPTION:Water NZ · Environment · Conference\nVisit website: https:/
  /www.stormwaterconference.org.nz/call-for-abstracts/
@@ -8330,7 +8399,8 @@ UID:ema-connect-hamilton-may-2027-2027-05-20@nzproevents.co.nz
 SUMMARY:EMA Connect Hamilton (May 2027)
 DTSTART;TZID=Pacific/Auckland:20270520T093000
 DTEND;TZID=Pacific/Auckland:20270520T113000
-LOCATION:Hamilton
+LOCATION:Ruakura Conference Centre\, SkyPoint Building\, 3 Melody Lane\, 
+ Hamilton East\, Hamilton 3216
 DESCRIPTION:EMA (Employers and Manufacturers Association) · Industry · 
  Networking & Workshop\nVisit website: https://learn.ema.co.nz/w/events/68
  3-ema-connect-hamilton-may-2027
@@ -8499,6 +8569,16 @@ DESCRIPTION:SPANZ (Secondary Principals' Association of New Zealand) · L
 URL:https://www.spanz.school.nz/principal-conference
 END:VEVENT
 BEGIN:VEVENT
+UID:doc-edge-industry-2027-2027-05-24@nzproevents.co.nz
+SUMMARY:Doc Edge Industry 2027
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270527
+LOCATION:Auckland
+DESCRIPTION:Doc Edge · Media · Conference\nVisit website: https://doced
+ ge.nz/whats-on/industry/
+URL:https://docedge.nz/whats-on/industry/
+END:VEVENT
+BEGIN:VEVENT
 UID:essential-leadership-skills-dunedin-2027-05-24@nzproevents.co.nz
 SUMMARY:Essential Leadership Skills - Dunedin
 DTSTART;VALUE=DATE:20270524
@@ -8646,6 +8726,18 @@ URL:https://www.hrnz.org.nz/whats-on/event/s/investigations-in-the-workpl
  ace2408680215
 END:VEVENT
 BEGIN:VEVENT
+UID:new-zealand-cemeteries-and-crematoria-conference-2027-2027-05-26@nzpr
+ oevents.co.nz
+SUMMARY:New Zealand Cemeteries and Crematoria Conference 2027
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270529
+LOCATION:Christchurch
+DESCRIPTION:New Zealand Cemeteries and Crematoria Collective (NZCCC) Ngā
+  Rau Hotu · Community · Conference\nVisit website: https://nzcemeteries
+ crematoria.co.nz/events-opportunities/
+URL:https://nzcemeteriescrematoria.co.nz/events-opportunities/
+END:VEVENT
+BEGIN:VEVENT
 UID:southmach-2027-2027-05-26@nzproevents.co.nz
 SUMMARY:SouthMACH 2027
 DTSTART;TZID=Pacific/Auckland:20270526T090000
@@ -8664,6 +8756,16 @@ LOCATION:Auckland
 DESCRIPTION:Aotearoa Music Awards · Media · Awards\nVisit website: http
  s://aotearoamusicawards.co.nz/
 URL:https://aotearoamusicawards.co.nz/
+END:VEVENT
+BEGIN:VEVENT
+UID:doc-edge-festival-2027-2027-05-27@nzproevents.co.nz
+SUMMARY:Doc Edge Festival 2027
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270614
+LOCATION:Auckland
+DESCRIPTION:Doc Edge · Media · Festival\nVisit website: https://docedge
+ .nz/whats-on/industry/
+URL:https://docedge.nz/whats-on/industry/
 END:VEVENT
 BEGIN:VEVENT
 UID:embedded-retaining-walls-online-2027-05-27@nzproevents.co.nz
@@ -8795,6 +8897,18 @@ URL:https://www.nzda.org.nz/education/courses-events/interpretation-of-cb
  ct-what-a-dental-practitioner-should-know-zoom
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-boinz-bca-leaders-forum-symposium-2027-05-31@nzproevents.co.nz
+SUMMARY:2027 BOINZ BCA Leaders Forum & Symposium
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270603
+LOCATION:Cordis Auckland
+DESCRIPTION:Building Officials Institute of New Zealand (BOINZ) · Constr
+ uction · Conference\nVisit website: https://www.boinz.org.nz/2027-confer
+ ence/2027-bca-leaders-forum-symposium/
+URL:https://www.boinz.org.nz/2027-conference/2027-bca-leaders-forum-sympo
+ sium/
+END:VEVENT
+BEGIN:VEVENT
 UID:girls-in-infrastructure-2027-waikato-2027-06-01@nzproevents.co.nz
 SUMMARY:Girls in Infrastructure 2027 - Waikato
 DTSTART;VALUE=DATE:20270601
@@ -8820,7 +8934,7 @@ UID:new-zealand-project-management-conference-awards-2027-2027-06-01@nzpr
  oevents.co.nz
 SUMMARY:New Zealand Project Management Conference & Awards 2027
 DTSTART;VALUE=DATE:20270601
-DTEND;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270603
 LOCATION:Christchurch Town Hall
 DESCRIPTION:PMINZ (Project Management Institute NZ) / Brightstar · Proje
  cts & BA · Conference\nVisit website: https://brightstar.co.nz/technolog
@@ -9126,7 +9240,7 @@ BEGIN:VEVENT
 UID:2027-nzva-and-nzvna-conference-2027-06-15@nzproevents.co.nz
 SUMMARY:2027 NZVA and NZVNA Conference
 DTSTART;VALUE=DATE:20270615
-DTEND;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270618
 LOCATION:Te Pae Christchurch Convention Centre
 DESCRIPTION:NZ Veterinary Association (NZVA) · Health · Conference\nVis
  it website: https://nzva.org.nz/edhub/conferences
@@ -9224,12 +9338,12 @@ UID:new-zealand-audiological-society-2027-conference-2027-06-16@nzproeven
  ts.co.nz
 SUMMARY:New Zealand Audiological Society 2027 Conference
 DTSTART;VALUE=DATE:20270616
-DTEND;VALUE=DATE:20270617
+DTEND;VALUE=DATE:20270619
 LOCATION:New Zealand International Convention Centre (NZICC)\, 101 Hobson
   Street\, Auckland
 DESCRIPTION:NZ Audiological Society (NZAS) · Health · Conference\nVisit
-  website: https://www.audiologyconference.org/programme1
-URL:https://www.audiologyconference.org/programme1
+  website: https://www.audiologyconference.org/
+URL:https://www.audiologyconference.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:nzaims-conference-2027-empower-inspire-lead-2027-06-16@nzproevents.co
@@ -9428,10 +9542,20 @@ URL:https://www.thelawassociation.nz/event/property-transactions-litigati
  on-ai-lens/
 END:VEVENT
 BEGIN:VEVENT
+UID:summerfruit-nz-conference-2027-2027-06-22@nzproevents.co.nz
+SUMMARY:Summerfruit NZ Conference 2027
+DTSTART;VALUE=DATE:20270622
+DTEND;VALUE=DATE:20270624
+LOCATION:Christchurch Town Hall
+DESCRIPTION:Summerfruit NZ · Agriculture · Conference\nVisit website: h
+ ttps://www.summerfruitnz.co.nz/publications/news/a-healthy-industry
+URL:https://www.summerfruitnz.co.nz/publications/news/a-healthy-industry
+END:VEVENT
+BEGIN:VEVENT
 UID:asset-management-and-data-forum-2027-06-23@nzproevents.co.nz
 SUMMARY:Asset Management and Data Forum
 DTSTART;VALUE=DATE:20270623
-DTEND;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270625
 LOCATION:Christchurch
 DESCRIPTION:Electricity Industry Association (EIA) · Energy · Forum\nVi
  sit website: https://www.eia.nz/news-item/26267/2027-events-calendar-now-
@@ -9527,7 +9651,7 @@ BEGIN:VEVENT
 UID:nzva-equine-conference-2027-06-28@nzproevents.co.nz
 SUMMARY:NZVA Equine Conference
 DTSTART;VALUE=DATE:20270628
-DTEND;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270702
 LOCATION:Fiji
 DESCRIPTION:NZ Veterinary Association (NZVA) · Health · Conference\nVis
  it website: https://nzva.org.nz/edhub/cpd-calendar
@@ -9675,7 +9799,7 @@ BEGIN:VEVENT
 UID:civil-contractors-conference-2027-2027-07-21@nzproevents.co.nz
 SUMMARY:Civil Contractors Conference 2027
 DTSTART;VALUE=DATE:20270721
-DTEND;VALUE=DATE:20270722
+DTEND;VALUE=DATE:20270724
 LOCATION:Te Pae Christchurch Convention Centre
 DESCRIPTION:Civil Contractors NZ · Construction · Conference\nVisit web
  site: https://civilcontractors.co.nz/conference/10924/
@@ -9713,11 +9837,24 @@ DESCRIPTION:XPO Exhibitions · Safety · Expo\nVisit website: https://saf
 URL:https://safetyshow.co.nz/
 END:VEVENT
 BEGIN:VEVENT
+UID:whiria-nga-kaha-workplace-inclusion-aotearoa-2027-2027-07-21@nzproeve
+ nts.co.nz
+SUMMARY:Whiria Ngā Kaha Workplace Inclusion Aotearoa 2027
+DTSTART;VALUE=DATE:20270721
+DTEND;VALUE=DATE:20270723
+LOCATION:Auckland
+DESCRIPTION:Te Uru Tāngata Centre for Workplace Inclusion · HR & People
+  · Conference\nVisit website: https://workplaceinclusion.org.nz/whiria-n
+ g%C4%81-kaha-workplace-inclusion-aotearoa-conference-2027
+URL:https://workplaceinclusion.org.nz/whiria-ng%C4%81-kaha-workplace-incl
+ usion-aotearoa-conference-2027
+END:VEVENT
+BEGIN:VEVENT
 UID:nz-college-of-midwives-2027-conference-nzcom-2027-conference-2027-07-
  22@nzproevents.co.nz
 SUMMARY:NZ College of Midwives 2027 Conference (NZCOM 2027 Conference)
 DTSTART;VALUE=DATE:20270722
-DTEND;VALUE=DATE:20270723
+DTEND;VALUE=DATE:20270724
 LOCATION:Wellington
 DESCRIPTION:NZ College of Midwives · Health · Conference\nVisit website
  : https://www.midwife-conference.org.nz/partnership-and-exhibition
@@ -9983,14 +10120,14 @@ DTSTART;VALUE=DATE:20270730
 DTEND;VALUE=DATE:20270816
 LOCATION:Auckland
 DESCRIPTION:New Zealand Film Festival Trust · Media · Festival\nVisit w
- ebsite: https://www.nziff.co.nz/
-URL:https://www.nziff.co.nz/
+ ebsite: https://www.nziff.co.nz/2027/nziff-2027/
+URL:https://www.nziff.co.nz/2027/nziff-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:aotearoa-ai-hackathon-festival-2027-2027-08-02@nzproevents.co.nz
 SUMMARY:Aotearoa AI Hackathon Festival 2027
 DTSTART;VALUE=DATE:20270802
-DTEND;VALUE=DATE:20270803
+DTEND;VALUE=DATE:20270809
 LOCATION:Nationwide
 DESCRIPTION:AI Forum NZ / Tech New Zealand · Tech · Hackathon\nVisit we
  bsite: https://aiforum.org.nz/event/aotearoa-ai-hackathon-festival-2027/
@@ -10043,7 +10180,7 @@ BEGIN:VEVENT
 UID:health-and-safety-workshop-2027-08-04@nzproevents.co.nz
 SUMMARY:Health and Safety Workshop
 DTSTART;VALUE=DATE:20270804
-DTEND;VALUE=DATE:20270805
+DTEND;VALUE=DATE:20270806
 LOCATION:Wellington
 DESCRIPTION:Electricity Industry Association (EIA) · Energy · Workshop\
  nVisit website: https://www.eia.nz/news-item/26267/2027-events-calendar-n
@@ -10119,7 +10256,7 @@ UID:new-zealand-cio-innovation-summit-awards-2027-2027-08-10@nzproevents.
  co.nz
 SUMMARY:New Zealand CIO Innovation Summit & Awards 2027
 DTSTART;VALUE=DATE:20270810
-DTEND;VALUE=DATE:20270811
+DTEND;VALUE=DATE:20270812
 LOCATION:NZICC
 DESCRIPTION:Brightstar · Tech · Conference\nVisit website: https://brig
  htstar.co.nz/technology-event-sponsorship-opportunities/
@@ -10157,6 +10294,18 @@ DESCRIPTION:CA ANZ · Accounting · Webinar\nVisit website: https://event
  s.charteredaccountantsanz.com/event/3066890d-d98d-4b8d-af5c-fef9d9a66eef/
 URL:https://events.charteredaccountantsanz.com/event/3066890d-d98d-4b8d-a
  f5c-fef9d9a66eef/
+END:VEVENT
+BEGIN:VEVENT
+UID:nzao-biennial-conference-2027-6-degrees-of-separation-2027-08-12@nzpr
+ oevents.co.nz
+SUMMARY:NZAO Biennial Conference 2027 – 6 Degrees of Separation
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270815
+LOCATION:Bill Richardson Transport World\, 491 Tay Street\, Hawthorndale\
+ , Invercargill
+DESCRIPTION:New Zealand Association of Orthodontists (NZAO) · Health · 
+ Conference\nVisit website: https://www.nzaoconference.nz/
+URL:https://www.nzaoconference.nz/
 END:VEVENT
 BEGIN:VEVENT
 UID:nzca-conference-2027-2027-08-12@nzproevents.co.nz
@@ -10222,6 +10371,18 @@ DESCRIPTION:HRNZ · HR & People · Course\nVisit website: https://www.hrn
 URL:https://www.hrnz.org.nz/
 END:VEVENT
 BEGIN:VEVENT
+UID:potatoes-conference-2027-2027-08-17@nzproevents.co.nz
+SUMMARY:Potatoes Conference 2027
+DTSTART;VALUE=DATE:20270817
+DTEND;VALUE=DATE:20270819
+LOCATION:One New Zealand Stadium\, 218 Madras Street\, Christchurch
+DESCRIPTION:Potatoes New Zealand · Agriculture · Conference\nVisit webs
+ ite: https://potatoesnz.co.nz/events/save-the-date-potatoes-conference-20
+ 27/
+URL:https://potatoesnz.co.nz/events/save-the-date-potatoes-conference-202
+ 7/
+END:VEVENT
+BEGIN:VEVENT
 UID:anoh2027-conference-2027-08-18@nzproevents.co.nz
 SUMMARY:ANOH2027 Conference
 DTSTART;VALUE=DATE:20270818
@@ -10235,7 +10396,7 @@ BEGIN:VEVENT
 UID:esi-trainers-forum-2027-08-18@nzproevents.co.nz
 SUMMARY:ESI Trainers Forum
 DTSTART;VALUE=DATE:20270818
-DTEND;VALUE=DATE:20270819
+DTEND;VALUE=DATE:20270820
 LOCATION:Wellington
 DESCRIPTION:Electricity Industry Association (EIA) · Energy · Forum\nVi
  sit website: https://www.eia.nz/news-item/26267/2027-events-calendar-now-
@@ -10297,7 +10458,7 @@ BEGIN:VEVENT
 UID:aqua-2027-08-19@nzproevents.co.nz
 SUMMARY:AQUA
 DTSTART;VALUE=DATE:20270819
-DTEND;VALUE=DATE:20270820
+DTEND;VALUE=DATE:20270822
 LOCATION:QT Hotel\, Queenstown
 DESCRIPTION:NZ Society of Anaesthetists (NZSA) · Health · Society Meeti
  ng\nVisit website: https://anaesthesia.nz/events/aqua/
@@ -10317,7 +10478,7 @@ BEGIN:VEVENT
 UID:nzda-conference-2027-2027-08-19@nzproevents.co.nz
 SUMMARY:NZDA Conference 2027
 DTSTART;VALUE=DATE:20270819
-DTEND;VALUE=DATE:20270820
+DTEND;VALUE=DATE:20270822
 LOCATION:Te Pae Christchurch Convention Centre
 DESCRIPTION:NZ Dental Association (NZDA) · Health · Conference\nVisit w
  ebsite: https://www.nzdaconference.org.nz/
@@ -10378,6 +10539,17 @@ DESCRIPTION:NZ Tech Expo · Tech · Expo\nVisit website: https://nztechex
 URL:https://nztechexpo.co.nz/about-us
 END:VEVENT
 BEGIN:VEVENT
+UID:nzsmirt-nz-ismrt-conference-2027-2027-08-27@nzproevents.co.nz
+SUMMARY:NZSMIRT & NZ ISMRT Conference 2027
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270830
+LOCATION:Tākina Wellington Convention Centre
+DESCRIPTION:New Zealand Society of Medical Imaging and Radiation Therapy 
+ (NZSMIRT) · Health · Conference\nVisit website: https://nzsmirt.co.nz/2
+ 025-nzsmirt-symposium/
+URL:https://nzsmirt.co.nz/2025-nzsmirt-symposium/
+END:VEVENT
+BEGIN:VEVENT
 UID:developu-introduction-to-property-2027-08-30@nzproevents.co.nz
 SUMMARY:DevelopU Introduction to Property
 DTSTART;TZID=Pacific/Auckland:20270830T090000
@@ -10399,10 +10571,21 @@ URL:https://www.hrnz.org.nz/whats-on/event/s/managing-mental-illness-at-w
  ork2768329388
 END:VEVENT
 BEGIN:VEVENT
+UID:aotearoa-nz-immunisation-conference-2027-2027-09-01@nzproevents.co.nz
+SUMMARY:Aotearoa NZ Immunisation Conference 2027
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270904
+LOCATION:Auckland
+DESCRIPTION:Immunisation Advisory Centre (IMAC) · Health · Conference\n
+ Visit website: https://immune.org.nz/news/imac-symposium-2027---save-the-
+ date
+URL:https://immune.org.nz/news/imac-symposium-2027---save-the-date
+END:VEVENT
+BEGIN:VEVENT
 UID:constructive-2027-2027-09-02@nzproevents.co.nz
 SUMMARY:Constructive 2027
 DTSTART;VALUE=DATE:20270902
-DTEND;VALUE=DATE:20270903
+DTEND;VALUE=DATE:20270904
 LOCATION:Auckland
 DESCRIPTION:Registered Master Builders · Construction · Conference\nVis
  it website: https://www.constructive.org.nz/
@@ -10470,7 +10653,7 @@ BEGIN:VEVENT
 UID:change-management-essentials-2027-09-07@nzproevents.co.nz
 SUMMARY:Change Management Essentials
 DTSTART;VALUE=DATE:20270907
-DTEND;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270915
 LOCATION:Online
 DESCRIPTION:HRNZ · HR & People · Course\nVisit website: https://www.hrn
  z.org.nz/whats-on/event/s/change-management-essentials2731759776
@@ -10527,12 +10710,22 @@ UID:new-zealand-principals-federation-conference-2027-2027-09-08@nzproeve
  nts.co.nz
 SUMMARY:New Zealand Principals' Federation Conference 2027
 DTSTART;VALUE=DATE:20270908
-DTEND;VALUE=DATE:20270909
+DTEND;VALUE=DATE:20270911
 LOCATION:Te Pae Christchurch Convention Centre
 DESCRIPTION:New Zealand Principals' Federation (NZPF) · Leadership · Co
  nference\nAccess: Restricted audience (check with the organiser)\nVisit w
  ebsite: https://www.nzpfconference.com/
 URL:https://www.nzpfconference.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:nzatd-awards-2027-2027-09-08@nzproevents.co.nz
+SUMMARY:NZATD Awards 2027
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270909
+LOCATION:Waipuna Hotel & Conference Centre\, Auckland
+DESCRIPTION:NZ Association for Training and Development (NZATD) · HR & P
+ eople · Awards\nVisit website: https://www.nzatd.org.nz/Awards
+URL:https://www.nzatd.org.nz/Awards
 END:VEVENT
 BEGIN:VEVENT
 UID:trauma-nursing-core-course-tncc-tauranga-hospital-2027-09-08@nzproeve
@@ -10593,8 +10786,8 @@ BEGIN:VEVENT
 UID:nzmmp-conference-2027-09-10@nzproevents.co.nz
 SUMMARY:NZMMP Conference
 DTSTART;VALUE=DATE:20270910
-DTEND;VALUE=DATE:20270911
-LOCATION:Wellington
+DTEND;VALUE=DATE:20270912
+LOCATION:Naumi Hotel\, 10 Dunlop Terrace\, Te Aro\, Wellington
 DESCRIPTION:Physiotherapy NZ (PNZ) · Health · Conference\nVisit website
  : https://pnz.org.nz/Category?Action=View&Category_id=1213
 URL:https://pnz.org.nz/Category?Action=View&Category_id=1213
@@ -10678,7 +10871,7 @@ UID:water-new-zealand-conference-and-expo-2027-2027-09-15@nzproevents.co.
  nz
 SUMMARY:Water New Zealand Conference and Expo 2027
 DTSTART;VALUE=DATE:20270915
-DTEND;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20270918
 LOCATION:New Zealand International Convention Centre (NZICC)
 DESCRIPTION:Water NZ · Environment · Conference\nVisit website: https:/
  /www.waternzconference.org.nz/
@@ -10733,7 +10926,7 @@ BEGIN:VEVENT
 UID:aotearoa-ai-summit-2027-2027-09-20@nzproevents.co.nz
 SUMMARY:Aotearoa AI Summit 2027
 DTSTART;VALUE=DATE:20270920
-DTEND;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270922
 LOCATION:Tākina Wellington Convention and Exhibition Centre\, 50 Cable S
  treet
 DESCRIPTION:AI Forum NZ / Tech New Zealand · Tech · Conference\nVisit w
@@ -10777,7 +10970,7 @@ BEGIN:VEVENT
 UID:the-property-conference-2027-2027-09-22@nzproevents.co.nz
 SUMMARY:The Property Conference 2027
 DTSTART;VALUE=DATE:20270922
-DTEND;VALUE=DATE:20270923
+DTEND;VALUE=DATE:20270925
 LOCATION:Rotorua
 DESCRIPTION:Property Council NZ · Property · Conference\nVisit website:
   https://www.propertynz.co.nz/the-property-conference
@@ -10866,7 +11059,7 @@ UID:48th-enrolled-nurse-section-conference-2027-2027-10-11@nzproevents.co
  .nz
 SUMMARY:48th Enrolled Nurse Section Conference 2027
 DTSTART;VALUE=DATE:20271011
-DTEND;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271013
 LOCATION:Chateau on the Park\, Christchurch
 DESCRIPTION:NZ Nurses Organisation (NZNO) · Health · Conference\nVisit 
  website: https://nzno.org.nz/groups/colleges_sections/sections/enrolled_n
@@ -10883,6 +11076,17 @@ LOCATION:Online
 DESCRIPTION:HRNZ · HR & People · Course\nVisit website: https://www.hrn
  z.org.nz/
 URL:https://www.hrnz.org.nz/
+END:VEVENT
+BEGIN:VEVENT
+UID:natural-health-products-nz-innovation-expo-2027-2027-10-12@nzproevent
+ s.co.nz
+SUMMARY:Natural Health Products NZ Innovation Expo 2027
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271013
+LOCATION:New Zealand International Convention Centre\, Auckland
+DESCRIPTION:Natural Health Products New Zealand · Industry · Expo\nVisi
+ t website: https://naturalhealthproducts.nz/events/calendar-of-events/
+URL:https://naturalhealthproducts.nz/events/calendar-of-events/
 END:VEVENT
 BEGIN:VEVENT
 UID:residential-energy-modelling-course-october-2027-2027-10-12@nzproeven
@@ -10918,6 +11122,17 @@ LOCATION:Auckland
 DESCRIPTION:NZ Property Investors Federation · Property · Regional Meet
  ing\nVisit website: https://www.nzpif.org.nz/events/view/66135
 URL:https://www.nzpif.org.nz/events/view/66135
+END:VEVENT
+BEGIN:VEVENT
+UID:lianza-2027-conference-2027-10-13@nzproevents.co.nz
+SUMMARY:LIANZA 2027 Conference
+DTSTART;VALUE=DATE:20271013
+DTEND;VALUE=DATE:20271015
+LOCATION:Aotea Centre\, Auckland
+DESCRIPTION:Library and Information Association of New Zealand Aotearoa (
+ LIANZA) · Industry · Conference\nVisit website: https://lianza.org.nz/e
+ vents/conference-2027/
+URL:https://lianza.org.nz/events/conference-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:managing-mental-health-at-work-online-2027-10-13@nzproevents.co.nz
@@ -10977,7 +11192,7 @@ UID:2027-nzpif-conference-hosted-by-southland-pia-2027-10-15@nzproevents.
  co.nz
 SUMMARY:2027 NZPIF Conference (hosted by Southland PIA)
 DTSTART;TZID=Pacific/Auckland:20271015T100000
-DTEND;TZID=Pacific/Auckland:20271015T110000
+DTEND;TZID=Pacific/Auckland:20271017T100000
 LOCATION:Ascot Park Hotel
 DESCRIPTION:NZ Property Investors Federation · Property · Conference\nV
  isit website: https://nzpif.co.nz/blog/event/15-17-october-2027-nzpif-con
@@ -11000,7 +11215,7 @@ BEGIN:VEVENT
 UID:ohpg-symposium-2027-10-15@nzproevents.co.nz
 SUMMARY:OHPG Symposium
 DTSTART;VALUE=DATE:20271015
-DTEND;VALUE=DATE:20271016
+DTEND;VALUE=DATE:20271017
 LOCATION:Auckland
 DESCRIPTION:Physiotherapy NZ (PNZ) · Health · Symposium\nVisit website:
   https://pnz.org.nz/Category?Action=View&Category_id=1213
@@ -11045,7 +11260,7 @@ BEGIN:VEVENT
 UID:eia-conference-2027-2027-10-19@nzproevents.co.nz
 SUMMARY:EIA Conference 2027
 DTSTART;VALUE=DATE:20271019
-DTEND;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271022
 LOCATION:Auckland
 DESCRIPTION:Electricity Industry Association (EIA) · Energy · Conferenc
  e\nVisit website: https://www.eia.nz/news-item/26267/2027-events-calendar
@@ -11056,7 +11271,7 @@ BEGIN:VEVENT
 UID:woodworks-2027-conference-2027-10-19@nzproevents.co.nz
 SUMMARY:WoodWorks 2027 Conference
 DTSTART;VALUE=DATE:20271019
-DTEND;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271021
 LOCATION:Christchurch Town Hall
 DESCRIPTION:Timber Design · Construction · Conference\nVisit website: h
  ttps://innovatek.co.nz/event/woodworks-2027-conference/
@@ -11091,7 +11306,7 @@ BEGIN:VEVENT
 UID:fm-summit-aotearoa-2027-2027-10-27@nzproevents.co.nz
 SUMMARY:FM Summit Aotearoa 2027
 DTSTART;VALUE=DATE:20271027
-DTEND;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271030
 LOCATION:Queenstown
 DESCRIPTION:Facilities Management Association NZ · Infrastructure · Sum
  mit\nVisit website: https://www.fmanz.org/learning-and-events/
@@ -11199,7 +11414,7 @@ UID:mana-tangata-leading-change-in-aotearoa-nz-2027-11-04@nzproevents.co.
  nz
 SUMMARY:Mana Tāngata: Leading Change in Aotearoa NZ
 DTSTART;TZID=Pacific/Auckland:20271104T090000
-DTEND;TZID=Pacific/Auckland:20271104T170000
+DTEND;TZID=Pacific/Auckland:20271105T170000
 LOCATION:Mövenpick Auckland\, 8 Customs Street East\, Auckland 1010
 DESCRIPTION:HRNZ · HR & People · Conference\nVisit website: https://www
  .hrnz.org.nz/whats-on/event/s/mana-tngata-leading-change-in-aotearoa-nz25
@@ -11338,7 +11553,7 @@ BEGIN:VEVENT
 UID:southern-physiotherapy-symposium-2027-11-19@nzproevents.co.nz
 SUMMARY:Southern Physiotherapy Symposium
 DTSTART;VALUE=DATE:20271119
-DTEND;VALUE=DATE:20271120
+DTEND;VALUE=DATE:20271121
 LOCATION:Dunedin
 DESCRIPTION:Physiotherapy NZ (PNZ) · Health · Symposium\nVisit website:
   https://pnz.org.nz/Category?Action=View&Category_id=1213

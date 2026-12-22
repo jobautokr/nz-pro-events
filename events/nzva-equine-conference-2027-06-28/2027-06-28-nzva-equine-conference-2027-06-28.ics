@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:nzva-equine-conference-2027-06-28@nzproevents.co.nz
 SUMMARY:NZVA Equine Conference
 DTSTART;VALUE=DATE:20270628
-DTEND;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270702
 LOCATION:Fiji
 DESCRIPTION:Visit website: https://nzva.org.nz/edhub/cpd-calendar
 END:VEVENT

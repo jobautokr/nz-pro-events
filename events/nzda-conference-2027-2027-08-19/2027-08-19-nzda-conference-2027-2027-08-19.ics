@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:nzda-conference-2027-2027-08-19@nzproevents.co.nz
 SUMMARY:NZDA Conference 2027
 DTSTART;VALUE=DATE:20270819
-DTEND;VALUE=DATE:20270820
+DTEND;VALUE=DATE:20270822
 LOCATION:Te Pae Christchurch Convention Centre
 DESCRIPTION:Visit website: https://www.nzdaconference.org.nz/
 END:VEVENT

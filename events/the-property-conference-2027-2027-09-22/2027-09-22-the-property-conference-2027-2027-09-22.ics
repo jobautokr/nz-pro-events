@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:the-property-conference-2027-2027-09-22@nzproevents.co.nz
 SUMMARY:The Property Conference 2027
 DTSTART;VALUE=DATE:20270922
-DTEND;VALUE=DATE:20270923
+DTEND;VALUE=DATE:20270925
 LOCATION:Rotorua
 DESCRIPTION:Visit website: https://www.propertynz.co.nz/the-property-conference
 END:VEVENT

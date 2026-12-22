@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:aotearoa-ai-hackathon-festival-2027-2027-08-02@nzproevents.co.nz
 SUMMARY:Aotearoa AI Hackathon Festival 2027
 DTSTART;VALUE=DATE:20270802
-DTEND;VALUE=DATE:20270803
+DTEND;VALUE=DATE:20270809
 LOCATION:Nationwide
 DESCRIPTION:Visit website: https://aiforum.org.nz/event/aotearoa-ai-hackathon-festival-2027/
 END:VEVENT

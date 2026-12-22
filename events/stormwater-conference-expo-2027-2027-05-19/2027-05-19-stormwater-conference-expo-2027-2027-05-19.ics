@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:stormwater-conference-expo-2027-2027-05-19@nzproevents.co.nz
 SUMMARY:Stormwater Conference & Expo 2027
 DTSTART;VALUE=DATE:20270519
-DTEND;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270522
 LOCATION:Tākina Wellington Convention and Exhibition Centre
 DESCRIPTION:Visit website: https://www.stormwaterconference.org.nz/call-for-abstracts/
 END:VEVENT

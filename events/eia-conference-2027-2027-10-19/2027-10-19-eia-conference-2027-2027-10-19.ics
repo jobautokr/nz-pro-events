@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:eia-conference-2027-2027-10-19@nzproevents.co.nz
 SUMMARY:EIA Conference 2027
 DTSTART;VALUE=DATE:20271019
-DTEND;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271022
 LOCATION:Auckland
 DESCRIPTION:Visit website: https://www.eia.nz/news-item/26267/2027-events-calendar-now-available
 END:VEVENT

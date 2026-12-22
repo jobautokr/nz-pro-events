@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:ohpg-symposium-2027-10-15@nzproevents.co.nz
 SUMMARY:OHPG Symposium
 DTSTART;VALUE=DATE:20271015
-DTEND;VALUE=DATE:20271016
+DTEND;VALUE=DATE:20271017
 LOCATION:Auckland
 DESCRIPTION:Visit website: https://pnz.org.nz/Category?Action=View&Category_id=1213
 END:VEVENT

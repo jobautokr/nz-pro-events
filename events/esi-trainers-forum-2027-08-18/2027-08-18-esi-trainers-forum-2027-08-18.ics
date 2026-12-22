@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:esi-trainers-forum-2027-08-18@nzproevents.co.nz
 SUMMARY:ESI Trainers Forum
 DTSTART;VALUE=DATE:20270818
-DTEND;VALUE=DATE:20270819
+DTEND;VALUE=DATE:20270820
 LOCATION:Wellington
 DESCRIPTION:Visit website: https://www.eia.nz/news-item/26267/2027-events-calendar-now-available
 END:VEVENT

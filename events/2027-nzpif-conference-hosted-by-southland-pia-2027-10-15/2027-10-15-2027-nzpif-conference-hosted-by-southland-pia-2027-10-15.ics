@@ -22,8 +22,8 @@ BEGIN:VEVENT
 UID:2027-nzpif-conference-hosted-by-southland-pia-2027-10-15@nzproevents.co.nz
 SUMMARY:2027 NZPIF Conference (hosted by Southland PIA)
 DTSTART;TZID=Pacific/Auckland:20271015T100000
-DTEND;TZID=Pacific/Auckland:20271015T110000
+DTEND;TZID=Pacific/Auckland:20271017T100000
 LOCATION:Ascot Park Hotel
-DESCRIPTION:Visit website: https://nzpif.co.nz/blog/event/15-17-october-2027-nzpif-conference-hosted-by-southland-pia/ end time not listed
+DESCRIPTION:Visit website: https://nzpif.co.nz/blog/event/15-17-october-2027-nzpif-conference-hosted-by-southland-pia/
 END:VEVENT
 END:VCALENDAR

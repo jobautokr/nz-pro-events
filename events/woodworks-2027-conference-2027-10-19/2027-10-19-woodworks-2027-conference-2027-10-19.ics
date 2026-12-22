@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:woodworks-2027-conference-2027-10-19@nzproevents.co.nz
 SUMMARY:WoodWorks 2027 Conference
 DTSTART;VALUE=DATE:20271019
-DTEND;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271021
 LOCATION:Christchurch Town Hall
 DESCRIPTION:Visit website: https://innovatek.co.nz/event/woodworks-2027-conference/
 END:VEVENT

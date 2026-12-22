@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:nz-tech-rally-2027-conference-2027-05-06@nzproevents.co.nz
 SUMMARY:NZ Tech Rally 2027 conference
 DTSTART;TZID=Pacific/Auckland:20270506T083000
-DTEND;TZID=Pacific/Auckland:20270506T190000
+DTEND;TZID=Pacific/Auckland:20270507T190000
 LOCATION:Tākina Wellington Convention and Exhibition Centre
 DESCRIPTION:Visit website: https://events.humanitix.com/nz-tech-rally-2027
 END:VEVENT

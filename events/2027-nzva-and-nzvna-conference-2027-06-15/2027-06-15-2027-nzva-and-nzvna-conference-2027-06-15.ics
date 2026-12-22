@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:2027-nzva-and-nzvna-conference-2027-06-15@nzproevents.co.nz
 SUMMARY:2027 NZVA and NZVNA Conference
 DTSTART;VALUE=DATE:20270615
-DTEND;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270618
 LOCATION:Te Pae Christchurch Convention Centre
 DESCRIPTION:Visit website: https://nzva.org.nz/edhub/conferences
 END:VEVENT

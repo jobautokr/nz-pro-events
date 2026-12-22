@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:health-and-safety-workshop-2027-08-04@nzproevents.co.nz
 SUMMARY:Health and Safety Workshop
 DTSTART;VALUE=DATE:20270804
-DTEND;VALUE=DATE:20270805
+DTEND;VALUE=DATE:20270806
 LOCATION:Wellington
 DESCRIPTION:Visit website: https://www.eia.nz/news-item/26267/2027-events-calendar-now-available
 END:VEVENT
