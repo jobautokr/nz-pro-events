@@ -3053,6 +3053,17 @@ DESCRIPTION:Legalwise NZ · Law · Seminar\nCPD: 1.5 CPD hours (stated by
 URL:https://legalwiseseminars.co.nz/seminar-details?event=60744851860
 END:VEVENT
 BEGIN:VEVENT
+UID:quality-safety-productivity-in-healthcare-2027-2027-02-24@nzproevents
+ .co.nz
+SUMMARY:Quality\, Safety & Productivity in Healthcare 2027
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270226
+LOCATION:Aotea Centre\, 50 Mayoral Drive\, Auckland 1010
+DESCRIPTION:Brightstar · Health · Conference\nVisit website: https://br
+ ightstar.co.nz/events/safetyhealthcare/
+URL:https://brightstar.co.nz/events/safetyhealthcare/
+END:VEVENT
+BEGIN:VEVENT
 UID:rolling-into-2027-auckland-s-new-year-bowls-bash-2027-02-24@nzproeven
  ts.co.nz
 SUMMARY:Rolling into 2027: Auckland's New Year Bowls Bash
@@ -4263,6 +4274,16 @@ DESCRIPTION:The Law Association · Law · Webinar\nVisit website: https:/
 URL:https://www.thelawassociation.nz/event/shareholder-disputes/
 END:VEVENT
 BEGIN:VEVENT
+UID:solar-forum-2027-03-04@nzproevents.co.nz
+SUMMARY:Solar Forum
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+LOCATION:Christchurch
+DESCRIPTION:Electricity Industry Association (EIA) · Energy · Forum\nVi
+ sit website: https://www.eia.nz/events/
+URL:https://www.eia.nz/events/
+END:VEVENT
+BEGIN:VEVENT
 UID:taiopenga-rapuara-careers-fair-business-careers-fair-2027-2027-03-04@
  nzproevents.co.nz
 SUMMARY:Taiopenga Rapuara | Careers Fair - Business Careers Fair 2027
@@ -5226,6 +5247,19 @@ LOCATION:UCOL
 DESCRIPTION:NZ Nurses Organisation (NZNO) · Health · Forum\nVisit websi
  te: https://nz.linkedin.com/company/nznonrs/
 URL:https://nz.linkedin.com/company/nznonrs/
+END:VEVENT
+BEGIN:VEVENT
+UID:nzppa-1-april-2027-payroll-update-know-whats-changing-2027-03-12@nzpr
+ oevents.co.nz
+SUMMARY:NZPPA 1 April 2027 Payroll Update: Know What’s Changing
+DTSTART;TZID=Pacific/Auckland:20270312T090000
+DTEND;TZID=Pacific/Auckland:20270312T110000
+LOCATION:Online
+DESCRIPTION:New Zealand Payroll Practitioners Association (NZPPA) · Acco
+ unting · Webinar\nVisit website: https://www.nzppa.co.nz/product/prepari
+ ng-for-1-april-2027-payroll-update-webinar/
+URL:https://www.nzppa.co.nz/product/preparing-for-1-april-2027-payroll-up
+ date-webinar/
 END:VEVENT
 BEGIN:VEVENT
 UID:primal-world-beliefs-workshop-dr-jer-clifton-2027-03-12@nzproevents.c
@@ -7100,6 +7134,17 @@ URL:https://www.hrnz.org.nz/whats-on/event/s/holidays-and-leave-entitleme
  nts3433912659
 END:VEVENT
 BEGIN:VEVENT
+UID:nzimls-2027-south-island-seminar-2027-04-10@nzproevents.co.nz
+SUMMARY:NZIMLS 2027 South Island Seminar
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+LOCATION:Rolleston Lecture Theatre\, University of Otago Campus\, Christc
+ hurch
+DESCRIPTION:New Zealand Institute of Medical Laboratory Science (NZIMLS) 
+ · Health · Seminar\nVisit website: https://www.nzimls.org.nz/events/73
+URL:https://www.nzimls.org.nz/events/73
+END:VEVENT
+BEGIN:VEVENT
 UID:pannz-educational-update-meeting-2027-04-10@nzproevents.co.nz
 SUMMARY:PANNZ Educational Update Meeting
 DTSTART;VALUE=DATE:20270410
@@ -7591,6 +7636,17 @@ DESCRIPTION:NZ Nurses Organisation (NZNO) · Health · Conference\nVisit
 URL:https://confer.eventsair.com/pnc2027/
 END:VEVENT
 BEGIN:VEVENT
+UID:rpma-conference-2027-2027-04-30@nzproevents.co.nz
+SUMMARY:RPMA Conference 2027
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+LOCATION:JetPark Auckland Hotel
+DESCRIPTION:Residential Property Managers Association of New Zealand (RPM
+ A) · Property · Conference\nVisit website: https://rpma.org.nz/events/2
+ 027-conference
+URL:https://rpma.org.nz/events/2027-conference
+END:VEVENT
+BEGIN:VEVENT
 UID:bpw-new-zealand-national-conference-2027-2027-05-01@nzproevents.co.nz
 SUMMARY:BPW New Zealand National Conference 2027
 DTSTART;VALUE=DATE:20270501
@@ -7984,6 +8040,17 @@ LOCATION:Bruce Pulman Park
 DESCRIPTION:Infrastructure NZ · Infrastructure · Event\nVisit website: 
  https://www.girlsininfrastructure.org.nz/
 URL:https://www.girlsininfrastructure.org.nz/
+END:VEVENT
+BEGIN:VEVENT
+UID:nzsae-connections-2027-2027-05-11@nzproevents.co.nz
+SUMMARY:NZSAE Connections 2027
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270514
+LOCATION:Pullman Hotel\, Claudelands\, Hamilton
+DESCRIPTION:NZSAE (NZ Society of Association Executives) · Operations & 
+ Procurement · Conference\nVisit website: https://nzsae.org.nz/events/nzs
+ ae-connections-2027
+URL:https://nzsae.org.nz/events/nzsae-connections-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:nzssd-annual-scientific-meeting-2027-2027-05-11@nzproevents.co.nz
@@ -8690,6 +8757,17 @@ DESCRIPTION:NZ Institute of Legal Executives (Legal Executives NZ) · Law
 URL:https://www.lawyerseducation.co.nz/shop/Conferences2027/27LEC
 END:VEVENT
 BEGIN:VEVENT
+UID:ritanz-2027-conference-2027-05-25@nzproevents.co.nz
+SUMMARY:RITANZ 2027 Conference
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270527
+LOCATION:New Zealand International Convention Centre\, 101 Hobson Street\
+ , Auckland
+DESCRIPTION:RITANZ · Accounting · Conference\nVisit website: https://ww
+ w.ritanz.org.nz/conference/
+URL:https://www.ritanz.org.nz/conference/
+END:VEVENT
+BEGIN:VEVENT
 UID:ema-connect-auckland-may-2027-2027-05-26@nzproevents.co.nz
 SUMMARY:EMA Connect Auckland (May 2027)
 DTSTART;TZID=Pacific/Auckland:20270526T093000
@@ -9077,6 +9155,18 @@ DESCRIPTION:Taranaki Chamber of Commerce · Regional Business · Networki
 URL:https://www.taranakichamber.co.nz/events-training/events/
 END:VEVENT
 BEGIN:VEVENT
+UID:conference-by-design-symposium-wellington-2027-06-09@nzproevents.co.n
+ z
+SUMMARY:Conference by Design Symposium Wellington
+DTSTART;TZID=Pacific/Auckland:20270609T100000
+DTEND;TZID=Pacific/Auckland:20270609T160000
+LOCATION:Takina\, Wellington Convention Centre
+DESCRIPTION:NZSAE (NZ Society of Association Executives) · Operations & 
+ Procurement · Symposium\nVisit website: https://nzsae.org.nz/events/conf
+ erence-design-symposium-wellington
+URL:https://nzsae.org.nz/events/conference-design-symposium-wellington
+END:VEVENT
+BEGIN:VEVENT
 UID:girls-in-infrastructure-2027-northland-2027-06-09@nzproevents.co.nz
 SUMMARY:Girls in Infrastructure 2027 - Northland
 DTSTART;VALUE=DATE:20270609
@@ -9129,6 +9219,17 @@ DESCRIPTION:The Law Association · Law · Networking\nVisit website: http
  s://www.thelawassociation.nz/event/c2g-2027-after-dark-dinner-drinks/
 URL:https://www.thelawassociation.nz/event/c2g-2027-after-dark-dinner-dri
  nks/
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-by-design-symposium-auckland-2027-06-10@nzproevents.co.nz
+SUMMARY:Conference by Design Symposium Auckland
+DTSTART;TZID=Pacific/Auckland:20270610T100000
+DTEND;TZID=Pacific/Auckland:20270610T160000
+LOCATION:Waipuna Hotel and Conference Centre
+DESCRIPTION:NZSAE (NZ Society of Association Executives) · Operations & 
+ Procurement · Symposium\nVisit website: https://nzsae.org.nz/events/conf
+ erence-design-symposium-auckland
+URL:https://nzsae.org.nz/events/conference-design-symposium-auckland
 END:VEVENT
 BEGIN:VEVENT
 UID:health-and-safety-for-leaders-2027-06-10@nzproevents.co.nz
@@ -9702,6 +9803,27 @@ DESCRIPTION:NZ Law Society · Law · Workshop\nVisit website: https://www
 URL:https://www.lawyerseducation.co.nz/shop/Workshops2027/27TAA.html
 END:VEVENT
 BEGIN:VEVENT
+UID:nzppa-13th-payroll-leaders-summit-2027-2027-07-02@nzproevents.co.nz
+SUMMARY:NZPPA 13th Payroll Leaders' Summit 2027
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270703
+LOCATION:Christchurch
+DESCRIPTION:New Zealand Payroll Practitioners Association (NZPPA) · Acco
+ unting · Summit\nVisit website: https://www.nzppa.co.nz/product/nzppa-pa
+ yroll-leaders-summit-2027/
+URL:https://www.nzppa.co.nz/product/nzppa-payroll-leaders-summit-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:forestry-futures-2027-07-05@nzproevents.co.nz
+SUMMARY:Forestry Futures
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270708
+LOCATION:Tākina\, 50 Cable Street\, Te Aro\, Wellington 6011
+DESCRIPTION:New Zealand Institute of Forestry (NZIF) · Agriculture · Co
+ nference\nVisit website: https://www.nzifevents.nz/forestry-futures
+URL:https://www.nzifevents.nz/forestry-futures
+END:VEVENT
+BEGIN:VEVENT
 UID:david-macleod-mp-business-connections-2027-07-06@nzproevents.co.nz
 SUMMARY:David MacLeod MP Business Connections
 DTSTART;TZID=Pacific/Auckland:20270706T171500
@@ -9721,6 +9843,18 @@ LOCATION:Rotorua
 DESCRIPTION:NZ Property Investors Federation · Property · Regional Meet
  ing\nVisit website: https://rotorua.nzpif.org.nz/events/view/66156
 URL:https://rotorua.nzpif.org.nz/events/view/66156
+END:VEVENT
+BEGIN:VEVENT
+UID:school-business-managers-association-conference-2027-2027-07-07@nzpro
+ events.co.nz
+SUMMARY:School Business Managers' Association Conference 2027
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270710
+LOCATION:Te Pae Christchurch Convention Centre
+DESCRIPTION:School Business Managers' Association (SBM) · Leadership · 
+ Conference\nVisit website: https://sbm.org.nz/conference/upcoming-confere
+ nces-and-events/
+URL:https://sbm.org.nz/conference/upcoming-conferences-and-events/
 END:VEVENT
 BEGIN:VEVENT
 UID:auckland-focus-on-management-sig-2027-2027-07-08@nzproevents.co.nz
@@ -11053,6 +11187,21 @@ DESCRIPTION:Southland Chamber of Commerce · Regional Business · Worksho
  p\nVisit website: https://southlandchamber.co.nz/events/events/leadership
  -academy-8
 URL:https://southlandchamber.co.nz/events/events/leadership-academy-8
+END:VEVENT
+BEGIN:VEVENT
+UID:nzppa-2nd-annual-payroll-compliance-congress-2027-2027-10-08@nzproeve
+ nts.co.nz
+SUMMARY:NZPPA 2nd Annual Payroll Compliance Congress 2027
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271009
+LOCATION:Wellington
+DESCRIPTION:New Zealand Payroll Practitioners Association (NZPPA) · Acco
+ unting · Conference\nVisit website: https://www.nzppa.co.nz/product/nzpp
+ a-2nd-annual-payroll-compliance-congress-2027-turning-payroll-obligations
+ -into-confident-practice-wellington-8-october-2027/
+URL:https://www.nzppa.co.nz/product/nzppa-2nd-annual-payroll-compliance-c
+ ongress-2027-turning-payroll-obligations-into-confident-practice-wellingt
+ on-8-october-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:48th-enrolled-nurse-section-conference-2027-2027-10-11@nzproevents.co
