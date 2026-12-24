@@ -58,7 +58,7 @@ import zipfile
 from dataclasses import dataclass, field
 from typing import Any, Dict, List, Optional, Sequence, Tuple
 
-VERSION = "1.2.0"
+VERSION = "1.3.0"
 GATE_NAME = "nzpe_quality_gate"
 
 # 산업 분류 규칙 단일 원천(nzpe_taxonomy.py). 같은 폴더에 있으면 함께 읽는다.
@@ -1976,6 +1976,51 @@ def check_static(site: Site, idx: Index, gate: Gate, opts: argparse.Namespace) -
         p = os.path.join(site.root, asset)
         if os.path.isfile(p) and os.path.getsize(p) == 0:
             gate.warn(cat, "STATIC-EMPTY-ASSET", f"{asset} 가 비어 있음", asset)
+
+    # vercel.json 라우팅: 슬래시 정규화(trailingSlash) · 301 리다이렉트 대상 무결성
+    vpath = os.path.join(site.root, "vercel.json")
+    if os.path.isfile(vpath):
+        vcfg: Optional[Dict[str, Any]] = None
+        try:
+            vcfg = json.loads(read_text(vpath))
+        except Exception as ex:  # noqa: BLE001
+            gate.error(cat, "ROUTE-PARSE", f"vercel.json 을 해석하지 못함({type(ex).__name__})", "vercel.json")
+        if isinstance(vcfg, dict):
+            if vcfg.get("trailingSlash") is not True:
+                gate.warn(cat, "ROUTE-TRAILING-SLASH",
+                          "vercel.json 에 trailingSlash: true 가 없음(슬래시 없는 URL 이 200 으로 열려 색인 중복)",
+                          "vercel.json")
+            redirects = vcfg.get("redirects") or []
+            bad_targets: List[str] = []
+            shadowed: List[str] = []
+            for r in redirects:
+                if not isinstance(r, dict):
+                    continue
+                src = str(r.get("source") or "")
+                dst = str(r.get("destination") or "")
+                if dst.startswith("/"):
+                    clean = dst.split("#", 1)[0].split("?", 1)[0]
+                    tgt = os.path.normpath(os.path.join(site.root, clean.lstrip("/")))
+                    if clean.endswith("/"):
+                        tgt = os.path.join(tgt, "index.html")
+                    if not os.path.isfile(tgt):
+                        bad_targets.append(f"{src} → {dst}")
+                s = src.strip("/")
+                if s and not any(ch in s for ch in "()*:?+[]"):
+                    p = os.path.join(site.root, s)
+                    if os.path.isdir(p) or os.path.isfile(p):
+                        shadowed.append(src)
+            if bad_targets:
+                gate.error(cat, "ROUTE-REDIRECT-TARGET",
+                           f"301 목적지가 사이트에 없는 리다이렉트 {len(bad_targets)}건",
+                           bad_targets[0], summary=bad_targets[0], count=len(bad_targets))
+            if shadowed:
+                gate.warn(cat, "ROUTE-REDIRECT-SHADOW",
+                          f"실제 페이지/파일과 같은 주소를 가리키는 리다이렉트 {len(shadowed)}건",
+                          shadowed[0], summary=shadowed[0], count=len(shadowed))
+            gate.info(cat, "ROUTE-REDIRECTS",
+                      f"vercel.json 리다이렉트 {len(redirects)}개 · trailingSlash={vcfg.get('trailingSlash')!r}",
+                      "vercel.json")
 
 
 # ---------------------------------------------------------------------------

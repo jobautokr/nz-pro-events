@@ -1,4 +1,5 @@
 {
+  "trailingSlash": true,
   "redirects": [
     {
       "source": "/events/13th-australasian-early-hearing-detection-and-intervention-aehdi-confe-2027-03-10",
@@ -78,6 +79,451 @@
     {
       "source": "/events/residential-development-summit-2027-2027-03-18/",
       "destination": "/events/residential-development-summit-2027-2027-03-17/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/2027-bi-annual-psychological-contract-pc-small-group-conference-the-ps-2027-04-05",
+      "destination": "/events/2027-bi-annual-psychological-contract-pc-small-group-conference-the-psychological-contract-2027-04-05/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/2027-bi-annual-psychological-contract-pc-small-group-conference-the-ps-2027-04-05/",
+      "destination": "/events/2027-bi-annual-psychological-contract-pc-small-group-conference-the-psychological-contract-2027-04-05/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/are-we-still-lawyers-ai-identity-ethics-and-the-future-of-the-legal-pr-2027-03-15",
+      "destination": "/events/are-we-still-lawyers-ai-identity-ethics-and-the-future-of-the-legal-profession-2027-03-15/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/are-we-still-lawyers-ai-identity-ethics-and-the-future-of-the-legal-pr-2027-03-15/",
+      "destination": "/events/are-we-still-lawyers-ai-identity-ethics-and-the-future-of-the-legal-profession-2027-03-15/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/assessment-of-suspected-sexual-abuse-in-children-and-adolescents-asac-2027-03-04",
+      "destination": "/events/assessment-of-suspected-sexual-abuse-in-children-and-adolescents-asac-starship-hospital-tr-2027-03-04/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/assessment-of-suspected-sexual-abuse-in-children-and-adolescents-asac-2027-03-04/",
+      "destination": "/events/assessment-of-suspected-sexual-abuse-in-children-and-adolescents-asac-starship-hospital-tr-2027-03-04/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/beneath-the-burnout-childhood-patterns-and-the-exhausted-and-burnt-out-2027-03-25",
+      "destination": "/events/beneath-the-burnout-childhood-patterns-and-the-exhausted-and-burnt-out-psychologist-2027-03-25/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/beneath-the-burnout-childhood-patterns-and-the-exhausted-and-burnt-out-2027-03-25/",
+      "destination": "/events/beneath-the-burnout-childhood-patterns-and-the-exhausted-and-burnt-out-psychologist-2027-03-25/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/big-4-presents-professional-services-panel-and-networking-with-deloitt-2027-03-03",
+      "destination": "/events/big-4-presents-professional-services-panel-and-networking-with-deloitte-ey-kpmg-and-pwc-2027-03-03/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/big-4-presents-professional-services-panel-and-networking-with-deloitt-2027-03-03/",
+      "destination": "/events/big-4-presents-professional-services-panel-and-networking-with-deloitte-ey-kpmg-and-pwc-2027-03-03/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/branch-chair-breakfast-club-candid-conversations-on-governance-leaders-2027-02-26",
+      "destination": "/events/branch-chair-breakfast-club-candid-conversations-on-governance-leadership-2027-02-26/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/branch-chair-breakfast-club-candid-conversations-on-governance-leaders-2027-02-26/",
+      "destination": "/events/branch-chair-breakfast-club-candid-conversations-on-governance-leadership-2027-02-26/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/branch-chair-breakfast-club-candid-conversations-on-governance-leaders-2027-03-19",
+      "destination": "/events/branch-chair-breakfast-club-candid-conversations-on-governance-leadership-2027-03-19/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/branch-chair-breakfast-club-candid-conversations-on-governance-leaders-2027-03-19/",
+      "destination": "/events/branch-chair-breakfast-club-candid-conversations-on-governance-leadership-2027-03-19/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/duty-lawyer-training-programme-2027-03-19",
+      "destination": "/events/duty-lawyer-training-programme-wellington-2027-03-19/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/duty-lawyer-training-programme-2027-03-19/",
+      "destination": "/events/duty-lawyer-training-programme-wellington-2027-03-19/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/duty-lawyer-training-programme-2027-03-19-2",
+      "destination": "/events/duty-lawyer-training-programme-nelson-2027-03-19/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/duty-lawyer-training-programme-2027-03-19-2/",
+      "destination": "/events/duty-lawyer-training-programme-nelson-2027-03-19/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/e-learning-session-a-word-fitly-spoken-understanding-the-unseen-prepar-2027-02-11",
+      "destination": "/events/e-learning-session-a-word-fitly-spoken-understanding-the-unseen-preparing-for-the-seen-2027-02-11/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/e-learning-session-a-word-fitly-spoken-understanding-the-unseen-prepar-2027-02-11/",
+      "destination": "/events/e-learning-session-a-word-fitly-spoken-understanding-the-unseen-preparing-for-the-seen-2027-02-11/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/e-learning-session-when-adr-isn-t-the-whole-story-resolving-civil-disp-2027-02-17",
+      "destination": "/events/e-learning-session-when-adr-isn-t-the-whole-story-resolving-civil-disputes-alongside-paral-2027-02-17/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/e-learning-session-when-adr-isn-t-the-whole-story-resolving-civil-disp-2027-02-17/",
+      "destination": "/events/e-learning-session-when-adr-isn-t-the-whole-story-resolving-civil-disputes-alongside-paral-2027-02-17/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/emerging-leadership-academy-tertiary-students-graduates-young-professi-2027-01-14",
+      "destination": "/events/emerging-leadership-academy-tertiary-students-graduates-young-professionals-series-online-2027-01-14/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/emerging-leadership-academy-tertiary-students-graduates-young-professi-2027-01-14/",
+      "destination": "/events/emerging-leadership-academy-tertiary-students-graduates-young-professionals-series-online-2027-01-14/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/family-law-advocacy-bootcamp-practical-courtroom-skills-for-junior-int-2027-02-26",
+      "destination": "/events/family-law-advocacy-bootcamp-practical-courtroom-skills-for-junior-intermediate-lawyers-2027-02-26/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/family-law-advocacy-bootcamp-practical-courtroom-skills-for-junior-int-2027-02-26/",
+      "destination": "/events/family-law-advocacy-bootcamp-practical-courtroom-skills-for-junior-intermediate-lawyers-2027-02-26/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/growing-without-running-dry-nzbusiness-networking-note-taking-at-the-i-2027-03-18",
+      "destination": "/events/growing-without-running-dry-nzbusiness-networking-note-taking-at-the-icehouse-2027-03-18/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/growing-without-running-dry-nzbusiness-networking-note-taking-at-the-i-2027-03-18/",
+      "destination": "/events/growing-without-running-dry-nzbusiness-networking-note-taking-at-the-icehouse-2027-03-18/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/new-zealand-horticulture-conference-2027-incorporating-the-rse-confere-2027-07-27",
+      "destination": "/events/new-zealand-horticulture-conference-2027-incorporating-the-rse-conference-2027-07-27/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/new-zealand-horticulture-conference-2027-incorporating-the-rse-confere-2027-07-27/",
+      "destination": "/events/new-zealand-horticulture-conference-2027-incorporating-the-rse-conference-2027-07-27/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/nocebo-hypothesis-cognitive-behavioural-therapy-nh-cbt-for-functional-2027-02-15",
+      "destination": "/events/nocebo-hypothesis-cognitive-behavioural-therapy-nh-cbt-for-functional-neurological-disorde-2027-02-15/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/nocebo-hypothesis-cognitive-behavioural-therapy-nh-cbt-for-functional-2027-02-15/",
+      "destination": "/events/nocebo-hypothesis-cognitive-behavioural-therapy-nh-cbt-for-functional-neurological-disorde-2027-02-15/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/planning-act-2026-forum-ramifications-for-commercial-and-property-lawy-2027-02-17",
+      "destination": "/events/planning-act-2026-forum-ramifications-for-commercial-and-property-lawyers-in-person-2027-02-17/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/planning-act-2026-forum-ramifications-for-commercial-and-property-lawy-2027-02-17/",
+      "destination": "/events/planning-act-2026-forum-ramifications-for-commercial-and-property-lawyers-in-person-2027-02-17/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/planning-act-2026-forum-ramifications-for-commercial-and-property-lawy-2027-02-17-2",
+      "destination": "/events/planning-act-2026-forum-ramifications-for-commercial-and-property-lawyers-livestream-2027-02-17/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/planning-act-2026-forum-ramifications-for-commercial-and-property-lawy-2027-02-17-2/",
+      "destination": "/events/planning-act-2026-forum-ramifications-for-commercial-and-property-lawyers-livestream-2027-02-17/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/planning-act-2026-forum-ramifications-for-commercial-and-property-lawy-livestream-2027-02-17",
+      "destination": "/events/planning-act-2026-forum-ramifications-for-commercial-and-property-lawyers-livestream-2027-02-17/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/planning-act-2026-forum-ramifications-for-commercial-and-property-lawy-livestream-2027-02-17/",
+      "destination": "/events/planning-act-2026-forum-ramifications-for-commercial-and-property-lawyers-livestream-2027-02-17/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/resilient-infrastructure-in-a-changing-climate-protecting-our-lifeline-2027-03-23",
+      "destination": "/events/resilient-infrastructure-in-a-changing-climate-protecting-our-lifeline-infrastructure-netw-2027-03-23/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/resilient-infrastructure-in-a-changing-climate-protecting-our-lifeline-2027-03-23/",
+      "destination": "/events/resilient-infrastructure-in-a-changing-climate-protecting-our-lifeline-infrastructure-netw-2027-03-23/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/southern-cross-round-the-bays-christchurch-2027-fundraise-for-youthlin-2027-02-21",
+      "destination": "/events/southern-cross-round-the-bays-christchurch-2027-fundraise-for-youthline-2027-02-21/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/southern-cross-round-the-bays-christchurch-2027-fundraise-for-youthlin-2027-02-21/",
+      "destination": "/events/southern-cross-round-the-bays-christchurch-2027-fundraise-for-youthline-2027-02-21/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/the-analytics-of-fair-pay-evidence-equity-and-the-numbers-behind-the-h-2027-02-16",
+      "destination": "/events/the-analytics-of-fair-pay-evidence-equity-and-the-numbers-behind-the-headlines-2027-02-16/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/the-analytics-of-fair-pay-evidence-equity-and-the-numbers-behind-the-h-2027-02-16/",
+      "destination": "/events/the-analytics-of-fair-pay-evidence-equity-and-the-numbers-behind-the-headlines-2027-02-16/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/the-double-edged-sword-of-ai-opportunity-cyber-risk-and-insurance-impl-2027-02-17",
+      "destination": "/events/the-double-edged-sword-of-ai-opportunity-cyber-risk-and-insurance-implications-2027-02-17/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/the-double-edged-sword-of-ai-opportunity-cyber-risk-and-insurance-impl-2027-02-17/",
+      "destination": "/events/the-double-edged-sword-of-ai-opportunity-cyber-risk-and-insurance-implications-2027-02-17/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/the-double-edged-sword-of-ai-opportunity-cyber-risk-and-insurance-impl-2027-02-18",
+      "destination": "/events/the-double-edged-sword-of-ai-opportunity-cyber-risk-and-insurance-implications-2027-02-18/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/the-double-edged-sword-of-ai-opportunity-cyber-risk-and-insurance-impl-2027-02-18/",
+      "destination": "/events/the-double-edged-sword-of-ai-opportunity-cyber-risk-and-insurance-implications-2027-02-18/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/training-programme-foundational-introduction-to-internal-auditing-cert-2027-06-15",
+      "destination": "/events/training-programme-foundational-introduction-to-internal-auditing-certificate-2027-06-15/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/training-programme-foundational-introduction-to-internal-auditing-cert-2027-06-15/",
+      "destination": "/events/training-programme-foundational-introduction-to-internal-auditing-certificate-2027-06-15/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/water-new-zealand-and-ciwem-young-professional-speaker-series-winners-2027-01-19",
+      "destination": "/events/water-new-zealand-and-ciwem-young-professional-speaker-series-winners-presentations-2027-01-19/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/water-new-zealand-and-ciwem-young-professional-speaker-series-winners-2027-01-19/",
+      "destination": "/events/water-new-zealand-and-ciwem-young-professional-speaker-series-winners-presentations-2027-01-19/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/what-to-know-about-excel-before-you-get-ai-to-make-your-spreadsheet-on-2027-02-19",
+      "destination": "/events/what-to-know-about-excel-before-you-get-ai-to-make-your-spreadsheet-online-2027-02-19/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/what-to-know-about-excel-before-you-get-ai-to-make-your-spreadsheet-on-2027-02-19/",
+      "destination": "/events/what-to-know-about-excel-before-you-get-ai-to-make-your-spreadsheet-online-2027-02-19/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/when-survival-looks-like-compliance-understanding-the-patterns-behind-2027-02-24",
+      "destination": "/events/when-survival-looks-like-compliance-understanding-the-patterns-behind-behaviour-2027-02-24/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/when-survival-looks-like-compliance-understanding-the-patterns-behind-2027-02-24/",
+      "destination": "/events/when-survival-looks-like-compliance-understanding-the-patterns-behind-behaviour-2027-02-24/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/a-i-applications-free-introduction-workshop-for-everyday-use-small-bus-2027-02-04",
+      "destination": "/events/a-i-applications-free-introduction-workshop-for-everyday-use-small-business-2027-02-04/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/a-i-applications-free-introduction-workshop-for-everyday-use-small-bus-2027-02-04/",
+      "destination": "/events/a-i-applications-free-introduction-workshop-for-everyday-use-small-business-2027-02-04/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/intelligence-inflation-how-to-keep-creating-value-when-ai-makes-smart-2027-02-25",
+      "destination": "/events/intelligence-inflation-how-to-keep-creating-value-when-ai-makes-smart-work-cheap-wellingto-2027-02-25/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/intelligence-inflation-how-to-keep-creating-value-when-ai-makes-smart-2027-02-25/",
+      "destination": "/events/intelligence-inflation-how-to-keep-creating-value-when-ai-makes-smart-work-cheap-wellingto-2027-02-25/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/lni-networking-breakfast-professional-networks-as-a-source-of-professi-2027-02-10",
+      "destination": "/events/lni-networking-breakfast-professional-networks-as-a-source-of-professional-development-2027-02-10/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/lni-networking-breakfast-professional-networks-as-a-source-of-professi-2027-02-10/",
+      "destination": "/events/lni-networking-breakfast-professional-networks-as-a-source-of-professional-development-2027-02-10/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/marlborough-pia-march-meeting-life-s-adventurers-and-directions-of-an-2027-03-17",
+      "destination": "/events/marlborough-pia-march-meeting-life-s-adventurers-and-directions-of-an-investor-2027-03-17/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/marlborough-pia-march-meeting-life-s-adventurers-and-directions-of-an-2027-03-17/",
+      "destination": "/events/marlborough-pia-march-meeting-life-s-adventurers-and-directions-of-an-investor-2027-03-17/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/overseas-investment-act-in-practice-faster-consents-sensitive-land-and-2027-02-24",
+      "destination": "/events/overseas-investment-act-in-practice-faster-consents-sensitive-land-and-enforcement-2027-02-24/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/overseas-investment-act-in-practice-faster-consents-sensitive-land-and-2027-02-24/",
+      "destination": "/events/overseas-investment-act-in-practice-faster-consents-sensitive-land-and-enforcement-2027-02-24/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/relationship-property-masterclass-assets-valuation-equal-sharing-post-2027-03-10",
+      "destination": "/events/relationship-property-masterclass-assets-valuation-equal-sharing-post-separation-adjustmen-2027-03-10/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/relationship-property-masterclass-assets-valuation-equal-sharing-post-2027-03-10/",
+      "destination": "/events/relationship-property-masterclass-assets-valuation-equal-sharing-post-separation-adjustmen-2027-03-10/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/tikanga-maori-in-legal-practice-litigation-decision-making-land-law-an-2027-03-11",
+      "destination": "/events/tikanga-maori-in-legal-practice-litigation-decision-making-land-law-and-governance-2027-03-11/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/tikanga-maori-in-legal-practice-litigation-decision-making-land-law-an-2027-03-11/",
+      "destination": "/events/tikanga-maori-in-legal-practice-litigation-decision-making-land-law-and-governance-2027-03-11/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/traffic-offences-forum-antisocial-behaviour-serious-offences-and-foren-2027-02-25",
+      "destination": "/events/traffic-offences-forum-antisocial-behaviour-serious-offences-and-forensic-evidence-2027-02-25/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/traffic-offences-forum-antisocial-behaviour-serious-offences-and-foren-2027-02-25/",
+      "destination": "/events/traffic-offences-forum-antisocial-behaviour-serious-offences-and-forensic-evidence-2027-02-25/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/vulnerable-clients-capacity-supported-decision-making-elder-abuse-and-2027-02-18",
+      "destination": "/events/vulnerable-clients-capacity-supported-decision-making-elder-abuse-and-evidence-2027-02-18/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/vulnerable-clients-capacity-supported-decision-making-elder-abuse-and-2027-02-18/",
+      "destination": "/events/vulnerable-clients-capacity-supported-decision-making-elder-abuse-and-evidence-2027-02-18/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/who-pays-to-train-ai-copyright-licensing-and-lessons-from-across-the-d-2027-02-02",
+      "destination": "/events/who-pays-to-train-ai-copyright-licensing-and-lessons-from-across-the-ditch-2027-02-02/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/who-pays-to-train-ai-copyright-licensing-and-lessons-from-across-the-d-2027-02-02/",
+      "destination": "/events/who-pays-to-train-ai-copyright-licensing-and-lessons-from-across-the-ditch-2027-02-02/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/next-fest-2027-2027-03-31/2027-03-31-next-fest-2027.ics",
+      "destination": "/events/next-fest-2027-2027-03-31/2027-03-31-next-fest-2027-2027-03-31.ics",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/2027-business-and-law-career-expo-2027-03-11",
+      "destination": "/events/2027-business-and-law-expo-2027-03-11/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/2027-business-and-law-career-expo-2027-03-11/",
+      "destination": "/events/2027-business-and-law-expo-2027-03-11/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/international-orientation-university-of-auckland-2027-02-22",
+      "destination": "/events/international-orientation-semester-one-2027-02-22/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/international-orientation-university-of-auckland-2027-02-22/",
+      "destination": "/events/international-orientation-semester-one-2027-02-22/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/maori-and-pacific-orientation-university-of-auckland-2027-02-22",
+      "destination": "/events/maori-and-pacific-orientation-2027-02-22/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/maori-and-pacific-orientation-university-of-auckland-2027-02-22/",
+      "destination": "/events/maori-and-pacific-orientation-2027-02-22/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/tuputoa-leadership-wananga-2027-2027-02-16-2",
+      "destination": "/events/tuputoa-leadership-wananga-2027-2027-02-16/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/tuputoa-leadership-wananga-2027-2027-02-16-2/",
+      "destination": "/events/tuputoa-leadership-wananga-2027-2027-02-16/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/ykia-national-ai-conference-nz-2027-2027-02-12-2",
+      "destination": "/events/ykia-national-ai-conference-nz-2027-2027-02-12/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/ykia-national-ai-conference-nz-2027-2027-02-12-2/",
+      "destination": "/events/ykia-national-ai-conference-nz-2027-2027-02-12/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/making-your-membership-work-for-you-2027-02-03",
+      "destination": "/events/make-your-membership-work-for-you-2027-02-03/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/making-your-membership-work-for-you-2027-02-03/",
+      "destination": "/events/make-your-membership-work-for-you-2027-02-03/",
       "statusCode": 301
     }
   ]
