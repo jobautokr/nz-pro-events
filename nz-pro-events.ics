@@ -2576,6 +2576,17 @@ URL:https://southlandchamber.co.nz/events/events/customer-experience-and-
  sales-workshop-new
 END:VEVENT
 BEGIN:VEVENT
+UID:essential-updates-for-charities-nfps-2027-02-22@nzproevents.co.nz
+SUMMARY:Essential Updates for Charities & NFPs
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270224
+LOCATION:Rydges\, Auckland\, 59 Federal Street\, Auckland CBD\, Auckland 
+ 1010
+DESCRIPTION:Brightstar · Governance · Conference\nVisit website: https:
+ //brightstar.co.nz/events/essential-updates-for-charities-nfps/
+URL:https://brightstar.co.nz/events/essential-updates-for-charities-nfps/
+END:VEVENT
+BEGIN:VEVENT
 UID:international-orientation-semester-one-2027-02-22@nzproevents.co.nz
 SUMMARY:International Orientation - Semester One
 DTSTART;TZID=Pacific/Auckland:20270222T090000
@@ -2849,6 +2860,17 @@ URL:https://www.thelawassociation.nz/event/the-annual-property-law-confer
  ence-2027-livestream/
 END:VEVENT
 BEGIN:VEVENT
+UID:24th-annual-new-zealand-medico-legal-congress-2027-02-24@nzproevents.
+ co.nz
+SUMMARY:24th Annual New Zealand Medico Legal Congress
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270226
+LOCATION:Aotea Centre\, 50 Mayoral Drive\, Auckland 1010
+DESCRIPTION:Brightstar · Health · Conference\nVisit website: https://br
+ ightstar.co.nz/events/medicolegal/
+URL:https://brightstar.co.nz/events/medicolegal/
+END:VEVENT
+BEGIN:VEVENT
 UID:aotearoa-nursing-leaders-summit-2027-2027-02-24@nzproevents.co.nz
 SUMMARY:Aotearoa Nursing Leaders' Summit 2027
 DTSTART;VALUE=DATE:20270224
@@ -3000,6 +3022,19 @@ DESCRIPTION:Sustainable Business Network · Environment · Training\nVisi
  nable-business/
 URL:https://sustainable.org.nz/learn/training/leadership-in-sustainable-b
  usiness/
+END:VEVENT
+BEGIN:VEVENT
+UID:managing-long-term-conditions-in-aotearoa-2027-02-24@nzproevents.co.n
+ z
+SUMMARY:Managing Long Term Conditions in Aotearoa
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270226
+LOCATION:Aotea Centre\, 50 Mayoral Drive\, Auckland 1010
+DESCRIPTION:Brightstar · Health · Conference\nVisit website: https://br
+ ightstar.co.nz/events/managing-long-term-conditions-chronic-diseases-in-a
+ otearoa/
+URL:https://brightstar.co.nz/events/managing-long-term-conditions-chronic
+ -diseases-in-aotearoa/
 END:VEVENT
 BEGIN:VEVENT
 UID:mckinsey-and-company-campus-presentation-2027-02-24@nzproevents.co.nz
@@ -5503,6 +5538,19 @@ DESCRIPTION:HASANZ / Brightstar · Safety · Conference\nVisit website: h
 URL:https://brightstar.co.nz/events/healthsafetyleaders/
 END:VEVENT
 BEGIN:VEVENT
+UID:nz-faculty-of-child-adolescent-psychiatry-2027-conference-2027-03-16@
+ nzproevents.co.nz
+SUMMARY:NZ Faculty of Child & Adolescent Psychiatry 2027 Conference
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270320
+LOCATION:Tongariro Lodge\, Tūrangi
+DESCRIPTION:Royal Australian and New Zealand College of Psychiatrists (RA
+ NZCP) · Health · Conference\nVisit website: https://www.ranzcp.org/even
+ ts-learning/nz-faculty-of-child-adolescent-psychiatry-2027-conference
+URL:https://www.ranzcp.org/events-learning/nz-faculty-of-child-adolescent
+ -psychiatry-2027-conference
+END:VEVENT
+BEGIN:VEVENT
 UID:nz-quarterly-tax-update-2027-webinar-2027-03-16@nzproevents.co.nz
 SUMMARY:NZ Quarterly Tax Update 2027 - Webinar
 DTSTART;TZID=Pacific/Auckland:20270316T120000
@@ -6006,7 +6054,8 @@ UID:dataengbytes-2027-auckland-2027-03-19@nzproevents.co.nz
 SUMMARY:DataEngBytes 2027 — Auckland
 DTSTART;TZID=Pacific/Auckland:20270319T090000
 DTEND;TZID=Pacific/Auckland:20270319T173000
-LOCATION:Auckland
+LOCATION:Wave Room\, AUT\, Sir Paul Reeves Building\, 55 Wellesley Street
+  East\, Auckland
 DESCRIPTION:DataEngBytes · Data · Conference\nVisit website: https://da
  taengbytes.com/2027/auckland/
 URL:https://dataengbytes.com/2027/auckland/
@@ -7156,6 +7205,20 @@ DESCRIPTION:NZ Society of Anaesthetists (NZSA) · Health · Society Meeti
 URL:https://anaesthesia.nz/events/pannz-educational-update-meeting/
 END:VEVENT
 BEGIN:VEVENT
+UID:learning-together-leading-together-conference-2027-2027-04-11@nzproev
+ ents.co.nz
+SUMMARY:Learning Together\, Leading Together Conference 2027
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270413
+LOCATION:Wellington College\, 15 Dufferin Street\, Mount Victoria\, Welli
+ ngton
+DESCRIPTION:Digital Technology Teachers' Association (DTTA) / NZGTTA / ME
+ TTA · Tech · Conference\nVisit website: https://dtta.org.nz/en/articles
+ /save-the-date-tech-together-event-in-wellington-april-2027/
+URL:https://dtta.org.nz/en/articles/save-the-date-tech-together-event-in-
+ wellington-april-2027/
+END:VEVENT
+BEGIN:VEVENT
 UID:ppta-network-of-establishing-teachers-nets-conference-2027-2027-04-12
  @nzproevents.co.nz
 SUMMARY:PPTA Network of Establishing Teachers (NETs) Conference 2027
@@ -7204,6 +7267,19 @@ DESCRIPTION:ANZ Bank New Zealand · Finance · Webinar\nVisit website: ht
  rty-unlocked-webinars/
 URL:https://www.anz.co.nz/personal/home-loans-mortgages/calculators-tools
  /property-unlocked-webinars/
+END:VEVENT
+BEGIN:VEVENT
+UID:design-make-and-innovate-day-2027-2027-04-13@nzproevents.co.nz
+SUMMARY:Design\, Make\, and Innovate Day 2027
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270414
+LOCATION:Wellington College\, 15 Dufferin Street\, Mount Victoria\, Welli
+ ngton
+DESCRIPTION:Digital Technology Teachers' Association (DTTA) / NZGTTA / ME
+ TTA · Tech · Event\nVisit website: https://dtta.org.nz/en/articles/save
+ -the-date-tech-together-event-in-wellington-april-2027/
+URL:https://dtta.org.nz/en/articles/save-the-date-tech-together-event-in-
+ wellington-april-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:enviro-nz-network-of-trades-2027-04-13@nzproevents.co.nz
@@ -7996,6 +8072,18 @@ DESCRIPTION:Resolution Institute · Law · Course\nVisit website: https:/
 URL:https://resolution.institute/Shared_Content/Events/Event-Listing.aspx
 END:VEVENT
 BEGIN:VEVENT
+UID:nzscc-47th-annual-conference-2027-05-10@nzproevents.co.nz
+SUMMARY:NZSCC 47th Annual Conference
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270513
+LOCATION:Park Hyatt Auckland\, 99 Halsey Street\, Wynyard Quarter\, Auckl
+ and 1010
+DESCRIPTION:New Zealand Society of Cosmetic Chemists (NZSCC) · Industry 
+ · Conference\nVisit website: https://www.nzscc.org.nz/2027-conference/ov
+ erview
+URL:https://www.nzscc.org.nz/2027-conference/overview
+END:VEVENT
+BEGIN:VEVENT
 UID:privacy-week-2027-2027-05-10@nzproevents.co.nz
 SUMMARY:Privacy Week 2027
 DTSTART;VALUE=DATE:20270510
@@ -8005,6 +8093,18 @@ DESCRIPTION:Office of the Privacy Commissioner · Law · Conference\nVisi
  t website: https://www.privacy.org.nz/tuhono-connect/events/privacy-week-
  2027/
 URL:https://www.privacy.org.nz/tuhono-connect/events/privacy-week-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-fonterra-dairy-woman-of-the-year-gala-dinner-2027-05-11@nzproeve
+ nts.co.nz
+SUMMARY:2027 Fonterra Dairy Woman of the Year Gala Dinner
+DTSTART;TZID=Pacific/Auckland:20270511T183000
+DTEND;TZID=Pacific/Auckland:20270511T193000
+LOCATION:The Atrium\, Wintec Hamilton City Campus\, Tristram Street\, Ham
+ ilton
+DESCRIPTION:Dairy Women's Network · Agriculture · Gala & Awards\nVisit 
+ website: https://www.dwn.co.nz/
+URL:https://www.dwn.co.nz/
 END:VEVENT
 BEGIN:VEVENT
 UID:delegation-done-right-how-to-empower-your-team-without-micromanaging-
@@ -8018,6 +8118,17 @@ DESCRIPTION:Taranaki Chamber of Commerce · Regional Business · Workshop
  \nVisit website: https://www.taranakichamber.co.nz/events-training/event-
  calendar/
 URL:https://www.taranakichamber.co.nz/events-training/event-calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:dwn-conference-2027-success-through-inspiration-2027-05-11@nzproevent
+ s.co.nz
+SUMMARY:DWN Conference 2027 - Success through Inspiration
+DTSTART;TZID=Pacific/Auckland:20270511T080000
+DTEND;TZID=Pacific/Auckland:20270512T080000
+LOCATION:Claudelands Event Centre\, Hamilton
+DESCRIPTION:Dairy Women's Network · Agriculture · Conference\nVisit web
+ site: https://www.dwn.co.nz/
+URL:https://www.dwn.co.nz/
 END:VEVENT
 BEGIN:VEVENT
 UID:essential-leadership-skills-2027-05-11@nzproevents.co.nz
@@ -8129,6 +8240,19 @@ LOCATION:Auckland
 DESCRIPTION:New Zealand Book Awards Trust · Media · Awards\nVisit websi
  te: https://nzbookawards.nz/new-zealand-book-awards/calendar
 URL:https://nzbookawards.nz/new-zealand-book-awards/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:60th-one-stop-update-for-the-accountant-in-business-christchurch-2027
+ -05-12@nzproevents.co.nz
+SUMMARY:60th One Stop Update for the Accountant in Business – Christchu
+ rch
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270514
+LOCATION:Novotel Christchurch Cathedral Square\, 52 Cathedral Square\, Ch
+ ristchurch 8011
+DESCRIPTION:Brightstar · Accounting · Conference\nVisit website: https:
+ //brightstar.co.nz/events/onestop-may/
+URL:https://brightstar.co.nz/events/onestop-may/
 END:VEVENT
 BEGIN:VEVENT
 UID:auckland-pia-meeting-2027-05-12@nzproevents.co.nz
@@ -8294,6 +8418,18 @@ DESCRIPTION:New Zealand Dairy Industry Awards (NZDIA) · Agriculture · A
 URL:https://www.dairyindustryawards.co.nz/entering/
 END:VEVENT
 BEGIN:VEVENT
+UID:ranzcp-2027-congress-2027-05-16@nzproevents.co.nz
+SUMMARY:RANZCP 2027 Congress
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270521
+LOCATION:Te Pae Christchurch Convention Centre\, 188 Oxford Terrace\, Chr
+ istchurch Central City
+DESCRIPTION:Royal Australian and New Zealand College of Psychiatrists (RA
+ NZCP) · Health · Conference\nVisit website: https://www.ranzcp.org/even
+ ts-learning/ranzcp-2027-congress
+URL:https://www.ranzcp.org/events-learning/ranzcp-2027-congress
+END:VEVENT
+BEGIN:VEVENT
 UID:aminz-mediation-skills-intensive-wellington-2027-05-17@nzproevents.co
  .nz
 SUMMARY:AMINZ Mediation Skills Intensive | Wellington
@@ -8440,6 +8576,17 @@ LOCATION:Tākina Wellington Convention and Exhibition Centre
 DESCRIPTION:Water NZ · Environment · Conference\nVisit website: https:/
  /www.stormwaterconference.org.nz/call-for-abstracts/
 URL:https://www.stormwaterconference.org.nz/call-for-abstracts/
+END:VEVENT
+BEGIN:VEVENT
+UID:60th-one-stop-update-for-the-accountant-in-business-auckland-2027-05-
+ 20@nzproevents.co.nz
+SUMMARY:60th One Stop Update for the Accountant in Business – Auckland
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270522
+LOCATION:Crowne Plaza Auckland\, 128 Albert Street\, Auckland 1010
+DESCRIPTION:Brightstar · Accounting · Conference\nVisit website: https:
+ //brightstar.co.nz/events/onestop-may/
+URL:https://brightstar.co.nz/events/onestop-may/
 END:VEVENT
 BEGIN:VEVENT
 UID:building-resilience-summit-2027-2027-05-20@nzproevents.co.nz
@@ -8634,6 +8781,16 @@ DESCRIPTION:SPANZ (Secondary Principals' Association of New Zealand) · L
  eadership · Conference\nAccess: Restricted audience (check with the orga
  niser)\nVisit website: https://www.spanz.school.nz/principal-conference
 URL:https://www.spanz.school.nz/principal-conference
+END:VEVENT
+BEGIN:VEVENT
+UID:change-transformation-summit-2027-2027-05-24@nzproevents.co.nz
+SUMMARY:Change & Transformation Summit 2027
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270526
+LOCATION:Grand Millennium\, 71 Mayoral Drive\, Auckland
+DESCRIPTION:Brightstar · HR & People · Summit\nVisit website: https://b
+ rightstar.co.nz/events/change-and-transformation/
+URL:https://brightstar.co.nz/events/change-and-transformation/
 END:VEVENT
 BEGIN:VEVENT
 UID:doc-edge-industry-2027-2027-05-24@nzproevents.co.nz
@@ -9757,6 +9914,18 @@ LOCATION:Fiji
 DESCRIPTION:NZ Veterinary Association (NZVA) · Health · Conference\nVis
  it website: https://nzva.org.nz/edhub/cpd-calendar
 URL:https://nzva.org.nz/edhub/cpd-calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:primary-industries-new-zealand-summit-awards-2027-2027-06-28@nzproeve
+ nts.co.nz
+SUMMARY:Primary Industries New Zealand Summit & Awards 2027
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270630
+LOCATION:Tākina Wellington Convention and Exhibition Centre\, 50 Cable S
+ treet\, Te Aro\, Wellington 6011
+DESCRIPTION:Brightstar · Agriculture · Summit\nVisit website: https://b
+ rightstar.co.nz/events/pinz/
+URL:https://brightstar.co.nz/events/pinz/
 END:VEVENT
 BEGIN:VEVENT
 UID:hr-foundations-2027-06-29@nzproevents.co.nz
@@ -10896,6 +11065,18 @@ DESCRIPTION:NZ Property Investors Federation · Property · Regional Meet
 URL:https://www.nzpif.org.nz/events/view/66134
 END:VEVENT
 BEGIN:VEVENT
+UID:climate-change-business-conference-2027-2027-09-09@nzproevents.co.nz
+SUMMARY:Climate Change & Business Conference 2027
+DTSTART;VALUE=DATE:20270909
+DTEND;VALUE=DATE:20270911
+LOCATION:New Zealand International Convention Centre\, 101 Hobson Street\
+ , Auckland
+DESCRIPTION:Environmental Defence Society (EDS) / Sustainable Business Co
+ uncil (SBC) / Climate Leaders Coalition (CLC) · Environment · Conferenc
+ e\nVisit website: https://climateandbusiness.com/
+URL:https://climateandbusiness.com/
+END:VEVENT
+BEGIN:VEVENT
 UID:leadership-conference-2027-09-09@nzproevents.co.nz
 SUMMARY:Leadership Conference
 DTSTART;VALUE=DATE:20270909
@@ -11202,6 +11383,18 @@ DESCRIPTION:New Zealand Payroll Practitioners Association (NZPPA) · Acco
 URL:https://www.nzppa.co.nz/product/nzppa-2nd-annual-payroll-compliance-c
  ongress-2027-turning-payroll-obligations-into-confident-practice-wellingt
  on-8-october-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:indigenous-wellbeing-conference-2027-2027-10-10@nzproevents.co.nz
+SUMMARY:Indigenous Wellbeing Conference 2027
+DTSTART;VALUE=DATE:20271010
+DTEND;VALUE=DATE:20271013
+LOCATION:Tākina Wellington Convention and Exhibition Centre\, 50 Cable S
+ treet\, Te Aro\, Wellington 6011
+DESCRIPTION:Australian & New Zealand Mental Health Association (ANZMHA) 
+ · Health · Conference\nVisit website: https://www.iwconf.au/event/2027/
+ home
+URL:https://www.iwconf.au/event/2027/home
 END:VEVENT
 BEGIN:VEVENT
 UID:48th-enrolled-nurse-section-conference-2027-2027-10-11@nzproevents.co
@@ -11707,6 +11900,18 @@ LOCATION:Dunedin
 DESCRIPTION:Physiotherapy NZ (PNZ) · Health · Symposium\nVisit website:
   https://pnz.org.nz/Category?Action=View&Category_id=1213
 URL:https://pnz.org.nz/Category?Action=View&Category_id=1213
+END:VEVENT
+BEGIN:VEVENT
+UID:icce-global-coach-conference-2027-2027-11-25@nzproevents.co.nz
+SUMMARY:ICCE Global Coach Conference 2027
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20271129
+LOCATION:Wellington
+DESCRIPTION:International Council for Coaching Excellence (ICCE) · Leade
+ rship · Conference\nVisit website: https://icce.ws/event/te-whanganui-a-
+ tara-wellington-to-host-icce-global-coach-conference-2027/
+URL:https://icce.ws/event/te-whanganui-a-tara-wellington-to-host-icce-glo
+ bal-coach-conference-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:stepping-up-foundation-for-practising-on-own-account-2027-2027-11-25@
