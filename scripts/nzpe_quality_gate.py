@@ -13,6 +13,7 @@ nzpe_quality_gate.py — NZ Pro Events 전수 품질 검증 게이트
   [4] normalize    정규화·중복·오타 (URL·제목 중복, 마오리 장음, 허용 목록 이탈,
                    산업 트랙(TRACKS) 누락·중복 배정, 산업 의미 분류: 제목·기관명 신호·기관 확정·비정규 라벨)
   [5] claims       하드코딩 수치 & SEO 불일치 (건수 표기, canonical/OG, sitemap lastmod)
+                   + 가이드(guides/)·FAQ 페이지의 canonical/OG/sitemap 포함과 em dash 금지·h1 검사
   [6] urls         URL/링크 이상 (빈 URL, 스테이징 도메인, 추적 파라미터, 비-HTTPS, 깨진 링크)
   [7] static       정적 페이지 일관성 (index.html JSON vs events/·카테고리 HTML)
 
@@ -58,7 +59,7 @@ import zipfile
 from dataclasses import dataclass, field
 from typing import Any, Dict, List, Optional, Sequence, Tuple
 
-VERSION = "1.3.0"
+VERSION = "1.4.0"
 GATE_NAME = "nzpe_quality_gate"
 
 # 산업 분류 규칙 단일 원천(nzpe_taxonomy.py). 같은 폴더에 있으면 함께 읽는다.
@@ -1565,10 +1566,21 @@ def check_claims(site: Site, idx: Index, gate: Gate, opts: argparse.Namespace) -
         seo_check("events/index.html", site.pages["events/index.html"].text, "/events")
     for dirname, rel in site.category_dirs.items():
         seo_check(rel, site.pages[rel].text, "/" + dirname)
-    for static in ("about", "privacy", "terms", "disclaimer", "submit", "free-events"):
+    for static in ("about", "privacy", "terms", "disclaimer", "submit", "free-events", "guides", "faq"):
         rel = f"{static}/index.html"
         if rel in site.pages:
             seo_check(rel, site.pages[rel].text, "/" + static)
+    # 가이드 기사(guides/<slug>/)와 FAQ: canonical·SEO 태그와 임시 표기 규칙
+    guide_pages = sorted(rel for rel in site.pages if rel.startswith("guides/") and rel.endswith("/index.html"))
+    for rel in guide_pages:
+        seo_check(rel, site.pages[rel].text, "/" + rel[:-len("index.html")].rstrip("/"))
+    for rel in guide_pages + (["faq/index.html"] if "faq/index.html" in site.pages else []):
+        text = site.pages[rel].text
+        if "\u2014" in text:
+            gate.error(cat, "COPY-EMDASH", "가이드·FAQ 본문에 em dash(—)가 있음", rel,
+                       summary=f"{rel} · em dash {text.count(chr(0x2014))}곳")
+        if not re.search(r"<h1[^>]*>", text):
+            gate.error(cat, "COPY-NO-H1", "가이드·FAQ 페이지에 <h1> 이 없음", rel)
 
     # 이벤트 페이지 제목·canonical·중복 제목
     page_titles: Dict[str, List[str]] = collections.defaultdict(list)
@@ -1610,9 +1622,15 @@ def check_claims(site: Site, idx: Index, gate: Gate, opts: argparse.Namespace) -
         expected |= {f"{base}/events/{s}/" for s in site.event_dirs}
         expected |= {f"{base}/{d}/" for d in site.category_dirs}
         # 사이트 정보 페이지(있는 경우에만)
-        for static in ("about", "privacy", "terms", "disclaimer", "submit", "free-events"):
+        for static in ("about", "privacy", "terms", "disclaimer", "submit", "free-events", "guides", "faq"):
             if (Path(site.root) / static / "index.html").is_file():
                 expected.add(f"{base}/{static}/")
+        # 가이드 기사 페이지(guides/<slug>/)
+        gdir = Path(site.root) / "guides"
+        if gdir.is_dir():
+            for child in sorted(gdir.iterdir()):
+                if child.is_dir() and (child / "index.html").is_file():
+                    expected.add(f"{base}/guides/{child.name}/")
         loc_set = {u.rstrip("/") + "/" for u in locs}
         exp_set = {u.rstrip("/") + "/" for u in expected}
         missing = [u for u in expected if u.rstrip("/") + "/" not in loc_set]
