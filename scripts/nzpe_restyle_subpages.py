@@ -291,6 +291,7 @@ def topbar(current: str = "") -> str:
         '    </a>\n'
         '    <nav class="nav" aria-label="Site">\n'
         '      <a href="/">Calendar</a>\n'
+        '      <a href="/guides/">Guides</a>\n'
         f'      <a class="opt" href="/submit/"{submit_attr}>Submit an event</a>\n'
         '      <a class="opt" href="/about/">About</a>\n'
         '    </nav>\n'
@@ -302,7 +303,7 @@ def topbar(current: str = "") -> str:
 FOOTER = (
     '<footer>\n'
     '  <p>NZ Pro Events lists professional, networking, mentoring and student events across New Zealand. Details can change, so always confirm on the organiser\'s official page.</p>\n'
-    '  <p><a href="/">Back to the calendar</a> &middot; <a href="/about/">About</a> &middot; <a href="/privacy/">Privacy</a> &middot; <a href="/terms/">Terms</a> &middot; <a href="/disclaimer/">Disclaimer</a></p>\n'
+    '  <p><a href="/">Back to the calendar</a> &middot; <a href="/guides/">Guides</a> &middot; <a href="/faq/">FAQ</a> &middot; <a href="/about/">About</a> &middot; <a href="/privacy/">Privacy</a> &middot; <a href="/terms/">Terms</a> &middot; <a href="/disclaimer/">Disclaimer</a></p>\n'
     '</footer>'
 )
 
