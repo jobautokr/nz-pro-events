@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:nz-triage-course-tauranga-2027-05-22@nzproevents.co.nz
 SUMMARY:NZ Triage Course - Tauranga
 DTSTART;TZID=Pacific/Auckland:20270522T080000
-DTEND;TZID=Pacific/Auckland:20270522T163000
+DTEND;TZID=Pacific/Auckland:20270523T163000
 LOCATION:Tauranga Hospital Education Centre\, 889 Cameron Road\, Tauranga
 DESCRIPTION:Visit website: https://www.nzno.org.nz/groups/colleges_sections/colleges/college_of_emergency_nurses/courses
 END:VEVENT

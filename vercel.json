@@ -525,6 +525,16 @@
       "source": "/events/making-your-membership-work-for-you-2027-02-03/",
       "destination": "/events/make-your-membership-work-for-you-2027-02-03/",
       "statusCode": 301
+    },
+    {
+      "source": "/events/a-career-in-finance-what-are-the-pathways-chch-2027-05-21",
+      "destination": "/events/a-career-in-finance-what-are-the-pathways-2027-05-19/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/a-career-in-finance-what-are-the-pathways-chch-2027-05-21/",
+      "destination": "/events/a-career-in-finance-what-are-the-pathways-2027-05-19/",
+      "statusCode": 301
     }
   ]
 }

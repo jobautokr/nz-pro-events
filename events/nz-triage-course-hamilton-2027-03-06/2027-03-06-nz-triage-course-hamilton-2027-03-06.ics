@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:nz-triage-course-hamilton-2027-03-06@nzproevents.co.nz
 SUMMARY:NZ Triage Course - Hamilton
 DTSTART;TZID=Pacific/Auckland:20270306T080000
-DTEND;TZID=Pacific/Auckland:20270306T163000
+DTEND;TZID=Pacific/Auckland:20270307T163000
 LOCATION:Bryant Education Centre\, Waikato Hospital Campus
 DESCRIPTION:Visit website: https://www.nzno.org.nz/get_involved/event_calendar/3406/nz-triage-course-hamilton-march-2027-6-mar-2027
 END:VEVENT

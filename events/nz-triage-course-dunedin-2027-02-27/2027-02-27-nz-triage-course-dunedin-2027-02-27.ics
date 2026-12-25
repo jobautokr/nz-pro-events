@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:nz-triage-course-dunedin-2027-02-27@nzproevents.co.nz
 SUMMARY:NZ Triage Course - Dunedin
 DTSTART;TZID=Pacific/Auckland:20270227T080000
-DTEND;TZID=Pacific/Auckland:20270227T163000
+DTEND;TZID=Pacific/Auckland:20270228T163000
 LOCATION:Fraser Building\, Dunedin Hospital\, 464 Cumberland Street
 DESCRIPTION:Visit website: https://www.nzno.org.nz/get_involved/event_calendar/3405/nz-triage-course-dunedin-february-2027-27-feb-2027
 END:VEVENT

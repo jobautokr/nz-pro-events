@@ -907,6 +907,18 @@ DESCRIPTION:New Zealand Chinese Association (NZCA) · Young Professionals
 URL:https://ldcnzchinese.org/home-2
 END:VEVENT
 BEGIN:VEVENT
+UID:acere-2027-conference-2027-02-08@nzproevents.co.nz
+SUMMARY:ACERE 2027 Conference
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270213
+LOCATION:University of Auckland Business School\, Centre for Entrepreneur
+ ship and Innovation (Unleash Space)
+DESCRIPTION:Australasian Consortium for Entrepreneurship Research Excelle
+ nce (ACERE) · Regional Business · Conference\nVisit website: https://ac
+ ereconference.com/
+URL:https://acereconference.com/
+END:VEVENT
+BEGIN:VEVENT
 UID:deadline-creative-tech-activate-applications-close-2027-02-09@nzproev
  ents.co.nz
 SUMMARY:[Deadline] Creative Tech Activate applications close
@@ -1478,7 +1490,7 @@ BEGIN:VEVENT
 UID:nz-triage-course-christchurch-2027-02-13@nzproevents.co.nz
 SUMMARY:NZ Triage Course - Christchurch
 DTSTART;TZID=Pacific/Auckland:20270213T080000
-DTEND;TZID=Pacific/Auckland:20270213T163000
+DTEND;TZID=Pacific/Auckland:20270214T163000
 LOCATION:Manawa Building\, 276 Antigua Street\, Christchurch
 DESCRIPTION:NZ Nurses Organisation (NZNO) · Health · Course\nVisit webs
  ite: https://www.nzno.org.nz/get_involved/event_calendar/3399/nz-triage-c
@@ -1519,6 +1531,16 @@ DESCRIPTION:SportHub Community Trust via Volunteering Auckland · Communi
  d.org.nz/roles/6996/whau-chinese-new-year-2027?showform=1
 URL:https://volunteeringauckland.org.nz/roles/6996/whau-chinese-new-year-
  2027?showform=1
+END:VEVENT
+BEGIN:VEVENT
+UID:world-jersey-conference-2027-2027-02-13@nzproevents.co.nz
+SUMMARY:World Jersey Conference 2027
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270219
+LOCATION:Novotel Hamilton Tainui
+DESCRIPTION:World Jersey Cattle Bureau · Agriculture · Conference\nVisi
+ t website: https://www.worldjerseycattle.com/nav-1-3
+URL:https://www.worldjerseycattle.com/nav-1-3
 END:VEVENT
 BEGIN:VEVENT
 UID:big-gay-out-2027-2027-02-14@nzproevents.co.nz
@@ -2482,7 +2504,7 @@ BEGIN:VEVENT
 UID:nz-triage-course-wellington-2027-02-20@nzproevents.co.nz
 SUMMARY:NZ Triage Course - Wellington
 DTSTART;TZID=Pacific/Auckland:20270220T080000
-DTEND;TZID=Pacific/Auckland:20270220T163000
+DTEND;TZID=Pacific/Auckland:20270221T163000
 LOCATION:Simulation Suite\, Wellington Hospital\, Riddiford Street\, Newt
  own
 DESCRIPTION:NZ Nurses Organisation (NZNO) · Health · Course\nVisit webs
@@ -3586,7 +3608,7 @@ BEGIN:VEVENT
 UID:nz-triage-course-dunedin-2027-02-27@nzproevents.co.nz
 SUMMARY:NZ Triage Course - Dunedin
 DTSTART;TZID=Pacific/Auckland:20270227T080000
-DTEND;TZID=Pacific/Auckland:20270227T163000
+DTEND;TZID=Pacific/Auckland:20270228T163000
 LOCATION:Fraser Building\, Dunedin Hospital\, 464 Cumberland Street
 DESCRIPTION:NZ Nurses Organisation (NZNO) · Health · Course\nVisit webs
  ite: https://www.nzno.org.nz/get_involved/event_calendar/3405/nz-triage-c
@@ -4477,7 +4499,7 @@ BEGIN:VEVENT
 UID:nz-triage-course-hamilton-2027-03-06@nzproevents.co.nz
 SUMMARY:NZ Triage Course - Hamilton
 DTSTART;TZID=Pacific/Auckland:20270306T080000
-DTEND;TZID=Pacific/Auckland:20270306T163000
+DTEND;TZID=Pacific/Auckland:20270307T163000
 LOCATION:Bryant Education Centre\, Waikato Hospital Campus
 DESCRIPTION:NZ Nurses Organisation (NZNO) · Health · Course\nVisit webs
  ite: https://www.nzno.org.nz/get_involved/event_calendar/3406/nz-triage-c
@@ -4631,6 +4653,32 @@ LOCATION:Auckland
 DESCRIPTION:NZ Property Investors Federation · Property · Regional Meet
  ing\nVisit website: https://www.nzpif.org.nz/events/view/66128
 URL:https://www.nzpif.org.nz/events/view/66128
+END:VEVENT
+BEGIN:VEVENT
+UID:aut-business-career-expo-2027-2027-03-09@nzproevents.co.nz
+SUMMARY:AUT Business Career Expo 2027
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+LOCATION:Auckland
+DESCRIPTION:AUT Employability Lab · Students · Careers Fair\nAccess: AU
+ T students only (check with the organiser)\nVisit website: https://www.au
+ t.ac.nz/student-life/opportunities-and-careers/employability-and-career-s
+ upport/expos-events-workshops
+URL:https://www.aut.ac.nz/student-life/opportunities-and-careers/employab
+ ility-and-career-support/expos-events-workshops
+END:VEVENT
+BEGIN:VEVENT
+UID:aut-law-career-expo-2027-2027-03-09@nzproevents.co.nz
+SUMMARY:AUT Law Career Expo 2027
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+LOCATION:Auckland
+DESCRIPTION:AUT Employability Lab · Students · Careers Fair\nAccess: AU
+ T students only (check with the organiser)\nVisit website: https://www.au
+ t.ac.nz/student-life/opportunities-and-careers/employability-and-career-s
+ upport/expos-events-workshops
+URL:https://www.aut.ac.nz/student-life/opportunities-and-careers/employab
+ ility-and-career-support/expos-events-workshops
 END:VEVENT
 BEGIN:VEVENT
 UID:bay-of-plenty-developer-s-lunch-2027-03-09@nzproevents.co.nz
@@ -5876,6 +5924,33 @@ DESCRIPTION:The Law Association · Law · Conference\nVisit website: http
 URL:https://www.thelawassociation.nz/events/list/
 END:VEVENT
 BEGIN:VEVENT
+UID:aut-architecture-built-environment-career-expo-2027-2027-03-18@nzproe
+ vents.co.nz
+SUMMARY:AUT Architecture & Built Environment Career Expo 2027
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+LOCATION:Auckland
+DESCRIPTION:AUT Employability Lab · Students · Careers Fair\nAccess: AU
+ T students only (check with the organiser)\nVisit website: https://www.au
+ t.ac.nz/student-life/opportunities-and-careers/employability-and-career-s
+ upport/expos-events-workshops
+URL:https://www.aut.ac.nz/student-life/opportunities-and-careers/employab
+ ility-and-career-support/expos-events-workshops
+END:VEVENT
+BEGIN:VEVENT
+UID:aut-ict-engineering-career-expo-2027-2027-03-18@nzproevents.co.nz
+SUMMARY:AUT ICT & Engineering Career Expo 2027
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+LOCATION:Auckland
+DESCRIPTION:AUT Employability Lab · Students · Careers Fair\nAccess: AU
+ T students only (check with the organiser)\nVisit website: https://www.au
+ t.ac.nz/student-life/opportunities-and-careers/employability-and-career-s
+ upport/expos-events-workshops
+URL:https://www.aut.ac.nz/student-life/opportunities-and-careers/employab
+ ility-and-career-support/expos-events-workshops
+END:VEVENT
+BEGIN:VEVENT
 UID:b2b-marketing-conference-2027-2027-03-18@nzproevents.co.nz
 SUMMARY:B2B Marketing Conference 2027
 DTSTART;TZID=Pacific/Auckland:20270318T110000
@@ -6693,6 +6768,17 @@ URL:https://www.iod.org.nz/all-events/waikato-branch-event/beyond-the-bre
  ach-governance-and-leadership-lessons-for-directors
 END:VEVENT
 BEGIN:VEVENT
+UID:cnz27-clubs-new-zealand-conference-agm-expo-2027-2027-04-01@nzproeven
+ ts.co.nz
+SUMMARY:CNZ27: Clubs New Zealand Conference\, AGM & EXPO 2027
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270404
+LOCATION:Upper Hutt Cosmopolitan Club\, 11 Logan Street\, Upper Hutt
+DESCRIPTION:Clubs New Zealand · Community · Conference\nVisit website: 
+ https://www.clubsnz.org.nz/members-area/events/cnz27
+URL:https://www.clubsnz.org.nz/members-area/events/cnz27
+END:VEVENT
+BEGIN:VEVENT
 UID:concrete-construction-awards-2027-2027-04-01@nzproevents.co.nz
 SUMMARY:Concrete Construction Awards 2027
 DTSTART;VALUE=DATE:20270401
@@ -6784,7 +6870,7 @@ BEGIN:VEVENT
 UID:nz-triage-course-new-plymouth-2027-04-03@nzproevents.co.nz
 SUMMARY:NZ Triage Course - New Plymouth
 DTSTART;TZID=Pacific/Auckland:20270403T080000
-DTEND;TZID=Pacific/Auckland:20270403T163000
+DTEND;TZID=Pacific/Auckland:20270404T163000
 LOCATION:Lecture Theatre\, Education Centre\, Building 3\, Taranaki Base 
  Hospital\, David Street\, Westown\, New Plymouth
 DESCRIPTION:NZ Nurses Organisation (NZNO) · Health · Course\nVisit webs
@@ -6814,6 +6900,17 @@ DESCRIPTION:NZ Dental Association (NZDA) · Health · Course\nVisit websi
  1
 URL:https://www.nzda.org.nz/education/courses-events/nzrc-core-advanced-6
  1
+END:VEVENT
+BEGIN:VEVENT
+UID:12th-national-wetland-restoration-symposium-2027-2027-04-05@nzproeven
+ ts.co.nz
+SUMMARY:12th National Wetland Restoration Symposium 2027
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270409
+LOCATION:Caroline Bay Hall\, Timaru
+DESCRIPTION:National Wetland Trust of New Zealand · Environment · Sympo
+ sium\nVisit website: https://www.wetlandtrust.org.nz/what-we-do/symposia/
+URL:https://www.wetlandtrust.org.nz/what-we-do/symposia/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-bi-annual-psychological-contract-pc-small-group-conference-the-p
@@ -7575,6 +7672,22 @@ DESCRIPTION:ISOCARP (International Society of City and Regional Planners)
 URL:https://isocarp.org/wpc62/
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-engineering-and-technology-career-expo-2027-04-28@nzproevents.co
+ .nz
+SUMMARY:2027 Engineering and Technology Career Expo
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270430
+LOCATION:Auckland
+DESCRIPTION:Careers Development and Employability Services\, University o
+ f Auckland · Students · Careers Fair\nAccess: UoA students only (check 
+ with the organiser)\nVisit website: https://www.auckland.ac.nz/en/student
+ s/student-support/academic-support/career-development-and-employability-s
+ ervices/for-employers/career-expos.html
+URL:https://www.auckland.ac.nz/en/students/student-support/academic-suppo
+ rt/career-development-and-employability-services/for-employers/career-exp
+ os.html
+END:VEVENT
+BEGIN:VEVENT
 UID:ai-literacy-and-training-2027-04-28@nzproevents.co.nz
 SUMMARY:AI Literacy and Training
 DTSTART;TZID=Pacific/Auckland:20270428T130000
@@ -7897,6 +8010,20 @@ DESCRIPTION:NZ Property Investors Federation · Property · Regional Meet
 URL:https://rotorua.nzpif.org.nz/events/view/65561
 END:VEVENT
 BEGIN:VEVENT
+UID:stem-careers-fair-2027-2027-05-04@nzproevents.co.nz
+SUMMARY:STEM Careers Fair 2027
+DTSTART;TZID=Pacific/Auckland:20270504T100000
+DTEND;TZID=Pacific/Auckland:20270504T150000
+LOCATION:Rata and Ernest Rutherford buildings\, Ilam campus\, University 
+ of Canterbury
+DESCRIPTION:University of Canterbury · Students · Careers Fair\nAccess:
+  UC students only (check with the organiser)\nVisit website: https://www.
+ canterbury.ac.nz/life/jobs-and-careers/information-for-employers/career-f
+ airs-and-expos
+URL:https://www.canterbury.ac.nz/life/jobs-and-careers/information-for-em
+ ployers/career-fairs-and-expos
+END:VEVENT
+BEGIN:VEVENT
 UID:ace-new-zealand-sme-summit-2027-2027-05-05@nzproevents.co.nz
 SUMMARY:ACE New Zealand SME Summit 2027
 DTSTART;VALUE=DATE:20270505
@@ -8018,7 +8145,7 @@ BEGIN:VEVENT
 UID:nz-triage-course-invercargill-2027-05-08@nzproevents.co.nz
 SUMMARY:NZ Triage Course - Invercargill
 DTSTART;TZID=Pacific/Auckland:20270508T080000
-DTEND;TZID=Pacific/Auckland:20270508T163000
+DTEND;TZID=Pacific/Auckland:20270509T163000
 LOCATION:Practice Development Unit\, Level 1\, Learning and Research Cent
  re\, Southland Hospital\, Kew Road\, Invercargill
 DESCRIPTION:NZ Nurses Organisation (NZNO) · Health · Course\nVisit webs
@@ -8371,6 +8498,17 @@ URL:https://www.thelawassociation.nz/event/property-disputes-conference-2
  027-livestream/
 END:VEVENT
 BEGIN:VEVENT
+UID:stem-careers-expo-2027-2027-05-13@nzproevents.co.nz
+SUMMARY:STEM Careers Expo 2027
+DTSTART;TZID=Pacific/Auckland:20270513T110000
+DTEND;TZID=Pacific/Auckland:20270513T140000
+LOCATION:The Hub\, Kelburn campus\, Victoria University of Wellington
+DESCRIPTION:Victoria University of Wellington Careers and Employment · S
+ tudents · Careers Fair\nAccess: VUW students only (check with the organi
+ ser)\nVisit website: https://www.wgtn.ac.nz/careers/events/career-expos
+URL:https://www.wgtn.ac.nz/careers/events/career-expos
+END:VEVENT
+BEGIN:VEVENT
 UID:the-25th-infinz-awards-2027-05-13@nzproevents.co.nz
 SUMMARY:The 25th INFINZ Awards
 DTSTART;TZID=Pacific/Auckland:20270513T173000
@@ -8694,18 +8832,6 @@ DESCRIPTION:NZ Hi-Tech Trust · Tech · Gala & Awards\nVisit website: htt
 URL:https://www.hitech.org.nz/awards/faqs/
 END:VEVENT
 BEGIN:VEVENT
-UID:a-career-in-finance-what-are-the-pathways-chch-2027-05-21@nzproevents
- .co.nz
-SUMMARY:A Career in Finance: What Are the Pathways? (CHCH)
-DTSTART;TZID=Pacific/Auckland:20270521T173000
-DTEND;TZID=Pacific/Auckland:20270521T193000
-LOCATION:Christchurch
-DESCRIPTION:INFINZ · Finance · Seminar\nVisit website: https://www.infi
- nz.com/tools/events/details.aspx?SECT=Events_Calendar&ID=23997
-URL:https://www.infinz.com/tools/events/details.aspx?SECT=Events_Calendar
- &ID=23997
-END:VEVENT
-BEGIN:VEVENT
 UID:commercial-fisher-workshop-tauranga-2027-05-21@nzproevents.co.nz
 SUMMARY:Commercial Fisher Workshop - Tauranga
 DTSTART;VALUE=DATE:20270521
@@ -8752,7 +8878,7 @@ BEGIN:VEVENT
 UID:nz-triage-course-tauranga-2027-05-22@nzproevents.co.nz
 SUMMARY:NZ Triage Course - Tauranga
 DTSTART;TZID=Pacific/Auckland:20270522T080000
-DTEND;TZID=Pacific/Auckland:20270522T163000
+DTEND;TZID=Pacific/Auckland:20270523T163000
 LOCATION:Tauranga Hospital Education Centre\, 889 Cameron Road\, Tauranga
 DESCRIPTION:NZ Nurses Organisation (NZNO) · Health · Course\nVisit webs
  ite: https://www.nzno.org.nz/groups/colleges_sections/colleges/college_of
@@ -9699,7 +9825,7 @@ BEGIN:VEVENT
 UID:nz-triage-course-wellington-2027-06-19@nzproevents.co.nz
 SUMMARY:NZ Triage Course - Wellington
 DTSTART;TZID=Pacific/Auckland:20270619T080000
-DTEND;TZID=Pacific/Auckland:20270619T163000
+DTEND;TZID=Pacific/Auckland:20270620T163000
 LOCATION:Simulation Suite\, Level 9\, Clinical Support Block\, Wellington
   Hospital\, Riddiford Street\, Newtown\, Wellington
 DESCRIPTION:NZ Nurses Organisation (NZNO) · Health · Course\nVisit webs
@@ -10079,6 +10205,17 @@ DESCRIPTION:HRNZ · HR & People · Course\nVisit website: https://www.hrn
 URL:https://www.hrnz.org.nz/
 END:VEVENT
 BEGIN:VEVENT
+UID:victoria-university-careers-expo-2027-2027-07-20@nzproevents.co.nz
+SUMMARY:Victoria University Careers Expo 2027
+DTSTART;TZID=Pacific/Auckland:20270720T110000
+DTEND;TZID=Pacific/Auckland:20270720T140000
+LOCATION:The Hub\, Kelburn campus\, Victoria University of Wellington
+DESCRIPTION:Victoria University of Wellington Careers and Employment · S
+ tudents · Careers Fair\nAccess: VUW students only (check with the organi
+ ser)\nVisit website: https://www.wgtn.ac.nz/careers/events/career-expos
+URL:https://www.wgtn.ac.nz/careers/events/career-expos
+END:VEVENT
+BEGIN:VEVENT
 UID:auckland-pia-meeting-2027-07-21@nzproevents.co.nz
 SUMMARY:Auckland PIA Meeting
 DTSTART;TZID=Pacific/Auckland:20270721T183000
@@ -10230,7 +10367,7 @@ BEGIN:VEVENT
 UID:nz-triage-course-hawke-s-bay-2027-07-24@nzproevents.co.nz
 SUMMARY:NZ Triage Course - Hawke's Bay
 DTSTART;TZID=Pacific/Auckland:20270724T080000
-DTEND;TZID=Pacific/Auckland:20270724T163000
+DTEND;TZID=Pacific/Auckland:20270725T163000
 LOCATION:Hawkes Bay Hospital\, Education Centre\, Canning Road\, Hastings
 DESCRIPTION:NZ Nurses Organisation (NZNO) · Health · Course\nVisit webs
  ite: https://www.nzno.org.nz/groups/colleges_sections/colleges/college_of
@@ -10243,7 +10380,7 @@ UID:skin-cancer-symposiums-certificate-of-dermatoscopy-2027-07-24@nzproev
  ents.co.nz
 SUMMARY:Skin Cancer Symposiums - Certificate of Dermatoscopy
 DTSTART;VALUE=DATE:20270724
-DTEND;VALUE=DATE:20270725
+DTEND;VALUE=DATE:20270726
 LOCATION:Owen G Glenn Building\, University of Auckland\, 12 Grafton Road
 DESCRIPTION:Royal NZ College of GPs (RNZCGP) · Health · Course\nVisit w
  ebsite: https://www.skincancersymposiums.com/certificate-of-dermatoscopy-
@@ -10390,6 +10527,21 @@ DESCRIPTION:University of Waikato Careers & Employability · Students ·
 URL:https://www.waikato.ac.nz/industry-partners/employers/
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-internship-and-graduate-career-expo-2027-07-29@nzproevents.co.nz
+SUMMARY:2027 Internship and Graduate Career Expo
+DTSTART;VALUE=DATE:20270729
+DTEND;VALUE=DATE:20270730
+LOCATION:Auckland
+DESCRIPTION:Careers Development and Employability Services\, University o
+ f Auckland · Students · Careers Fair\nAccess: UoA students only (check 
+ with the organiser)\nVisit website: https://www.auckland.ac.nz/en/student
+ s/student-support/academic-support/career-development-and-employability-s
+ ervices/for-employers/career-expos.html
+URL:https://www.auckland.ac.nz/en/students/student-support/academic-suppo
+ rt/career-development-and-employability-services/for-employers/career-exp
+ os.html
+END:VEVENT
+BEGIN:VEVENT
 UID:estate-planning-conference-2027-in-person-2027-07-29@nzproevents.co.n
  z
 SUMMARY:Estate Planning Conference 2027 (In Person)
@@ -10445,6 +10597,19 @@ LOCATION:Precinct Flex\, Wynyard Quarter
 DESCRIPTION:Property Council NZ · Property · Training\nVisit website: h
  ttps://www.propertynz.co.nz/event/developu-development-fundamentals
 URL:https://www.propertynz.co.nz/event/developu-development-fundamentals
+END:VEVENT
+BEGIN:VEVENT
+UID:aut-science-career-expo-2027-2027-08-03@nzproevents.co.nz
+SUMMARY:AUT Science Career Expo 2027
+DTSTART;VALUE=DATE:20270803
+DTEND;VALUE=DATE:20270804
+LOCATION:Auckland
+DESCRIPTION:AUT Employability Lab · Students · Careers Fair\nAccess: AU
+ T students only (check with the organiser)\nVisit website: https://www.au
+ t.ac.nz/student-life/opportunities-and-careers/employability-and-career-s
+ upport/expos-events-workshops
+URL:https://www.aut.ac.nz/student-life/opportunities-and-careers/employab
+ ility-and-career-support/expos-events-workshops
 END:VEVENT
 BEGIN:VEVENT
 UID:new-plymouth-event-venues-business-connections-2027-08-03@nzproevents
@@ -11182,6 +11347,17 @@ DESCRIPTION:Taranaki Chamber of Commerce · Regional Business · Networki
 URL:https://www.taranakichamber.co.nz/events-training/events/?page=2
 END:VEVENT
 BEGIN:VEVENT
+UID:summer-jobs-pop-up-2027-2027-09-15@nzproevents.co.nz
+SUMMARY:Summer Jobs Pop-up 2027
+DTSTART;TZID=Pacific/Auckland:20270915T120000
+DTEND;TZID=Pacific/Auckland:20270915T140000
+LOCATION:The Hub\, Kelburn campus\, Victoria University of Wellington
+DESCRIPTION:Victoria University of Wellington Careers and Employment · S
+ tudents · Careers Fair\nAccess: VUW students only (check with the organi
+ ser)\nVisit website: https://www.wgtn.ac.nz/careers/events/career-expos
+URL:https://www.wgtn.ac.nz/careers/events/career-expos
+END:VEVENT
+BEGIN:VEVENT
 UID:water-new-zealand-conference-and-expo-2027-2027-09-15@nzproevents.co.
  nz
 SUMMARY:Water New Zealand Conference and Expo 2027
@@ -11347,6 +11523,21 @@ DESCRIPTION:Taranaki Chamber of Commerce · Regional Business · Networki
  ng\nVisit website: https://www.taranakichamber.co.nz/events-training/even
  ts/?page=2
 URL:https://www.taranakichamber.co.nz/events-training/events/?page=2
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-summer-work-pop-up-2027-10-06@nzproevents.co.nz
+SUMMARY:2027 Summer Work Pop-up
+DTSTART;VALUE=DATE:20271006
+DTEND;VALUE=DATE:20271007
+LOCATION:Auckland
+DESCRIPTION:Careers Development and Employability Services\, University o
+ f Auckland · Students · Careers Fair\nAccess: UoA students only (check 
+ with the organiser)\nVisit website: https://www.auckland.ac.nz/en/student
+ s/student-support/academic-support/career-development-and-employability-s
+ ervices/for-employers/career-expos.html
+URL:https://www.auckland.ac.nz/en/students/student-support/academic-suppo
+ rt/career-development-and-employability-services/for-employers/career-exp
+ os.html
 END:VEVENT
 BEGIN:VEVENT
 UID:best-design-awards-dinner-2027-2027-10-08@nzproevents.co.nz
@@ -11663,6 +11854,17 @@ LOCATION:Christchurch
 DESCRIPTION:Co-operative Business NZ · Industry · Awards\nVisit website
  : https://nz.coop/events/annual-awards-2027
 URL:https://nz.coop/events/annual-awards-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:adonz-2027-national-conference-2027-10-29@nzproevents.co.nz
+SUMMARY:ADONZ 2027 National Conference
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271031
+LOCATION:Waipuna Hotel and Conference Centre
+DESCRIPTION:Association of Dispensing Opticians of New Zealand (ADONZ) ·
+  Health · Conference\nVisit website: https://adonz.co.nz/2026/12/08/adon
+ z-2027-national-conference/
+URL:https://adonz.co.nz/2026/12/08/adonz-2027-national-conference/
 END:VEVENT
 BEGIN:VEVENT
 UID:essential-leadership-skills-dunedin-2027-11-01@nzproevents.co.nz

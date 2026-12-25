@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:nz-triage-course-new-plymouth-2027-04-03@nzproevents.co.nz
 SUMMARY:NZ Triage Course - New Plymouth
 DTSTART;TZID=Pacific/Auckland:20270403T080000
-DTEND;TZID=Pacific/Auckland:20270403T163000
+DTEND;TZID=Pacific/Auckland:20270404T163000
 LOCATION:Lecture Theatre\, Education Centre\, Building 3\, Taranaki Base Hospital\, David Street\, Westown\, New Plymouth
 DESCRIPTION:Visit website: https://www.nzno.org.nz/get_involved/event_calendar/3408/nz-triage-course-new-plymouth-april-2027-3-apr-2027
 END:VEVENT
