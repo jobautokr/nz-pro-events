@@ -221,6 +221,19 @@ DESCRIPTION:Water NZ · Environment · Webinar\nVisit website: https://ww
 URL:https://www.waternz.org.nz/Event?Action=View&Event_id=1922
 END:VEVENT
 BEGIN:VEVENT
+UID:iccbei-2027-7th-international-conference-on-civil-and-building-engine
+ ering-informatics-2027-01-20@nzproevents.co.nz
+SUMMARY:ICCBEI 2027 – 7th International Conference on Civil and Buildin
+ g Engineering Informatics
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270123
+LOCATION:Owen G Glenn Building (OGGB)\, University of Auckland
+DESCRIPTION:Asian Group for Civil Engineering Informatics (AGCEI) · Engi
+ neering · Conference\nVisit website: https://www.iccbei2027.auckland.ac.
+ nz/
+URL:https://www.iccbei2027.auckland.ac.nz/
+END:VEVENT
+BEGIN:VEVENT
 UID:southland-pia-january-meeting-2027-01-20@nzproevents.co.nz
 SUMMARY:Southland PIA January Meeting
 DTSTART;TZID=Pacific/Auckland:20270120T190000
@@ -917,6 +930,19 @@ DESCRIPTION:Australasian Consortium for Entrepreneurship Research Excelle
  nce (ACERE) · Regional Business · Conference\nVisit website: https://ac
  ereconference.com/
 URL:https://acereconference.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:amn12-conference-on-advanced-materials-nanotechnology-2027-02-08@nzpr
+ oevents.co.nz
+SUMMARY:AMN12 Conference on Advanced Materials & Nanotechnology
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270213
+LOCATION:New Zealand International Convention Centre (NZICC)\, 101 Hobson
+  Street\, Auckland
+DESCRIPTION:MacDiarmid Institute for Advanced Materials and Nanotechnolog
+ y · Engineering · Conference\nVisit website: https://iconevents.eventsa
+ ir.com/amn12/
+URL:https://iconevents.eventsair.com/amn12/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-creative-tech-activate-applications-close-2027-02-09@nzproev
@@ -1807,6 +1833,19 @@ LOCATION:Online
 DESCRIPTION:NZ Law Society · Law · Webinar\nVisit website: https://www.
  lawyerseducation.co.nz/shop/Online2027/27MSTW.html
 URL:https://www.lawyerseducation.co.nz/shop/Online2027/27MSTW.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pcee-2027-pacific-conference-on-earthquake-engineering-2027-02-16@nzp
+ roevents.co.nz
+SUMMARY:PCEE 2027 – Pacific Conference on Earthquake Engineering
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270219
+LOCATION:Te Pae Christchurch Convention Centre\, 188 Oxford Terrace\, Chr
+ istchurch
+DESCRIPTION:New Zealand Society for Earthquake Engineering (NZSEE) · Eng
+ ineering · Conference\nVisit website: https://confer.eventsair.com/pcee-
+ 2027/
+URL:https://confer.eventsair.com/pcee-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:senior-leaders-in-local-government-2027-2027-02-16@nzproevents.co.nz
@@ -7672,6 +7711,18 @@ DESCRIPTION:ISOCARP (International Society of City and Regional Planners)
 URL:https://isocarp.org/wpc62/
 END:VEVENT
 BEGIN:VEVENT
+UID:empowering-indigenous-voices-international-symposium-2027-2027-04-27@
+ nzproevents.co.nz
+SUMMARY:Empowering Indigenous Voices International Symposium 2027
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270501
+LOCATION:New Zealand International Convention Centre (NZICC)\, 101 Hobson
+  Street\, Auckland
+DESCRIPTION:Te Ora o te Whānau Charitable Trust · Community · Symposiu
+ m\nVisit website: https://www.eivconference.com/
+URL:https://www.eivconference.com/
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-engineering-and-technology-career-expo-2027-04-28@nzproevents.co
  .nz
 SUMMARY:2027 Engineering and Technology Career Expo
@@ -8058,6 +8109,28 @@ DESCRIPTION:Taranaki Chamber of Commerce · Regional Business · Workshop
 URL:https://www.taranakichamber.co.nz/events-training/event-calendar/
 END:VEVENT
 BEGIN:VEVENT
+UID:its-asia-pacific-forum-2027-2027-05-05@nzproevents.co.nz
+SUMMARY:ITS Asia-Pacific Forum 2027
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270508
+LOCATION:New Zealand International Convention Centre (NZICC)\, 101 Hobson
+  Street\, Auckland
+DESCRIPTION:Intelligent Transportation Systems New Zealand (ITS NZ) / ITS
+  Asia-Pacific · Infrastructure · Forum\nVisit website: https://nz.itsnz
+ .org/itsforum27
+URL:https://nz.itsnz.org/itsforum27
+END:VEVENT
+BEGIN:VEVENT
+UID:new-zealand-plumbing-conference-2027-2027-05-05@nzproevents.co.nz
+SUMMARY:New Zealand Plumbing Conference 2027
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270508
+LOCATION:Te Pae Christchurch Convention Centre
+DESCRIPTION:Master Plumbers\, Gasfitters & Drainlayers NZ · Construction
+  · Conference\nVisit website: https://plumbingconference.org.nz/
+URL:https://plumbingconference.org.nz/
+END:VEVENT
+BEGIN:VEVENT
 UID:producer-statements-practice-and-liability-online-2027-05-05@nzproeve
  nts.co.nz
 SUMMARY:Producer Statements - practice and liability (Online)
@@ -8220,6 +8293,18 @@ DESCRIPTION:Office of the Privacy Commissioner · Law · Conference\nVisi
  t website: https://www.privacy.org.nz/tuhono-connect/events/privacy-week-
  2027/
 URL:https://www.privacy.org.nz/tuhono-connect/events/privacy-week-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:apopo-congress-2027-2027-05-10@nzproevents.co.nz
+SUMMARY:Āpōpō Congress 2027
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270513
+LOCATION:New Zealand International Convention Centre (NZICC)\, 101 Hobson
+  Street\, Auckland
+DESCRIPTION:Āpōpō (Infrastructure Asset Management Professionals) · I
+ nfrastructure · Conference\nVisit website: https://congress.apopo.org.nz
+ /
+URL:https://congress.apopo.org.nz/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-fonterra-dairy-woman-of-the-year-gala-dinner-2027-05-11@nzproeve
@@ -9438,6 +9523,16 @@ DESCRIPTION:Taranaki Chamber of Commerce · Regional Business · Networki
 URL:https://www.taranakichamber.co.nz/events-training/events/
 END:VEVENT
 BEGIN:VEVENT
+UID:auckland-enterprise-ai-summit-2027-2027-06-09@nzproevents.co.nz
+SUMMARY:Auckland Enterprise AI Summit 2027
+DTSTART;TZID=Pacific/Auckland:20270609T083000
+DTEND;TZID=Pacific/Auckland:20270609T164500
+LOCATION:Grand Millennium Auckland\, 71 Mayoral Drive\, Auckland
+DESCRIPTION:Clutch Events · Tech · Summit\nVisit website: https://www.c
+ lutchevents.co/events/auckland-enterprise-ai-summit-2027
+URL:https://www.clutchevents.co/events/auckland-enterprise-ai-summit-2027
+END:VEVENT
+BEGIN:VEVENT
 UID:conference-by-design-symposium-wellington-2027-06-09@nzproevents.co.n
  z
 SUMMARY:Conference by Design Symposium Wellington
@@ -10032,6 +10127,17 @@ URL:https://www.nzda.org.nz/education/courses-events/interpretation-of-cb
  ct-what-a-dental-practitioner-should-know-zoom
 END:VEVENT
 BEGIN:VEVENT
+UID:healthtech-week-2027-2027-06-28@nzproevents.co.nz
+SUMMARY:HealthTech Week 2027
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270703
+LOCATION:Hilton Auckland\, 147 Quay Street\, Princes Wharf\, Auckland
+DESCRIPTION:Medical Technology Association of New Zealand (MTANZ) / Te T
+ ītoki Mataora / Digital Health Association · Tech · Conference\nVisit 
+ website: https://www.healthtechweek.nz/
+URL:https://www.healthtechweek.nz/
+END:VEVENT
+BEGIN:VEVENT
 UID:nzva-equine-conference-2027-06-28@nzproevents.co.nz
 SUMMARY:NZVA Equine Conference
 DTSTART;VALUE=DATE:20270628
@@ -10117,6 +10223,17 @@ LOCATION:Tākina\, 50 Cable Street\, Te Aro\, Wellington 6011
 DESCRIPTION:New Zealand Institute of Forestry (NZIF) · Agriculture · Co
  nference\nVisit website: https://www.nzifevents.nz/forestry-futures
 URL:https://www.nzifevents.nz/forestry-futures
+END:VEVENT
+BEGIN:VEVENT
+UID:pacis-2027-pacific-asia-conference-on-information-systems-2027-07-05@
+ nzproevents.co.nz
+SUMMARY:PACIS 2027 – Pacific Asia Conference on Information Systems
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270710
+LOCATION:Owen G Glenn Building (OGGB)\, University of Auckland
+DESCRIPTION:Association for Information Systems (AIS) · Data · Conferen
+ ce\nVisit website: https://pacis2027.aisconferences.org/
+URL:https://pacis2027.aisconferences.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:david-macleod-mp-business-connections-2027-07-06@nzproevents.co.nz
@@ -10480,6 +10597,19 @@ DESCRIPTION:Southland Chamber of Commerce · Regional Business · Worksho
  elf-management-4
 URL:https://southlandchamber.co.nz/events/events/time-and-self-management
  -4
+END:VEVENT
+BEGIN:VEVENT
+UID:association-of-building-compliance-conference-2027-2027-07-28@nzproev
+ ents.co.nz
+SUMMARY:Association of Building Compliance Conference 2027
+DTSTART;VALUE=DATE:20270728
+DTEND;VALUE=DATE:20270730
+LOCATION:Lower Hutt Events Centre
+DESCRIPTION:Association of Building Compliance (ABC) · Construction · C
+ onference\nVisit website: https://abciqp.org.nz/2027-conference-complianc
+ e-excellence-through-education-for-safer-buildings
+URL:https://abciqp.org.nz/2027-conference-compliance-excellence-through-e
+ ducation-for-safer-buildings
 END:VEVENT
 BEGIN:VEVENT
 UID:courageous-conversations-2027-07-28@nzproevents.co.nz
@@ -11479,6 +11609,19 @@ DESCRIPTION:Business South (Otago Chamber of Commerce) · Regional Busine
 URL:https://business-south.org.nz/about/whats-on/calendar/
 END:VEVENT
 BEGIN:VEVENT
+UID:miccai-2027-30th-international-conference-on-medical-image-computing-
+ and-computer-assisted-2027-09-27@nzproevents.co.nz
+SUMMARY:MICCAI 2027 – 30th International Conference on Medical Image Co
+ mputing and Computer Assisted Intervention
+DTSTART;VALUE=DATE:20270927
+DTEND;VALUE=DATE:20271002
+LOCATION:New Zealand International Convention Centre (NZICC)\, 101 Hobson
+  Street\, Auckland
+DESCRIPTION:MICCAI Society · Health · Conference\nVisit website: https:
+ //conferences.miccai.org/2027/en/
+URL:https://conferences.miccai.org/2027/en/
+END:VEVENT
+BEGIN:VEVENT
 UID:developu-advanced-development-b201-case-study-2027-10-04@nzproevents.
  co.nz
 SUMMARY:DevelopU Advanced Development: B201 Case Study
@@ -11967,6 +12110,19 @@ URL:https://www.hrnz.org.nz/whats-on/event/s/mana-tngata-leading-change-i
  n-aotearoa-nz2521444640
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-rotary-south-pacific-zone-8-conference-2027-11-05@nzproevents.co
+ .nz
+SUMMARY:2027 Rotary South Pacific Zone 8 Conference
+DTSTART;VALUE=DATE:20271105
+DTEND;VALUE=DATE:20271108
+LOCATION:Grand Millennium Hotel\, 71 Mayoral Drive\, Auckland
+DESCRIPTION:Rotary Down Under / Rotary International · Community · Conf
+ erence\nVisit website: https://rotarydownunder.org/events/2027-rotary-sou
+ th-pacific-zone-8-conference/
+URL:https://rotarydownunder.org/events/2027-rotary-south-pacific-zone-8-c
+ onference/
+END:VEVENT
+BEGIN:VEVENT
 UID:holidays-and-leave-entitlements-2027-11-05@nzproevents.co.nz
 SUMMARY:Holidays and Leave Entitlements
 DTSTART;TZID=Pacific/Auckland:20271105T090000
@@ -11986,6 +12142,19 @@ LOCATION:Hilton Hotel\, Auckland Viaduct
 DESCRIPTION:Physiotherapy NZ (PNZ) · Health · Symposium\nVisit website:
   https://pnz.org.nz/business-symposium
 URL:https://pnz.org.nz/business-symposium
+END:VEVENT
+BEGIN:VEVENT
+UID:acem-42nd-annual-scientific-meeting-2027-2027-11-07@nzproevents.co.nz
+SUMMARY:ACEM 42nd Annual Scientific Meeting 2027
+DTSTART;VALUE=DATE:20271107
+DTEND;VALUE=DATE:20271113
+LOCATION:New Zealand International Convention Centre (NZICC)\, 101 Hobson
+  Street\, Auckland
+DESCRIPTION:Australasian College for Emergency Medicine (ACEM) · Health 
+ · Conference\nVisit website: https://acem.org.au/events-library/42nd-ann
+ ual-scientific-meeting-2027/
+URL:https://acem.org.au/events-library/42nd-annual-scientific-meeting-202
+ 7/
 END:VEVENT
 BEGIN:VEVENT
 UID:fdr-peer-group-supervision-2027-11-08@nzproevents.co.nz
@@ -12102,6 +12271,42 @@ LOCATION:Dunedin
 DESCRIPTION:Physiotherapy NZ (PNZ) · Health · Symposium\nVisit website:
   https://pnz.org.nz/Category?Action=View&Category_id=1213
 URL:https://pnz.org.nz/Category?Action=View&Category_id=1213
+END:VEVENT
+BEGIN:VEVENT
+UID:12th-biennial-australia-and-new-zealand-falls-prevention-conference-2
+ 027-11-21@nzproevents.co.nz
+SUMMARY:12th Biennial Australia and New Zealand Falls Prevention Conferen
+ ce
+DTSTART;VALUE=DATE:20271121
+DTEND;VALUE=DATE:20271124
+LOCATION:Te Pae Christchurch Convention Centre
+DESCRIPTION:Australia and New Zealand Falls Prevention Society (ANZFPS) 
+ · Health · Conference\nVisit website: https://anzfpconference.com.au/
+URL:https://anzfpconference.com.au/
+END:VEVENT
+BEGIN:VEVENT
+UID:nmun-new-zealand-2027-2027-11-21@nzproevents.co.nz
+SUMMARY:NMUN New Zealand 2027
+DTSTART;VALUE=DATE:20271121
+DTEND;VALUE=DATE:20271128
+LOCATION:Victoria University of Wellington\, Rutherford House
+DESCRIPTION:National Model United Nations (NMUN) · Students · Conferenc
+ e\nAccess: Students only (check with the organiser)\nVisit website: https
+ ://www.nmun.org/conferences/nmunnew-zealand.html
+URL:https://www.nmun.org/conferences/nmunnew-zealand.html
+END:VEVENT
+BEGIN:VEVENT
+UID:new-zealand-agriculture-climate-change-conference-2027-2027-11-22@nzp
+ roevents.co.nz
+SUMMARY:New Zealand Agriculture & Climate Change Conference 2027
+DTSTART;VALUE=DATE:20271122
+DTEND;VALUE=DATE:20271124
+LOCATION:Tākina Events Centre\, Wellington
+DESCRIPTION:Ag Emissions Centre · Agriculture · Conference\nVisit websi
+ te: https://www.ag-emissions.nz/news-and-events/new-zealand-agriculture-a
+ nd-climate-change-conference-2027/
+URL:https://www.ag-emissions.nz/news-and-events/new-zealand-agriculture-a
+ nd-climate-change-conference-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:icce-global-coach-conference-2027-2027-11-25@nzproevents.co.nz
